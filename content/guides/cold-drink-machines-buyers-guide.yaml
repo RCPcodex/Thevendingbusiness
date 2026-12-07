@@ -153,6 +153,13 @@ related_guides:
 - power-gfci-and-outlets
 - combo-machines-buyers-guide
 - manufacturer-manual-library
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
 affiliate_links:
 - name: Royal Vendors
   official_url: https://www.royalvendors.com/

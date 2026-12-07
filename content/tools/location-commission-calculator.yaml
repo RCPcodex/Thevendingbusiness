@@ -1,7 +1,14 @@
+# Applied from content/tools/_proposed/ (library worker, Dec 6 2026).
+# Previous version: /workspace/thevendingbusiness/backups/tools-pre-library/.
 who: Placeholder audience, to be written when the tool is built.*
 how:
 - This tool is not ready yet.*
-body: Placeholder tool page. This calculator is planned but not built yet. It will show how
-  a commission split changes what you keep in a typical week.*
+body: 'Compare commission structures side by side: percent of gross, percent of net after sales tax, percent
+  of gross profit, a flat monthly fee, and a tiered rate. Enter your own weekly sales, tax rate and product
+  cost.'
 has_calculator: false
-coming_soon: true
+coming_soon: false
+downloads:
+- file: location-commission-calculator.xlsx
+  label: Location commission calculator
+  note: Excel workbook

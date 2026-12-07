@@ -132,6 +132,13 @@ related_guides:
 - healthy-and-fresh-vending-buyers-guide
 - coffee-and-hot-drink-machines-buyers-guide
 - used-machine-inspection
+downloads:
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
 sources:
 - n: 1
   title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'

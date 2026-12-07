@@ -151,6 +151,10 @@ related_guides:
 - coin-mechs-and-change
 - mdb-protocol-explained
 - manufacturer-manual-library
+downloads:
+- file: validator-coin-mech-troubleshooting-flow.pdf
+  label: Validator & coin mech troubleshooting flow
+  note: PDF checklist
 sources:
 - n: 1
   title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)

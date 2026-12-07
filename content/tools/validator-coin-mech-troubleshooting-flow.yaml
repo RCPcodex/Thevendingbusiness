@@ -1,0 +1,23 @@
+# Researched tool page (guide-library worker, Dec 6 2026). site_yaml_entry is the suggested site.yaml tools entry; the integrator adds it.
+who: Operators with a machine that won’t take bills, won’t give change, or shows exact change.
+how:
+- Find the LED flash count or symptom in the table.
+- 'Do the fixes in order: coin tubes and door switch first, then cleaning, then harness and magazine checks.'
+- Swap in a known-good unit to isolate the fault before you buy parts or send a unit for repair.
+body: Researched checklist. A printable flow built from MEI, Automatic Products and Coinco service guides.
+  Flash codes differ by brand and model, so confirm against your unit’s label or manual.
+has_calculator: false
+coming_soon: false
+downloads:
+- file: validator-coin-mech-troubleshooting-flow.pdf
+  label: Validator & coin mech troubleshooting flow
+  note: PDF checklist
+related_guides:
+- bill-validator-troubleshooting
+- coin-mechs-and-change
+site_yaml_entry:
+  slug: validator-coin-mech-troubleshooting-flow
+  title: Validator & coin mech troubleshooting flow
+  icon: log
+  summary: Flash codes, symptoms and fixes for bill validators and changers.
+  ready: true

@@ -171,6 +171,13 @@ related_guides:
 - mdb-protocol-explained
 - telemetry-and-vending-software
 - manufacturer-manual-library
+downloads:
+- file: card-reader-install-checklist.pdf
+  label: Card reader install checklist
+  note: PDF checklist
+- file: card-reader-fee-calculator.xlsx
+  label: Card reader fee calculator
+  note: Excel workbook
 affiliate_links:
 - name: Cantaloupe
   official_url: https://www.cantaloupe.com/

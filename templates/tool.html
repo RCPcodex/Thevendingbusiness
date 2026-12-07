@@ -7,7 +7,7 @@
   {% if tool.coming_soon %}
   <div class="notice">
     <strong>Placeholder — not built yet</strong>
-    This page holds a spot for a planned tool. There is no spreadsheet or calculator to download yet.
+    This page holds a spot for a planned tool. There is no spreadsheet or checklist to download yet.
   </div>
   {% endif %}
   <div class="tool-layout">
@@ -59,29 +59,44 @@
       })();
       </script>
       {% endif %}
-      <h2>Downloads*</h2>
-      <p>Excel and Google Sheets versions are not ready yet. The buttons below are placeholders.</p>
+      {% if tool.has_downloads %}
+      <h2>Downloads</h2>
+      <p>Files you can keep and use on your own computer. Nothing is sent back to this site.</p>
       <div class="downloads">
-        <span class="btn">Excel file coming*</span>
-        <span class="btn ghost">Google Sheet coming*</span>
+        {% for d in tool.downloads %}
+        <a class="btn" href="{{ d.href }}" download="{{ d.filename }}">{{ d.label }}{% if d.note %} <span class="dl-note">({{ d.note }})</span>{% endif %}</a>
+        {% endfor %}
       </div>
+      {% endif %}
     </div>
     <aside class="side">
+      {% if has_related_guides %}
       <div class="rtools">
         <h3>Related guides</h3>
-        {% if related_articles %}
-          {% for article in related_articles %}
-          <a class="rt" href="{{ article.href }}">
-            <div>
-              <b>{{ article.title }}</b>
-              <span>{{ article.tag }}</span>
-            </div>
-          </a>
-          {% endfor %}
-        {% else %}
-        <p class="small">Related guides will be linked here.*</p>
-        {% endif %}
+        {% for g in related_guides %}
+        <a class="rt" href="{{ g.href }}">
+          <div class="tdot" aria-hidden="true"></div>
+          <div>
+            <b>{{ g.title }}</b>
+            <span>{{ g.category }}</span>
+          </div>
+        </a>
+        {% endfor %}
       </div>
+      {% endif %}
+      {% if has_related_articles %}
+      <div class="rtools">
+        <h3>From the route</h3>
+        {% for article in related_articles %}
+        <a class="rt" href="{{ article.href }}">
+          <div>
+            <b>{{ article.title }}</b>
+            <span>{{ article.tag }}</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
     </aside>
   </div>
 </main>

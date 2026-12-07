@@ -8,7 +8,7 @@ This folder is the full site for thevendingbusiness.com, ready to move into Ryan
 - `content/guides/`: researched guides (`.yaml`) and operator questions (`.md`), written by the guide workers. Every `content/guides/_index*.yaml` is read and merged.
 - `content/pages/`: Start Here (`start-here.md`), About, Affiliate disclosure.
 - `content/site.yaml`: nav, sections, tools, homepage "latest" list, and the `prelaunch` switch.
-- `content/tools/`: tool page copy (still placeholder, marked *).
+- `content/tools/`: tool page copy. Downloadable workbooks and checklists live in `assets/downloads/`. Files in `content/tools/_proposed/` are drafts for the integrator and are not turned into pages. `ready: false` in `site.yaml` until Ryan approves a tool; the local build still renders the real content and downloads.
 - `templates/` and `partials/`: the HTML layout. Header, footer and workbook form are shared.
 - `assets/`: CSS, fonts, logos, icons, images, `downloads/`.
 - `build.py`: turns all of the above into the finished site in `public/`.

@@ -93,17 +93,17 @@ tools:
     title: "Machine profit calculator*"
     icon: calc
     summary: "Plug in price, cost and sales per week to see what a machine really earns."
-    ready: true
+    ready: false
   - slug: location-pitch-script
     title: "Location pitch script*"
     icon: script
     summary: "A plain-English script and follow-up email for first conversations."
-    ready: true
+    ready: false
   - slug: restock-and-service-log
     title: "Restock and service log*"
     icon: log
     summary: "A printable sheet to track visits, stock and cash."
-    ready: true
+    ready: false
   - slug: location-commission-calculator
     title: "Location commission calculator*"
     icon: calc
@@ -124,6 +124,22 @@ tools:
     icon: log
     summary: "A walk-around list before you buy a used machine.*"
     ready: false
+  - slug: card-reader-install-checklist
+    title: "Card reader install checklist"
+    icon: script
+    summary: "A printable install and test checklist for MDB card readers."
+    ready: false
+  - slug: card-reader-fee-calculator
+    title: "Card reader fee calculator"
+    icon: calc
+    summary: "Compare cashless providers using the fees from your own quotes."
+    ready: false
+  - slug: validator-coin-mech-troubleshooting-flow
+    title: "Validator & coin mech troubleshooting flow"
+    icon: log
+    summary: "Flash codes, symptoms and fixes for bill validators and changers."
+    ready: false
+
 
 # Guides whose category isn't a section name get listed on this section's page too.
 guide_category_sections:

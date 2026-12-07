@@ -110,6 +110,10 @@ related_guides:
 - bill-validator-troubleshooting
 - mdb-protocol-explained
 - manufacturer-manual-library
+downloads:
+- file: validator-coin-mech-troubleshooting-flow.pdf
+  label: Validator & coin mech troubleshooting flow
+  note: PDF checklist
 sources:
 - n: 1
   title: Micropayment Trends Report 2026

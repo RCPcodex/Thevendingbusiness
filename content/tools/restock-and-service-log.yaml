@@ -1,8 +1,18 @@
+# Applied from content/tools/_proposed/ (library worker, Dec 6 2026).
+# Previous version: /workspace/thevendingbusiness/backups/tools-pre-library/.
 who: Anyone already running a machine who wants a simple record of visits, stock and cash.*
 how:
 - Print a sheet or copy the headings into a notebook.
 - Fill it in at the machine, not later from memory.
 - Review a month of logs before you change prices or drop a location.
-body: Placeholder tool page. A printable log and a spreadsheet version will go here when they
-  are ready. Until then, this is a description of the tool, not the download.*
+body: Set a par level for every slot, count on arrival, and the sheet works out what to load and builds
+  a pick list. A blank printable version is included for the clipboard.
 has_calculator: false
+downloads:
+- file: restock-par-sheet.xlsx
+  label: Restock & par sheet
+  note: Excel workbook
+- file: restock-par-sheet.pdf
+  label: Restock & par sheet (printable)
+  note: PDF sheet
+coming_soon: false

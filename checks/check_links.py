@@ -78,7 +78,20 @@ def main():
             f = f / "index.html"
         if not f.exists():
             bad.append(f"sitemap.xml: {loc} has no page")
-    print(f"Checked {checked} internal references across {len(pages)} pages in {OUT.name}/")
+    # Every file in assets/downloads/ should be referenced at least once, and every
+    # built download link should already have been checked above as an href.
+    dl_dir = OUT / "assets" / "downloads"
+    if dl_dir.exists():
+        linked = set()
+        for pth, rs in refs.items():
+            for tag, ref in rs:
+                if "/assets/downloads/" in ref or ref.startswith("assets/downloads/"):
+                    linked.add(Path(unquote(urlsplit(ref).path)).name)
+        for f in sorted(dl_dir.iterdir()):
+            if f.is_file() and f.name not in linked:
+                # unused is a warning, not a broken link
+                print(f"Note: {f.relative_to(OUT)} is not linked from any page")
+        print(f"Checked {checked} internal references across {len(pages)} pages in {OUT.name}/")
     if bad:
         print(f"{len(bad)} broken:")
         for b in bad:

@@ -160,6 +160,13 @@ related_guides:
 - combo-machines-buyers-guide
 - used-machine-inspection
 - card-reader-installation
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
 affiliate_links:
 - name: Crane Convenience
   official_url: https://www.craneconvenience.com/

@@ -754,7 +754,14 @@ form.signup, .signup { display: flex; flex-direction: column; align-items: stret
 }
 .calc-result b { font-family: var(--head); font-size: 28px; color: var(--acc); display: block; }
 .downloads { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0 8px; }
-.downloads .btn { pointer-events: none; opacity: .55; }
+.downloads .btn, .page-panel .downloads .btn {
+  pointer-events: auto;
+  opacity: 1;
+  color: var(--btnt);
+  text-decoration: none;
+}
+.page-panel .downloads .btn:hover { color: #fff; background: var(--acc-hover); }
+.downloads .dl-note { font-weight: 600; font-size: 13px; opacity: .85; }
 
 /* Video library groups */
 .vgroup { margin-bottom: 48px; }

@@ -113,6 +113,10 @@ related_tools:
 related_guides:
 - mistakes-new-operators-make
 - used-machine-inspection
+downloads:
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
 sources:
 - n: 1
   title: 16 CFR Part 437 — Business Opportunity Rule

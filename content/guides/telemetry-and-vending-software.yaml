@@ -113,6 +113,13 @@ related_guides:
 - card-reader-installation
 - mdb-protocol-explained
 - industry-trends
+downloads:
+- file: restock-par-sheet.xlsx
+  label: Restock & par sheet (Excel)
+  note: Excel workbook
+- file: restock-par-sheet.pdf
+  label: Restock & par sheet (printable)
+  note: PDF checklist
 sources:
 - n: 1
   title: Technical & Standards (EVA-DTS data transfer standard)

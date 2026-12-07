@@ -1,0 +1,17 @@
+# PROPOSED replacement for content/tools/machine-profit-calculator.yaml (not live; the guide-library worker may not edit existing tool files).
+# Keeps who/how from the current file; adds the download and replaces the placeholder body.
+who: Anyone pricing a machine or a location, including people who already have numbers from a few weeks
+  of sales.*
+how:
+- Enter the selling price, what you pay for the product, and a realistic number of sales per week.*
+- The page estimates weekly gross and a rough weekly profit before commission, fuel and your time.*
+- Treat the result as a worksheet, not a promise. Figures are placeholders until you put in your own numbers.
+body: The downloadable workbook adds monthly profit after commission, card fees and spoilage, payback
+  on your startup cost, and a scenarios sheet. Every number is an input you change; nothing is a promise.
+has_calculator: true
+downloads:
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+coming_soon: false
+proposed_site_yaml_change: 'set ready: true and drop the * placeholder markers once Ryan approves'

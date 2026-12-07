@@ -155,6 +155,10 @@ related_guides:
 - bill-validator-troubleshooting
 - coin-mechs-and-change
 - vending-glossary
+downloads:
+- file: card-reader-install-checklist.pdf
+  label: Card reader install checklist
+  note: PDF checklist
 sources:
 - n: 1
   title: >-

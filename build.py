@@ -847,11 +847,16 @@ def main() -> None:
         extra = CONTENT / "tools" / f"{tool['slug']}.yaml"
         if extra.exists():
             t.update({k: v for k, v in (load_yaml(extra) or {}).items() if v is not None})
-        t["coming_soon"] = bool(t.get("coming_soon") or not t.get("ready", True))
+        t.pop("site_yaml_entry", None)
+        t.pop("proposed_site_yaml_change", None)
+        # coming_soon comes from the tool file, not from ready. ready stays false
+        # until Ryan approves; the local build still renders the real content.
+        t["coming_soon"] = bool(t.get("coming_soon"))
         t["has_calculator"] = bool(t.get("has_calculator"))
         t["how"] = t.get("how") or []
         t["who"] = (t.get("who") or "").strip()
         t["body"] = (t.get("body") or "").strip()
+        t["source_file"] = f"content/tools/{tool['slug']}.yaml"
         return t
 
     def section_view(rel: str, slug: str) -> dict:
@@ -948,8 +953,14 @@ def main() -> None:
                 warn(f"{item['source_file']}: download not found: assets/downloads/{f}")
                 continue
             out.append({"href": f"{rel}assets/downloads/{f}", "label": label,
-                        "note": d.get("note") or d.get("size") or Path(f).suffix.lstrip(".").upper()})
+                        "note": d.get("note") or d.get("size") or Path(f).suffix.lstrip(".").upper(),
+                        "filename": Path(f).name})
         return out
+
+    def attach_downloads(rel: str, t: dict) -> dict:
+        t["downloads"] = downloads_view(rel, t)
+        t["has_downloads"] = bool(t["downloads"])
+        return t
 
     def blocks_html(item: dict, linker: Linker) -> str:
         """Structured YAML guides: intro + blocks (section, table, takeaway, checklist, list, callout)."""
@@ -1145,7 +1156,8 @@ def main() -> None:
     latest = [card(rel, a) for a in latest_src[:6]]
     with_video = [a for a in route if a.get("youtube_id")]
     latest_href = rel + path_of(with_video[-1]) if with_video else f"{rel}videos/"
-    featured_tools = [tool_view(rel, t) for t in tools_meta if t.get("ready")][:3]
+    featured_all = [attach_downloads(rel, tool_view(rel, t)) for t in tools_meta]
+    featured_tools = [t for t in featured_all if not t.get("coming_soon")][:3] or featured_all[:3]
     topics = [section_view(rel, s["slug"]) for s in sections_meta]
     desc_default = site.get("description", "")
     ctx = base_ctx(rel, "The Vending Business", desc_default, "home", True, "")
@@ -1202,14 +1214,30 @@ def main() -> None:
     # ---- Tools ----
     rel = "../"
     ctx = base_ctx(rel, "Tools · The Vending Business", "Free calculators, scripts and checklists.", "tools", True, "tools/")
-    ctx.update({"ready_tools": [tool_view(rel, t) for t in tools_meta if t.get("ready")],
-                "soon_tools": [tool_view(rel, t) for t in tools_meta if not t.get("ready")]})
+    all_tools = [attach_downloads(rel, tool_view(rel, t)) for t in tools_meta]
+    ctx.update({
+        "ready_tools": [t for t in all_tools if not t.get("coming_soon")],
+        "soon_tools": [t for t in all_tools if t.get("coming_soon")],
+        "has_soon_tools": any(t.get("coming_soon") for t in all_tools),
+    })
     write(PUBLIC / "tools" / "index.html", render_template("tools.html", ctx))
     for t in tools_meta:
         rel = "../../"
+        tool = attach_downloads(rel, tool_view(rel, t))
         related_articles = [card(rel, a) for a in route if t["slug"] in as_list(a.get("related_tools"))][:4]
+        related_guides = [
+            guide_row(rel, guide_by_slug[s])
+            for s in as_list(tool.get("related_guides"))
+            if s in guide_by_slug and visible(guide_by_slug[s])
+        ]
         ctx = base_ctx(rel, f"{t['title'].rstrip('*')} · The Vending Business", t["summary"], "tools", True, f"tools/{t['slug']}/")
-        ctx.update({"tool": tool_view(rel, t), "related_articles": related_articles})
+        ctx.update({
+            "tool": tool,
+            "related_articles": related_articles,
+            "has_related_articles": bool(related_articles),
+            "related_guides": related_guides,
+            "has_related_guides": bool(related_guides),
+        })
         write(PUBLIC / "tools" / t["slug"] / "index.html", render_template("tool.html", ctx))
 
     # ---- Videos ----

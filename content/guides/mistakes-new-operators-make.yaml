@@ -188,6 +188,16 @@ related_guides:
 - used-machine-inspection
 - card-reader-installation
 - power-gfci-and-outlets
+downloads:
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
+- file: location-pitch-checklist.pdf
+  label: Location pitch & site checklist
+  note: PDF checklist
 sources:
 - n: 1
   title: >-

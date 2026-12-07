@@ -137,6 +137,10 @@ related_guides:
 - refrigeration-basics-and-troubleshooting
 - mdb-protocol-explained
 - choosing-a-machine-type
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
 sources:
 - n: 1
   title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'

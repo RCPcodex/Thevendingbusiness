@@ -1,0 +1,18 @@
+# Researched tool page (error-code research, Dec 6 2026). Data: assets/data/error-codes.json (each entry cites its source).
+who: Operators who open the door, press the service button on the control board, and see letters like IC or OPT instead of a motor count, or a card reader showing a V or M code.
+how:
+- Pick the machine brand, or leave it on "Not sure" to search every brand.
+- Optionally pick the model family. This matters, because the same letters can mean different things on different boards.
+- Type what the display shows, or click a code from the list that appears under the form. Spaces, dashes and upper or lower case do not matter.
+- Read what it means, the likely cause and the steps from the manual. Every answer links to the manufacturer page or manual it came from.
+- If your code is not listed, the page tells you where to find the right manual.
+body: Researched tool. A brand-then-code lookup built only from codes that the manufacturers publish in their own manuals and help pages (or distributor copies of those manuals, marked as such). It runs in your browser and does not send anything anywhere. Coverage is still growing; brands that do not publish a code list are left out rather than guessed at.
+has_calculator: false
+coming_soon: false
+data_file: error-codes.json
+related_guides:
+- manufacturer-manual-library
+- bill-validator-troubleshooting
+- coin-mechs-and-change
+- mdb-protocol-explained
+- refrigeration-basics-and-troubleshooting

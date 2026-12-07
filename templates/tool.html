@@ -12,6 +12,42 @@
   {% endif %}
   <div class="tool-layout">
     <div class="page-panel">
+      {% if tool.has_error_lookup %}
+      <div class="ec" id="ec-app">
+        <noscript><p class="notice"><strong>JavaScript is off</strong>The search box needs JavaScript. The full list of codes is further down this page, grouped by brand, so you can still find your code.</p></noscript>
+        <form class="ec-form" id="ec-form" autocomplete="off" novalidate>
+          <div class="ec-row">
+            <div class="ec-field">
+              <label for="ec-brand">1. Brand</label>
+              <select id="ec-brand"><option value="">Not sure: search all brands</option></select>
+            </div>
+            <div class="ec-field">
+              <label for="ec-family">2. Model family <span class="ec-opt">(optional)</span></label>
+              <select id="ec-family" disabled><option value="">Pick a brand first</option></select>
+            </div>
+          </div>
+          <div class="ec-field ec-codefield">
+            <label for="ec-code">3. What does the display show?</label>
+            <div class="ec-combo">
+              <input id="ec-code" type="text" role="combobox" aria-expanded="false" aria-controls="ec-list" aria-autocomplete="list" spellcheck="false" autocapitalize="none" placeholder="Try IC, OPT, SS 3, V01 or a number">
+              <ul id="ec-list" role="listbox" hidden></ul>
+            </div>
+          </div>
+          <button class="btn" type="submit">Look it up</button>
+        </form>
+        <p class="ec-meta">{{ tool.lookup_count }} entries from {{ tool.lookup_brand_count }} makers, each linked to its manual or help page. Last checked {{ tool.lookup_reviewed }}.</p>
+        <div id="ec-chips" class="ec-chips" aria-label="Codes for this brand"></div>
+        <div id="ec-results" aria-live="polite"></div>
+      </div>
+      <script type="application/json" id="ec-data">{{ tool.lookup_json|safe }}</script>
+      <script src="{{ rel }}assets/js/error-lookup.js" defer></script>
+      <div class="ec-quick">
+        <h2>The two you asked about</h2>
+        <p><strong>IC</strong> is an error: <em>inlet chute blocked</em>, meaning the coin changer has not sensed a coin in about 96 hours. It shows on the Royal Vendors, Vendo V-Max and USI CB700 controllers listed here. It clears itself when a coin is accepted. Check the coin chute for a blockage and drop a few test coins in.</p>
+        <p><strong>OPT</strong> is not an error. It is a menu: the options (or space-to-sales preset) screen in service mode. On a Wittern/Selectivend 3037 it is the vending options (force vend, multi vend, no cheat, bill escrow). On Royal and USI controllers, <strong>OPt1 to OPt9</strong> are space-to-sales presets. Nothing needs resetting.</p>
+        <p>The number you usually see first when you press the service button, such as <strong>16</strong>, is the motor count. If it is lower than your number of selections, a motor circuit is not complete.</p>
+      </div>
+      {% endif %}
       <h2>Who it’s for</h2>
       <p>{{ tool.who }}</p>
       <h2>How to use it</h2>
@@ -66,6 +102,15 @@
         {% for d in tool.downloads %}
         <a class="btn" href="{{ d.href }}" download="{{ d.filename }}">{{ d.label }}{% if d.note %} <span class="dl-note">({{ d.note }})</span>{% endif %}</a>
         {% endfor %}
+      </div>
+      {% endif %}
+      {% if tool.has_error_lookup %}
+      <h2 id="all-codes">Every code in the lookup, by brand</h2>
+      <p>This is the same data the search uses, so it also works if you would rather scroll. Open a brand to see its model families, with a link to the manual each list came from.</p>
+      {{ tool.lookup_static|safe }}
+      <div class="notice ec-notice">
+        <strong>Check your own manual before you replace parts</strong>
+        Codes differ between models and software versions. This lookup only lists codes read from the manuals and help pages linked on each entry, and it will never be a complete list. Power the machine down before reaching into the cabinet, a vend motor or a bill path. If your code is not here, use the <a href="{{ rel }}guides/manufacturer-manual-library/">manufacturer manual library</a> to find the right manual.
       </div>
       {% endif %}
     </div>

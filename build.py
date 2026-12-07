@@ -525,6 +525,36 @@ MANIFEST = """{
 """
 
 
+def error_lookup_view(tool: dict) -> dict:
+    """Inline JSON plus a static, crawlable table for tools that carry a lookup dataset
+    (the tool file sets data_file: <name>.json, stored under assets/data/)."""
+    path = ASSETS / "data" / tool["data_file"]
+    data = json.loads(path.read_text(encoding="utf-8"))
+    compact = json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")
+    src = data["sources"]
+    by_family: dict = {}
+    for c in data["codes"]:
+        by_family.setdefault(c["family"], []).append(c)
+    parts = []
+    for b in data["brands"]:
+        n = sum(len(by_family.get(f["id"], [])) for f in b["families"])
+        parts.append(f'<details class="ec-brand"><summary>{esc(b["name"])} <span class="ec-n">({n} entries)</span></summary>')
+        for f in b["families"]:
+            rows = by_family.get(f["id"], [])
+            s0 = src[f["source"]]
+            parts.append(f'<h4>{esc(f["name"])}</h4><p class="ec-src">Source: <a href="{esc(s0["url"])}" rel="noopener">{esc(s0["title"])}</a>, {esc(s0["publisher"])}.</p>')
+            parts.append('<div class="ec-tablewrap"><table class="ec-table"><thead><tr><th>Code</th><th>What it means</th><th>What to do</th></tr></thead><tbody>')
+            for c in rows:
+                fix = c.get("fix") or []
+                todo = " ".join(esc(x) for x in fix) if fix else "See the source manual."
+                parts.append(f'<tr><th scope="row">{esc(c["code"])}</th><td>{esc(c["meaning"])}</td><td>{todo}</td></tr>')
+            parts.append("</tbody></table></div>")
+        parts.append("</details>")
+    return {"has_error_lookup": True, "lookup_json": compact, "lookup_static": "".join(parts),
+            "lookup_count": len(data["codes"]), "lookup_brand_count": len(data["brands"]),
+            "lookup_reviewed": data["meta"]["last_reviewed"]}
+
+
 def as_list(v) -> list:
     if v is None:
         return []
@@ -857,6 +887,8 @@ def main() -> None:
         t["who"] = (t.get("who") or "").strip()
         t["body"] = (t.get("body") or "").strip()
         t["source_file"] = f"content/tools/{tool['slug']}.yaml"
+        if t.get("data_file"):
+            t.update(error_lookup_view(t))
         return t
 
     def section_view(rel: str, slug: str) -> dict:

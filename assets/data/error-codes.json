@@ -1,0 +1,4288 @@
+{
+ "meta": {
+  "title": "Vending machine error and status code lookup",
+  "version": 1,
+  "last_reviewed": "2026-12-06",
+  "disclaimer": "Codes differ by model and software version. This lookup only lists codes read from the manuals and help pages cited on each entry. If your code is not here, check your machine's own manual.",
+  "entry_count": 316
+ },
+ "sources": {
+  "royal-giii": {
+   "title": "G-III Operation and Service Manual (833025 Rev 19a)",
+   "publisher": "Royal Vendors",
+   "type": "manufacturer",
+   "url": "https://www.royalvendors.com/wp-content/uploads/2014/01/giiimanual.pdf",
+   "accessed": "2026-12-06"
+  },
+  "royal-merlin": {
+   "title": "Merlin IV Plus Operation and Service Manual",
+   "publisher": "Royal Vendors",
+   "type": "manufacturer",
+   "url": "https://www.royalvendors.com/wp-content/uploads/2014/01/mivplus.pdf",
+   "accessed": "2026-12-06"
+  },
+  "vendo-vmax": {
+   "title": "V-Max 9.2 Programming Section (VEC 9.2)",
+   "publisher": "Vendo (copy hosted by Vending World)",
+   "type": "distributor",
+   "url": "https://vendingworld.com/Manuals/Vendo/VEC%209.2.pdf",
+   "accessed": "2026-12-06"
+  },
+  "usi-cb700": {
+   "title": "CB700 Controller Programming",
+   "publisher": "USI / Wittern (copy hosted by Vending World)",
+   "type": "distributor",
+   "url": "https://www.vendingworld.com/Manuals/USI/CD700%20Controller%20Programming.pdf",
+   "accessed": "2026-12-06"
+  },
+  "wittern-3037": {
+   "title": "Can Drink Vendor, MDB Series, Service Manual (P/N 4209105, Sept 1997)",
+   "publisher": "Wittern / USI (copy hosted by Vending Concepts)",
+   "type": "distributor",
+   "url": "https://www.vendingconcepts.com/wp-content/uploads/2024/05/Wittern-USI-3037-manual.pdf",
+   "accessed": "2026-12-06"
+  },
+  "dn55": {
+   "title": "Glassfront Beverage Vender DN 55##/54##/35##/2145 Operation, Service, Parts, Troubleshooting Manual",
+   "publisher": "Dixie-Narco (copy hosted by Vend-Resource)",
+   "type": "manufacturer",
+   "url": "https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf",
+   "accessed": "2026-12-06"
+  },
+  "dn5800-4": {
+   "title": "Glassfront Vender DN5800-4, DN5800-E4, DN3800-4, DN3800-E4 manual",
+   "publisher": "Crane Merchandising Systems / Dixie-Narco (copy hosted by Vend-Resource)",
+   "type": "manufacturer",
+   "url": "https://www.vend-resource.com/sites/default/files/dixie-narco-bevmax-4-models-dn5800-dn3800-coke-manual.pdf",
+   "accessed": "2026-12-06"
+  },
+  "ams-sensit3": {
+   "title": "Sensit 3 Operation and Service Manual (L0118 Rev G)",
+   "publisher": "Automated Merchandising Systems (copy hosted by A&M Equipment Sales)",
+   "type": "distributor",
+   "url": "https://amequipmentsales.com/wp-content/uploads/manuals/pdf/AMS/AMS%20SENSIT%203%20MANUAL.pdf",
+   "accessed": "2026-12-06"
+  },
+  "seaga-env": {
+   "title": "EnVision vending machine manual (Rev 1.EL980 22.2)",
+   "publisher": "Seaga Manufacturing (copy hosted by WebstaurantStore)",
+   "type": "distributor",
+   "url": "https://www.webstaurantstore.com/documents/pdf/envision_manual_rev_122.pdf",
+   "accessed": "2026-12-06"
+  },
+  "mei-s2000": {
+   "title": "VN2300 / VN2500 Series 2000 Operation and Service Guide",
+   "publisher": "MEI (Internet Archive copy of the AECO Sales PDF)",
+   "type": "archive",
+   "url": "https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf",
+   "accessed": "2026-12-06"
+  },
+  "ap-120": {
+   "title": "Techni-Tips 120 Troubleshooting (software v4.0)",
+   "publisher": "Automatic Products International (copy hosted by Vending World)",
+   "type": "distributor",
+   "url": "https://www.vendingworld.com/Manuals/AP/120%20Trouble%20shooting.pdf",
+   "accessed": "2026-12-06"
+  },
+  "nayax-v": {
+   "title": "Understanding Cash Only Error Codes: V00, V01 & V02",
+   "publisher": "Nayax Help Center",
+   "type": "manufacturer",
+   "url": "https://nayax-u.nayax.com/article/understanding-cash-only-error-codes-v-00-v-70888",
+   "accessed": "2026-12-06"
+  },
+  "nayax-m": {
+   "title": "Understanding Modem Error Codes: M01, M02, M03, M05",
+   "publisher": "Nayax Help Center",
+   "type": "manufacturer",
+   "url": "https://nayax-u.nayax.com/article/understanding-modem-error-codes-m-01-m-02-71720",
+   "accessed": "2026-12-06"
+  },
+  "cantaloupe-g11": {
+   "title": "ePort G11 Installation Guide (Rev I)",
+   "publisher": "Cantaloupe",
+   "type": "manufacturer",
+   "url": "https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf",
+   "accessed": "2026-12-06"
+  },
+  "selectivend-3037-alt": {
+   "title": "Selectivend Model 3037 Cold Drink Vendor Service Manual (another revision)",
+   "publisher": "Manualzz (third-party host)",
+   "type": "third-party",
+   "url": "https://manualzz.com/doc/6334812/selectivend-model-3037-cold-drink-vendor-service-manual",
+   "accessed": "2026-12-06"
+  }
+ },
+ "brands": [
+  {
+   "id": "royal",
+   "name": "Royal Vendors",
+   "families": [
+    {
+     "id": "royal-giii",
+     "name": "G-III (4-button 'Eror' menu)",
+     "source": "royal-giii"
+    },
+    {
+     "id": "royal-merlin",
+     "name": "Merlin IV Plus",
+     "source": "royal-merlin"
+    }
+   ]
+  },
+  {
+   "id": "vendo",
+   "name": "Vendo / SandenVendo",
+   "families": [
+    {
+     "id": "vendo-vmax",
+     "name": "V-Max (VEC 9.2 controller)",
+     "source": "vendo-vmax"
+    }
+   ]
+  },
+  {
+   "id": "usi",
+   "name": "USI / Wittern",
+   "families": [
+    {
+     "id": "usi-cb700",
+     "name": "CB700 controller",
+     "source": "usi-cb700"
+    },
+    {
+     "id": "wittern-3037",
+     "name": "3037 can vendor (MDB series, 1997 manual)",
+     "source": "wittern-3037"
+    }
+   ]
+  },
+  {
+   "id": "dixie",
+   "name": "Dixie-Narco / Crane",
+   "families": [
+    {
+     "id": "dn55",
+     "name": "DN 55## / 54## / 35## / 2145 glassfront",
+     "source": "dn55"
+    },
+    {
+     "id": "dn5800-4",
+     "name": "DN5800-4 / DN3800-4 (BevMax 4)",
+     "source": "dn5800-4"
+    }
+   ]
+  },
+  {
+   "id": "ams",
+   "name": "AMS (Automated Merchandising Systems)",
+   "families": [
+    {
+     "id": "ams-sensit3",
+     "name": "Sensit 3 control board",
+     "source": "ams-sensit3"
+    }
+   ]
+  },
+  {
+   "id": "seaga",
+   "name": "Seaga",
+   "families": [
+    {
+     "id": "seaga-env",
+     "name": "EnVision",
+     "source": "seaga-env"
+    }
+   ]
+  },
+  {
+   "id": "ap",
+   "name": "Automatic Products",
+   "families": [
+    {
+     "id": "ap-120",
+     "name": "Model 120 series logic board (software v4.0)",
+     "source": "ap-120"
+    }
+   ]
+  },
+  {
+   "id": "mei",
+   "name": "MEI bill validators",
+   "families": [
+    {
+     "id": "mei-vn2500",
+     "name": "VN2300 / VN2500 (Series 2000)",
+     "source": "mei-s2000"
+    }
+   ]
+  },
+  {
+   "id": "coinco",
+   "name": "Coinco bill validators",
+   "families": [
+    {
+     "id": "coinco-bv",
+     "name": "Bill validator LED (as listed by Automatic Products)",
+     "source": "ap-120"
+    }
+   ]
+  },
+  {
+   "id": "nayax",
+   "name": "Nayax card readers",
+   "families": [
+    {
+     "id": "nayax-vpos",
+     "name": "VPOS Touch and similar (V and M codes)",
+     "source": "nayax-v"
+    }
+   ]
+  },
+  {
+   "id": "cantaloupe",
+   "name": "Cantaloupe (ePort)",
+   "families": [
+    {
+     "id": "cantaloupe-g11",
+     "name": "ePort G11 telemeter LEDs",
+     "source": "cantaloupe-g11"
+    }
+   ]
+  }
+ ],
+ "codes": [
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "nonE",
+   "type": "status",
+   "group": "Error menu",
+   "meaning": "No errors are stored since the last error reset.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Eror' code-level explanation"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "EE",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Excessive escrow: more than 255 escrow attempts since the last coin was accepted.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Check the escrow lever and its mechanism.",
+   "fix": [
+    "Go to Open-door Mode and wait 30 seconds, then manually clear the error.",
+    "If the vender returns to Sales Mode from Open-door Mode without input, replace the changer/acceptor.",
+    "If it stays in Open-door Mode and the cleared error does not return, the system may be okay."
+   ],
+   "clears": "Manually, or via HHC/Service Mode, or when the condition no longer exists."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "nJ",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Coin jam.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Jammed coins or another obstruction in the changer/acceptor.",
+   "fix": [
+    "Check the changer/acceptor for jammed coins or obstructions.",
+    "If you find none, replace the changer/acceptor."
+   ],
+   "clears": "Via HHC/Service Mode, or when the condition no longer exists."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "LA",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Low acceptance rate: more than 20% of the last 255 coins were rejected as slugs.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Dirt or obstruction in the acceptor; the manual also notes it can indicate cheating attempts.",
+   "fix": [
+    "Check the changer/acceptor for obstructions or dirt.",
+    "Drop coins in Sales Mode or Tube Fill Mode to test acceptance.",
+    "If no obstruction and acceptance looks okay, this may be cheating attempts.",
+    "If no obstruction and coins do not accept or acceptance is poor, replace the changer/acceptor."
+   ],
+   "clears": "Via HHC/Service Mode, or when the condition no longer exists."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer communication error (no communication with the coin changer).",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "MDB communication problem between the control board and the changer.",
+   "fix": [
+    "If a card reader or bill acceptor is installed, check whether it also shows 'rC' or 'bC'.",
+    "Unplug the machine, wait at least five seconds, and plug it back in.",
+    "If there is no 'rC' or 'bC' error: check the changer harness, then replace the changer.",
+    "If there is an 'rC' or 'bC' error: check the control board MDB harness."
+   ],
+   "clears": "Automatically when proper communication is established."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "tS",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Tube sensor error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Blockage in the changer tubes.",
+   "fix": [
+    "Check the changer tubes for blockage and clear it.",
+    "If you find no blockage, replace the changer."
+   ],
+   "clears": "Via HHC/Service Mode, or when the condition no longer exists."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "IC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Inlet chute blocked: no coins were sensed in the acceptor for over 96 hours.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "A blocked inlet chute. (Our reading of the definition: the trigger is only 96 hours with no coin sensed, so a spot where nobody pays with coins could also trip it.)",
+   "fix": [
+    "Check the inlet chute for blockage.",
+    "Drop coins in Sales Mode or Tube Fill Mode to test acceptance.",
+    "Clear any blockage. If none is found, replace the changer.",
+    "If acceptance is fine, the system is probably okay. If acceptance is low or the changer will not take coins, replace the changer."
+   ],
+   "clears": "Automatically when a coin is accepted; otherwise via HHC/Service Mode.",
+   "note": "The troubleshooting table in the manual says 'over 96 errors'; the code-level section says 96 hours, which is what other makers' manuals say too."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "tJXX",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Tube jam error (XX = the tube number).",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Blockage in the tubes or payout.",
+   "fix": [
+    "Check the changer tubes and payout for blockage and clear it.",
+    "If you find no blockage, replace the changer."
+   ],
+   "clears": "Via HHC/Service Mode, or when the condition no longer exists."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CrCH",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer ROM checksum error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Changer firmware memory error.",
+   "fix": [
+    "Unplug the machine, wait at least five seconds, and replug.",
+    "Manually clear the error.",
+    "If it does not clear, replace the changer."
+   ],
+   "clears": "Via HHC/Service Mode."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CSF",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer's scale factor is not valid for the machine configuration.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Mixed-country changer, bill acceptor or card reader models.",
+   "fix": [
+    "Make sure the changer, bill acceptor and card reader are all models for the same country.",
+    "Unplug the machine, wait at least five seconds, and replug.",
+    "If the models are compatible, replace the changer."
+   ],
+   "clears": "On power-up, or via HHC/Service Mode."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bC",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator communication error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "If a changer or card reader is installed, check whether it also shows 'CC' or 'rC'.",
+    "Unplug the machine and wait at least five seconds, then plug it back in.",
+    "If there is no 'CC' or 'rC' error: check the bill acceptor harness, then replace the bill acceptor.",
+    "If there is a 'CC' or 'rC' error: check the control board MDB harness."
+   ],
+   "clears": "Automatically when proper communication is established."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bFUL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Full bill stacker.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Make sure the bill cashbox is empty and properly closed and seated.",
+    "If the cashbox looks okay, replace the bill acceptor."
+   ],
+   "clears": "When the validator reports no errors and is enabled."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bILL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill acceptor motor is defective.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "No test is available. Replace the bill acceptor."
+   ],
+   "clears": "When the validator reports no errors and is enabled."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bJ",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill jam.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the bill acceptor for obstructions or dirt.",
+    "If you find none, replace the bill acceptor."
+   ],
+   "clears": "When the validator reports no errors and is enabled."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "brCH",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill acceptor ROM checksum error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Unplug the machine, wait at least five seconds, and replug.",
+    "Manually clear the error.",
+    "If it does not clear, replace the bill acceptor."
+   ],
+   "clears": "When the validator reports no errors and is enabled."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bOPn",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Open cash box.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check that the bill cashbox is closed and in the correct position.",
+    "If it looks okay, replace the bill acceptor."
+   ],
+   "clears": "When the validator reports no errors and is enabled."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bS",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill acceptor sensor error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the bill acceptor for obstructions or dirt.",
+    "If you find none, replace the bill acceptor."
+   ],
+   "clears": "On power-up, or via HHC/Service Mode."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CrC",
+   "type": "error",
+   "group": "Crdr (card reader)",
+   "meaning": "Card reader communication error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "If a changer or bill acceptor is installed, check whether it also shows 'CC' or 'bC'.",
+    "Unplug the machine, wait at least five seconds, and replug.",
+    "If there is no 'CC' or 'bC' error: check the card reader harness, then replace the card reader.",
+    "If there is a 'CC' or 'bC' error: check the control board MDB harness."
+   ],
+   "clears": "Automatically when proper communication is established."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CrXY",
+   "type": "error",
+   "group": "Crdr (card reader)",
+   "meaning": "Card reader error code XY: see the card reader's own manual for the meaning.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "No test is available. Refer to the card reader manual for the corrective action."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OC",
+   "type": "error",
+   "group": "OLn (online module)",
+   "meaning": "Online module communication: no communication for five seconds.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OnC",
+   "type": "error",
+   "group": "OLn (online module)",
+   "meaning": "Online network communication: the network is not responding; the online module cannot call out.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OI",
+   "type": "error",
+   "group": "OLn (online module)",
+   "meaning": "Online module internal problem causing improper functions.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rUC",
+   "type": "error",
+   "group": "rUnd (remote vend)",
+   "meaning": "Remote vend mechanism: no communication for five seconds.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SdC",
+   "type": "error",
+   "group": "S-d (selection/display device)",
+   "meaning": "Display device communication: no communication for five seconds.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SdXX",
+   "type": "error",
+   "group": "S-d (selection/display device)",
+   "meaning": "Error code number XX from the selection/display device: see that device's spec for the meaning.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SEnS",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Unplugged or defective temperature sensor.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the temperature sensor connection at the control board: plugged in, wired properly, pins making contact.",
+    "If it is unplugged, replug it. If it is miswired, replace the sensor.",
+    "If the connections are bad, repair them or replace the sensor if it cannot be repaired."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CoLd",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Temperature is 3°F (1.5°C) or more below the compressor cut-out setting.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check whether the refrigeration unit is running before you open the main door, and whether it cuts off when the door opens.",
+    "Make sure the door switch works.",
+    "Unplug one of the two white wires on the refrigeration relay. If the unit stops, check the sensor reading, the 'SetP' settings, and the two white wires for shorts from the board.",
+    "If the unit still runs, unplug one black wire; if it then stops, replace the refrigeration relay. (The manual adds heater-kit checks if one is installed.)"
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Hot",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Cabinet temperature is above the limit.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Do normal refrigeration troubleshooting; the manual points to its refrigeration troubleshooting flowchart."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Htr",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Heating system has failed to increase temperature 1°F (0.5°C) per hour.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Do normal refrigeration troubleshooting; the manual points to its refrigeration troubleshooting flowchart."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CnPr",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Compressor is not cooling within 30 minutes of turning on.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check whether the refrigeration unit is running before opening the main door. If it is running, clear the error and see whether it returns.",
+    "Open the door and confirm the door switch behaves normally (check the door switch circuit if not).",
+    "In 'rFrG', check the 'SetP' settings; set 'dSP' to 1 to show the temperature on the display and see whether it is correct.",
+    "In 'tESt', use 'rELy' to turn the compressor on. If it does not run (no relay click), check the two white wires from the board to the relay for voltage (24 VDC on one of them) and continuity on the other."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SSXX",
+   "type": "error",
+   "group": "SEL (selection switch)",
+   "meaning": "Selection switch XX has been closed for more than 25 seconds.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "cause": "Sticking button, sticking or defective switch, or a harness wired wrong or shorted.",
+   "fix": [
+    "Check the selection switch number in the detail code for a sticking button, a sticking or defective switch, or a wrong or shorted harness.",
+    "Correct it if found; otherwise replace the component."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "UAXX",
+   "type": "error",
+   "group": "StS (space-to-sales)",
+   "meaning": "Unassigned column: column XX is not assigned to a selection.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Open Space-to-Sales ('StoS'), go to Custom Space-to-Sales ('CStS'), and check all selections for the column shown.",
+    "Change the settings as required. It can be quicker to reset all space-to-sales settings."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "hS",
+   "type": "error",
+   "group": "UEnd (vend mechanism)",
+   "meaning": "Home sensor error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check that the chain has its four actuators ('rabbits') attached and that two of them have magnets pressed in.",
+    "Magnets must face the rear of the cabinet; if they face forward the chain is installed backward.",
+    "If the motor jerks but does not turn the chain, check the motor wiring; replace the vend motor assembly if nothing is found.",
+    "If the chain turns several times without stopping at the home sensor, check the sensor wiring for pinching or shorts; replace the home sensor if nothing is found."
+   ],
+   "clears": "Manually (HHC/Service Mode).",
+   "safety": "Power down before working on the chain or motor."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "EC",
+   "type": "error",
+   "group": "UEnd (vend mechanism)",
+   "meaning": "Encoder error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Vend from all columns and watch the actuators locate each column.",
+    "If the encoder is defective the motor cannot find the release levers; replace the vend motor assembly.",
+    "A sticky chain can also cause this; the manual points to 'Taking Care of the Vender' for chain cleaning."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rE",
+   "type": "error",
+   "group": "UEnd (vend mechanism)",
+   "meaning": "Rabbit error (actuator problem on the chain).",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Examine the four rabbits (actuators) on the chain: tightly mounted, none missing.",
+    "If one is missing, replace the chain assembly.",
+    "Make sure the upper run of the chain is above the stabilizers, and check chain alignment at the idler pulley and vend motor sprockets.",
+    "Replace the idler sprocket assembly or vend motor assembly if a sprocket is in the wrong position."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CS",
+   "type": "error",
+   "group": "Chut (chute sensor)",
+   "meaning": "Chute sensor has been active for more than five minutes.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Make sure the sensor is adjusted properly and only blinks on when product hits the delivery chute.",
+    "Adjust the sensor to factory spec (see 'Taking Care of the Vender', Section 5)."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CJXX",
+   "type": "error",
+   "group": "COLJ (column jam)",
+   "meaning": "Column jam error in column XX.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the column for a problem and correct it.",
+    "Check the release lever, pivot and pivot end for contamination and clean it.",
+    "Enter 'tESt' and vend once from the column. If two or more products come out, increase chute sensor sensitivity (turn the screw clockwise) or replace the chute sensor."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "dS",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Door switch error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check whether the door switch is sticking or miswired.",
+    "Check the two wires from the door switch to the control board for pinching or shorts.",
+    "Replace the door switch or repair/replace its harness."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "ACLo",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Average rectified voltage was under 22 VDC for at least 30 consecutive seconds (low AC).",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check for low voltage at the wall outlet, and at refrigeration start-up with everything else on the circuit running.",
+    "If you cannot find low voltage at the outlet, check the vender for shorts."
+   ],
+   "clears": "Manually (HHC/Service Mode)."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rAM",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Setup information is corrupted (RAM).",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "No test is available. If the error shows up frequently, replace the control board."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SF",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Scale factor error.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the changer harness connections and that the changer is plugged in and working.",
+    "Fix the harness or replace the changer if necessary."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "IS",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Machine inlet sensor blocked.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the changer harnessing for cut, pinched or crimped wires.",
+    "Replace the changer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Ib",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Machine inlet blocked.",
+   "source": "royal-giii",
+   "ref": "Section 5 troubleshooting table, printed pp. 38-41",
+   "fix": [
+    "Check the inlet for blockage.",
+    "If nothing is found, check the changer harnessing for cut, pinched or crimped wires.",
+    "Replace the changer if necessary."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Eror",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Error Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CPO",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Coin Payout Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "tUFL",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Tube Fill Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "tESt",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Test Vend Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "PASS",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Password Protection. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rtn",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Return to Sales Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CASH",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Cash Counter Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SALE",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Vend Counter Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CArd",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Card Vend Counter Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "toKn",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Token Vend Counter Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "FrEE",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Free Vend Counter Display Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "PrIC",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Selection Price Setting Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "StS",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Space to Sales Programming Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Con",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Machine Configuration Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "CCOC",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Correct Change Only. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "PrEU",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Preview Data Password Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "LAnG",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Language Selection Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "tinE",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Time/Date Setting Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "Lit",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Lighting Control Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rFrG",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Refrigeration Control Mode. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bLC1",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Block Selection Mode (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "bLC2",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Block Selection Mode (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "dISC",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Discount Setting Mode (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OVEr",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Manual Switch Over-ride Mode (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "SdEP",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "By-selection Setting Mode (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "rUnd",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Remote Vend Mechanism Routine (optional feature). This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, 'Code Levels' table"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OPt1",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Space-to-sales option 1 of 9 ('OPt1' to 'OPt9'). Pick one factory preset for which columns vend on each selection. 'CStS' is a custom setup and 'rStS' resets it. This is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, space-to-sales mode",
+   "note": "'OPt2' through 'OPt9' work the same way."
+  },
+  {
+   "brand": "royal",
+   "family": "royal-giii",
+   "code": "OPt",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "'OPt' followed by a number ('OPt1' to 'OPt9') is a space-to-sales option, one of nine factory presets for which columns vend on each selection. It is a menu prompt, not an error.",
+   "source": "royal-giii",
+   "ref": "Four-Button Programming, space-to-sales mode"
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer communication.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check changer harness connections."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "tS",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer tube sensor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the changer manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "IC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Inlet chute blocked.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check the vender's coin chute for blockage."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "tJ",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer tube jam.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check the changer's coin tubes and tube sensors."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CrCH",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer ROM checksum.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the changer manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CSF",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Invalid changer scale factor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the changer manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "EE",
+   "type": "error",
+   "group": "ACCE (acceptor)",
+   "meaning": "Excessive escrow.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check for a stuck coin return lever."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "nJ",
+   "type": "error",
+   "group": "ACCE (acceptor)",
+   "meaning": "Acceptor coin jam.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check for blockage or a dirty sensor in the acceptor."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "LA",
+   "type": "error",
+   "group": "ACCE (acceptor)",
+   "meaning": "Low acceptance rate.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the changer manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bC",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator communications.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check bill validator harness connections."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bFUL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator cash box full.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Remove bills from the cash box."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "biLL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator motor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the bill validator manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bJ",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill jam.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Remove the jammed bill or clean the bill sensors."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "brCH",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill acceptor ROM checksum error.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the bill validator manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bOPn",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator cash box open.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Close the bill acceptor cash box."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bS",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator sensor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Remove any obstruction or clean the sensors."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "bSF",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Invalid bill acceptor scale factor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the bill validator manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "rC",
+   "type": "error",
+   "group": "CArd (card reader)",
+   "meaning": "Card reader communications error.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check card reader harness connections."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "rSF",
+   "type": "error",
+   "group": "CArd (card reader)",
+   "meaning": "Invalid card reader scale factor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the card reader manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CrXY",
+   "type": "error",
+   "group": "CArd (card reader)",
+   "meaning": "Other card reader error.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Consult the card reader manufacturer."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CS",
+   "type": "error",
+   "group": "CHUt (chute)",
+   "meaning": "Chute sensor always on.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Adjust the chute sensor."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "UAxx",
+   "type": "error",
+   "group": "StS (space-to-sales)",
+   "meaning": "Unassigned column.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Correct the space-to-sales setting, if necessary."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "SEnS",
+   "type": "error",
+   "group": "FriG (refrigeration)",
+   "meaning": "Temperature sensor.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check for a cut or disconnected temperature sensor."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CoLd",
+   "type": "error",
+   "group": "FriG (refrigeration)",
+   "meaning": "Sensing temperature 3°F (1.5°C) below cut-out.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check for a welded contact in the refrigeration relay or a shorted wire from the board to the relay."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "CnPr",
+   "type": "error",
+   "group": "FriG (refrigeration)",
+   "meaning": "Not cooling within 30 minutes of cut-in.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check 'FrG' in programming and all wiring connections from the board to the refrigeration unit."
+   ]
+  },
+  {
+   "brand": "royal",
+   "family": "royal-merlin",
+   "code": "ACLo",
+   "type": "error",
+   "group": "FriG (refrigeration)",
+   "meaning": "Less than 95 VAC from the outlet for more than 30 minutes.",
+   "source": "royal-merlin",
+   "ref": "Section 5, 'Using the Vender's Error Code System' table, printed pp. 32-33",
+   "fix": [
+    "Check voltage at the wall outlet during the peak of the load with all units on the circuit running."
+   ]
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "nonE",
+   "type": "status",
+   "group": "Error menu",
+   "meaning": "No errors exist.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6"
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "Uend",
+   "type": "error",
+   "group": "Vend mechanism summary",
+   "meaning": "Vend mechanism summary error. Press ENTER for the detail code.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "note": "Summary code. Press ENTER to see the detail code under it. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CJXX",
+   "type": "error",
+   "group": "Vend mechanism",
+   "meaning": "Column jam in column XX.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Cleared by completing a test cycle for that column.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "dS",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Door switch error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the door closes.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "rAn",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "RAM check sum of service-mode settings.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when you change any service-mode setting.",
+   "note": "Printed 'rAn' in this manual. Royal's G-III manual lists the same RAM error as 'rAM'."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "ACLO",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "AC supply low.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "SF",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Scale factor incompatibility.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the scale factor is corrected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "IS",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Machine inlet chute sensor is blocked.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the blockage is removed.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "Ib",
+   "type": "error",
+   "group": "Ctrl (control system)",
+   "meaning": "Machine inlet chute is blocked.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the changer detects a coin.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "SLXX",
+   "type": "error",
+   "group": "SEL (selection switch)",
+   "meaning": "Selection switch error in switch XX.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the switch opens.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "UAXX",
+   "type": "error",
+   "group": "StS (space-to-sales)",
+   "meaning": "Unassigned column: column XX.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the column is assigned.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "No changer communication.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when proper communication returns.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "tS",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Tube sense error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the changer is corrected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "IC",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer inlet chute blocked.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when a coin is sensed.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "tJXX",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Tube payout jam in coin type XX.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the changer is corrected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CrCH",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Changer ROM check sum error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the changer is corrected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "EE",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Excessive escrow attempts.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when a valid coin is sensed.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "nJ",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Coin jam.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when a coin is sensed.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "LA",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Acceptance rate below 80%.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the acceptance rate improves above 80%.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "dIS",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Disconnected acceptor.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the acceptor is properly connected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "rout",
+   "type": "error",
+   "group": "CHAr (coin changer)",
+   "meaning": "Coin routing error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when a coin is routed properly.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bC",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "No bill validator communication.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when proper communication returns.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bFUL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator stacker full.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the machine receives a stacker command.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bILL",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Defective bill validator motor.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the validator becomes enabled.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bJ",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator jammed.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the validator becomes enabled.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "brCH",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator ROM check sum error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the validator becomes enabled.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bOPn",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator stacker is open or out of position.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the validator becomes enabled.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "bS",
+   "type": "error",
+   "group": "bUAL (bill validator)",
+   "meaning": "Bill validator sensor error.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the validator becomes enabled.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CrC",
+   "type": "error",
+   "group": "Crdr (card reader)",
+   "meaning": "No card reader communication.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when proper communication returns.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CrXY",
+   "type": "error",
+   "group": "Crdr (card reader)",
+   "meaning": "Card reader non-transient error: code X, sub-code Y.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the error stops being reported.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "SEnS",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Temperature sensor defective or unplugged.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the sensor is detected.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "COLd",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Cabinet temperature 3°F below the low limit.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when temperature rises above the low limit.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "Hot",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Cabinet temperature 3°F above the high limit.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when temperature falls below the upper limit.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "CnPr",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Cooling system not cooling.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the system cools 1°F per hour.",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "vendo",
+   "family": "vendo-vmax",
+   "code": "Htr",
+   "type": "error",
+   "group": "rFrG (refrigeration)",
+   "meaning": "Heating system not heating.",
+   "source": "vendo-vmax",
+   "ref": "'Error Codes' table, programming section p. CP-6",
+   "clears": "Clears when the system cools 1°F per hour (as printed in the manual).",
+   "note": "This manual lists meanings and when each code clears, but no repair steps. Hold ENTER for 2 seconds on a displayed code to clear it."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "SS1",
+   "type": "error",
+   "group": "Selection switch",
+   "meaning": "'SS 1' to 'SS 12': select switch closed (stuck button). The number is the button.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps.",
+   "match": "^ss[ \\-]?([1-9]|1[0-2])$"
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "CC",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Changer communication.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "TS",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Changer tube sensor.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "IC",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Inlet chute blocked.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "tJ",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Changer tube jammed.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "CrCh",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Changer ROM checksum.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "EE",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Excessive escrow.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "nJ",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Coin acceptor jammed.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "LA",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "Low acceptance rate.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "CS",
+   "type": "error",
+   "group": "Vend",
+   "meaning": "Chute sensor always on.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "DAxx",
+   "type": "error",
+   "group": "Space to sales",
+   "meaning": "Column double assigned.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "UAxx",
+   "type": "error",
+   "group": "Space to sales",
+   "meaning": "Column unassigned.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "bS",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Bill validator sensor.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "biLL",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Bill validator motor.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "bJ",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Bill jammed.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "bOPn",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Open bill cash box.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "bFUL",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Full bill cash box.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "bC",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "Bill validator communication.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "SEnS",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "Temperature sensor.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "CoLd",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "Sensing temperature 3 degrees under cut-out.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "CnPr",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "Not cooling within 30 minutes of cut-in.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "ACLo",
+   "type": "error",
+   "group": "Power",
+   "meaning": "Less than 95 volts for more than 30 minutes.",
+   "source": "usi-cb700",
+   "ref": "Table 2, Possible Error Codes (p. 3)",
+   "clears": "Hold UP or DOWN (A or B) for 2 seconds while the code is displayed to clear it.",
+   "note": "The manual lists the code and its meaning but no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "nonE",
+   "type": "status",
+   "group": "Error menu",
+   "meaning": "No errors were found in the controller's pre-check.",
+   "source": "usi-cb700",
+   "ref": "Errors Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "usi-cb700",
+   "code": "opt",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "'opt #' (for example 'opt 0') is a factory space-to-sales preset in the Space to Sales mode ('StoS'). It is a menu choice, not an error.",
+   "source": "usi-cb700",
+   "ref": "Space to Sales Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "16",
+   "type": "status",
+   "group": "Service-mode display",
+   "meaning": "The first press of the Service Mode button shows the motor count, such as '16'. The number is the count of working motors the controller found, and it should equal the number of selections. If the count does not match the number of selections, the electrical circuit of all motors is not complete.",
+   "source": "wittern-3037",
+   "ref": "Table 2 and Motor Count Mode",
+   "note": "Test vend each selection ('dtS' or 'dtA') to find which motor is not working."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "CPO",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Coin Pay Out mode (second press of the Service Mode button).",
+   "source": "wittern-3037",
+   "ref": "Table 2 and Coin Pay Out Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "dtS",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Delivery Test a Single selection (third press). If the motor fails, a diagnostic code from Table 4 displays.",
+   "source": "wittern-3037",
+   "ref": "Table 2; Table 4"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "dtA",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Delivery Test All selections (fourth press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "SPr",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Set Price mode (fifth press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "Opt",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Vending Options mode (press the Service Mode button six times). It shows four on/off options: 1 Force Vend, 2 Multi Vend, 3 No Cheat, 4 Bill Escrow. It is a settings menu, not an error and not something to reset.",
+   "source": "wittern-3037",
+   "ref": "Table 2; Vending Options Mode and Table 5",
+   "fix": [
+    "Press selection button 1 to scroll forward through the options (or 2 to go back).",
+    "Press selection button 3 to toggle the displayed option between 0 (off) and 1 (on).",
+    "Press any other button to exit."
+   ],
+   "note": "Another revision of the Selectivend 3037 manual (third-party copy) describes eight options in the Options mode (it adds alternate-vend column settings and slow coin payout). Check the manual for your machine's revision."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "StoS",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Space to Sales mode (seventh press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "Frig",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Listed as 'Not Used' in this manual (eighth press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "CASH",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Accumulated Cash display (ninth press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "Vend",
+   "type": "mode",
+   "group": "Service-mode menu",
+   "meaning": "Vends by Selection display (tenth press).",
+   "source": "wittern-3037",
+   "ref": "Table 2, Service Mode"
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "S-xx",
+   "type": "error",
+   "group": "Service-mode display",
+   "meaning": "A selection button is stuck. xx is the button number. It shows after the motor count.",
+   "source": "wittern-3037",
+   "ref": "Motor Count Mode",
+   "note": "The manual gives the meaning only, no repair steps."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "None",
+   "type": "error",
+   "group": "Motor test result (dtS)",
+   "meaning": "Motor test result shown by 'dtS': motor current not detected.",
+   "source": "wittern-3037",
+   "ref": "Table 4, Motor Error Codes",
+   "cause": "Motor is missing or open-circuited."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "Err1",
+   "type": "error",
+   "group": "Motor test result (dtS)",
+   "meaning": "Motor did not go up onto the cam within the first second of a vend cycle.",
+   "source": "wittern-3037",
+   "ref": "Table 4, Motor Error Codes",
+   "cause": "Motor home switch is not actuating or is faulty.",
+   "note": "Test vending a flagged selection resets the flag if the motor completes the vend cycle."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "Err2",
+   "type": "error",
+   "group": "Motor test result (dtS)",
+   "meaning": "Motor did not return to home.",
+   "source": "wittern-3037",
+   "ref": "Table 4, Motor Error Codes",
+   "cause": "Motor home switch is not actuating or is faulty.",
+   "note": "Test vending a flagged selection resets the flag if the motor completes the vend cycle."
+  },
+  {
+   "brand": "usi",
+   "family": "wittern-3037",
+   "code": "jA",
+   "type": "error",
+   "group": "Motor test result (dtS)",
+   "meaning": "Motor was previously logged as jammed, or drew excessive current during this vend cycle and will be logged as jammed.",
+   "source": "wittern-3037",
+   "ref": "Table 4, Motor Error Codes",
+   "cause": "Motor is stuck, blocked or shorted.",
+   "note": "Test vending a flagged selection resets the flag if the motor completes the vend cycle.",
+   "safety": "The manual warns not to turn the helix by hand on this DC-motor machine; you can damage the motor."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "NO ERROR",
+   "type": "status",
+   "group": "LIST ERRORS",
+   "meaning": "No errors have occurred.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18"
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "COIN ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A fault message from the coin mechanism.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "note": "The display message is general. The coin mech's own manual tells you what its fault means.",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "BILL ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A fault message from the bill validator.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "CARD ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A fault message from the card reader.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "MDB ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A communication error between the control board and the peripherals.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "MEM ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A problem with the program memory or associated components. This is a fatal error and shuts the machine down.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "cause": "Usually a controller battery that needs replacing, or a master reset after changing the controller EPROM or doing a manual master reset.",
+   "fix": [
+    "After clearing the error, reprogram the vender, because all options will have been reset."
+   ],
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "VEND ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "One or more channels/solenoids are out of service.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "fix": [
+    "Press A to see the first channel/solenoid with a problem, and keep pressing A for more.",
+    "Repair all problems, then run the SELF TEST to return the listed channel/solenoid to service."
+   ],
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "PWR OUT",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "An interruption of power to the controller board. Press A to see the date and time of the last five outages, newest first.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "LOW 28V",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A problem with the controller board's 28 volt power supply. This is a fatal error and puts the vender out of service until resolved.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "ROW a ERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "Row drive 'a' (A to F) failed during the last test firing. Only occurs during the SELF TEST.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "cause": "The controller board found a short or a very high current condition.",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors.",
+   "match": "^row[ \\-]?[a-f][ \\-]?err$"
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "COLnERR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "Column driver 'n' (1 to 9) shorted or drew very high current during the last test firing. Fatal; puts the vender out of service until resolved.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors.",
+   "match": "^col[ \\-]?[1-9][ \\-]?err$"
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "OVER CUR",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "An over-current condition has occurred (for example a shorted component or low power). Serious.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "fix": [
+    "If it comes back after CLEAR ERRORS, further troubleshooting is required."
+   ],
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "TEMP SEN",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A temperature sensor failure while health control is enabled.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "HEALTH T",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "The temperature in the vender did not reach 41°F within 30 minutes after the door was closed.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "HEALTH C",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "The temperature went above 41°F since the last door closure, or stayed above 41°F for longer than 15 minutes.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "NO KEYPAD",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A failure of the keypad or its cable. Shows on power-up and stays until the problem is resolved.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "BAD RAM",
+   "type": "error",
+   "group": "LIST ERRORS",
+   "meaning": "A problem with the control board.",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18",
+   "clears": "Enter TEST MODE (press the blue Service button twice), press B for LIST ERRORS, press * for the next error. At END LIST, press CLR to clear all listed errors."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn55",
+   "code": "END LIST",
+   "type": "status",
+   "group": "LIST ERRORS",
+   "meaning": "You have scrolled through every present error. Press CLR to clear them (display shows OK).",
+   "source": "dn55",
+   "ref": "LIST ERRORS explanations, p. 17-18"
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "HORIZ",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "X (horizontal) motor issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "VERT",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Y (vertical) motor issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "PICKI",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Picker home switch issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "PICKO",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Picker out switch issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "PICKRS",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Picker return spring issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "PORT",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Port door switch or board issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "VS",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Port vend sensor board issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "XHOME",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "X (horizontal) motor home switch issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "YHOME",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Y (vertical) motor home switch issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "MOTOR",
+   "type": "error",
+   "group": "Vend Mechanism",
+   "meaning": "Port or delivery cup motor issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Door Switch",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "A door switch has been in the open position for more than 1 hour.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "RAM Checksum",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "The checksum for the service-mode settings memory has been corrupted.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Scale Factor",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "A peripheral has introduced a scaling factor that is incompatible with the current setting.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "FRAM",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "Memory module read/write error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "RTC",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "Real-time clock read/write error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Low Battery",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "Low battery issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "PWROUT",
+   "type": "error",
+   "group": "Control System",
+   "meaning": "Power was lost.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Changer Comm",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Changer communication error: no communication for more than 2 seconds.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Tube Sense",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Tube sensor error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Changer Inlet",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Inlet chute blocked: no coins sensed in the acceptor for 96 hours.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Tube Jam #",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Tube jam error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Changer ROM",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Changer ROM check sum error (failed changer).",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Excessive Escrow",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Excessive escrow attempts: more than 255 since the last coin was sensed.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Coin Jam",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "A coin jam reported by the coin mech.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Low Acceptance",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "Low coin acceptance rate: less than 80%.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Acceptor Disconnected",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "An acceptor is unplugged.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Coin Routing Err",
+   "type": "error",
+   "group": "Changer",
+   "meaning": "A coin was mis-routed.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Val Comm",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "Bill validator communication error: no communication for more than 5 seconds.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Stack Full",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "The bill stacker is full.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Motor Error",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "Defective motor in the validator.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Jam",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "A bill jam in the validator.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Val ROM",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "Check sum error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Stack Open",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "Open stacker.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Bill Sense Err",
+   "type": "error",
+   "group": "Bill Validator",
+   "meaning": "Bill validator sensor error.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Card Reader Comm",
+   "type": "error",
+   "group": "Card Reader",
+   "meaning": "No card reader communication for 5 seconds.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Card Reader #",
+   "type": "error",
+   "group": "Card Reader",
+   "meaning": "The most recent 'non-transient error' from the card reader (failed card reader).",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "On Line Network",
+   "type": "error",
+   "group": "OLM (on-line module)",
+   "meaning": "Error reported by the on-line module.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "On Line Internal",
+   "type": "error",
+   "group": "OLM (on-line module)",
+   "meaning": "Error reported by the on-line module.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Remote Vend Comm #",
+   "type": "error",
+   "group": "Remote Vend Mech",
+   "meaning": "No communication for 5 seconds with the remote vend mech at address #.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "SATC",
+   "type": "error",
+   "group": "SAT (satellite device)",
+   "meaning": "Satellite communication issue.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "BADM",
+   "type": "error",
+   "group": "SAT (satellite device)",
+   "meaning": "Bad motor reported.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "MISM",
+   "type": "error",
+   "group": "SAT (satellite device)",
+   "meaning": "Missing motor reported.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Select/Display Comm",
+   "type": "error",
+   "group": "Selection / Display",
+   "meaning": "No communication to the selection/display device for five seconds.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Temp Sense Err",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "The temperature sensor is defective or unplugged.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Temp Too Cold",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "Cabinet temperature is below the lower limit (the manual gives the margin in degrees F).",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Temp Too Hot",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "Cabinet temperature is above the upper limit (the manual gives the margin in degrees F).",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Not Cooling",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "The cooling system failed to lower the temperature at the manual's stated rate per hour while the compressor is running.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Health Timer",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "The initial pull-down time has not met the health timer constraints. See the manual's Health Timer section.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "dixie",
+   "family": "dn5800-4",
+   "code": "Health Code",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "The health code cooling constraints have not been met. See the manual's Health Timer section.",
+   "source": "dn5800-4",
+   "ref": "'Error Codes' routine, manual pp. 10-12 of 104",
+   "clears": "Fix the cause, then press and hold key 4 for 2 seconds while the code is showing.",
+   "note": "This manual lists the message and its meaning but no repair steps. Press 4 at 'Error Codes' to open the list, 2 or 3 to scroll, 4 again for detail."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "HS1",
+   "type": "error",
+   "group": "OUT OF SERVICE",
+   "meaning": "Out of service: the internal temperature rose above 41°F for 15 minutes.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "The power was disconnected, the door was not closed completely, or the refrigeration system needs service or cleaning.",
+   "fix": [
+    "Check and clean the screens.",
+    "Check the door switch operation.",
+    "Check DATA LOGS in service mode for more information."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "HS2",
+   "type": "error",
+   "group": "OUT OF SERVICE",
+   "meaning": "Out of service: the internal temperature did not cool to 41°F within 30 minutes after closing the door.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "The door was open too long, warm product was loaded, the door was not closed completely, power was out, or the refrigeration system needs service or cleaning.",
+   "fix": [
+    "Check and clean the screens.",
+    "Check DATA LOGS in service mode for more information."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "HS3",
+   "type": "error",
+   "group": "OUT OF SERVICE",
+   "meaning": "Out of service: the door switch was open more than 30 minutes.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "The door was not closed properly.",
+   "fix": [
+    "Close the door.",
+    "If proper operation is not restored, replace the door switch.",
+    "Check for '-' when pressing the * key."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "X STUCK",
+   "type": "error",
+   "group": "Keypad",
+   "meaning": "Keypad selection button X has been depressed for more than 2 minutes.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "A stuck button or dirt around the buttons.",
+   "fix": [
+    "Clear obstructions or dirt around the selection buttons and make sure they move freely.",
+    "If that does not fix it, replace the keypad."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "PROD-SENSOR",
+   "type": "error",
+   "group": "Vend sensor",
+   "meaning": "The product sensor is blocked or disconnected.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "Product or objects in the bottom of the delivery bin, or in the sensor openings at the ends of the bin; or a loose harness.",
+   "fix": [
+    "Remove any products or other objects in the bottom, or in the sensor openings at the ends of the delivery bin.",
+    "Check the sensor harness connections."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "SENSIT BLOCKED",
+   "type": "error",
+   "group": "Vend sensor",
+   "meaning": "The vend sensor is blocked or its lens is fogged.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "Obstruction in the sensor path or a fogged lens.",
+   "fix": [
+    "Remove any obstructions from the path of the sensor."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "SENSIT DISCONNECTED",
+   "type": "error",
+   "group": "Vend sensor",
+   "meaning": "The vend sensor is disconnected.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "A loose or unplugged sensor harness.",
+   "fix": [
+    "Check all sensor harness connections."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "HOME ERROR",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "Motor switch problem.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "Wrong motor type, bad connections, or wrong motor set-up.",
+   "fix": [
+    "Check for the correct motor type.",
+    "Check for proper connections.",
+    "Check for the correct motor set-up (Section 6.8 of the manual)."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "MOTOR JAMMED",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "Excessive current draw on the selection shown in the sub-level error.",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "A jammed product, helix or motor.",
+   "fix": [
+    "Disconnect power to the vendor or control board before freeing a jammed helix or motor.",
+    "Clear any jammed product from the indicated columns.",
+    "To reset: enter service mode, choose Tray Setup, press 1, then *, then 3. The control will try to run the jammed motors and put any motor it had removed back in the matrix."
+   ],
+   "clears": "Fix the cause first, then press 0 to clear the code. If it was cleared without fixing, briefly turning the power off brings it back.",
+   "safety": "Energized vend motors can turn a helix with considerable torque (entrapment hazard). Disconnect power and restrain the helix before freeing product.",
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "ams",
+   "family": "ams-sensit3",
+   "code": "CLEAN SCREEN",
+   "type": "status",
+   "group": "Reminder",
+   "meaning": "Reminder generated by the control board. Not an error; an aid for the service person (Section 8.5).",
+   "source": "ams-sensit3",
+   "ref": "Section 7.3, Error Codes: Causes and Solutions (pp. 7-2 to 7-3)",
+   "cause": "Scheduled reminder.",
+   "fix": [
+    "Clean the condenser screens as the manual describes."
+   ],
+   "note": "Enter service mode with the mode switch at the lower right of the control board. # = next error, 1 = sub-level errors (including MDB devices), 2 = date/time of last occurrence, 0 = clear."
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC Settings Reset",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "The VMC has been reset to factory default.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "If a software upgrade was just performed, the VMC went back to default settings. Change your prices and other settings as required.",
+    "Cycle power and verify your changes and any error messages."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC Door Switch",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "The door switch has been seen as open for longer than the allowed time.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the door switch for correct operation.",
+    "Check the door wire harness."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC Scale Factor",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "Conflict with one or more MDB settings from the installed MDB devices.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Review the manuals and settings for the installed MDB devices to make sure they are compatible."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC Selection SW",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "A keypad selection button is stuck in the depressed position.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Find out why the keypad button is stuck and repair it."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC Low AC",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "Incoming AC power is lower than needed to run the machine properly.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Determine why the voltage is low.",
+    "Remove any voltage-reducing devices not authorized by the vending machine manufacturer."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "VMC RAM Checksum",
+   "type": "error",
+   "group": "VMC",
+   "meaning": "A RAM checksum error: accounting data or a VMC setting was in error. The VMC uses a backup copy where possible.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the VMC settings and accounting data.",
+    "Cycle power and recheck the error messages."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor [Number] Open",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "The indicated motor, or its harness, has an open electrical connection.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the motor and motor harness for open connections.",
+    "Test vend the motor. Replace if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor [Number] Short",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "The motor or its harness has an electrical short.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the motor and harness for a short. Replace if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor [Number] Home Sns",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "The motor home switch was not detected while the motor was running. May also indicate a motor jam.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the motor type service-mode setting, the motor, the motor switch, and then the spiral for blockage.",
+    "Test vend the selection motor if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor [Number] Jam",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "A motor jam has been detected.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the motor and spiral for blockage."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor [Number] Errors",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "One or more motor errors have been detected.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Test vend the selection motor and review the motor open, short, home switch and jam conditions."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Motor Under Voltage",
+   "type": "error",
+   "group": "Motor",
+   "meaning": "The detected motor voltage is not high enough to run the selection motors.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Test vend the selection motor for correct operation.",
+    "Replace the motor. Replace the VMC."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Refrig Sensor # Open",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "A temperature sensor or its harness has an open electrical connection (# = sensor number).",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the sensor and harness for open connections and for sensor readings.",
+    "Replace the sensor if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Refrig Sensor # Short",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "A temperature sensor or its harness has an electrical short.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the sensor and harness for shorted connections. Replace if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Refrig Health Safety",
+   "type": "error",
+   "group": "Refrigeration",
+   "meaning": "The cabinet temperature and time limit settings have been exceeded.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the sensor readings and the harness for shorted connections.",
+    "Replace the sensor if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Optical Sensor Error",
+   "type": "error",
+   "group": "Vend sensor",
+   "meaning": "The vend sensor is blocked, out of alignment or not detected.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the sensor and its harness for open connections and for sensor readings.",
+    "Replace the sensor if necessary."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Comm",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The VMC has no communication with the coin changer.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the MDB harness to the changer.",
+    "Check for power on the changer. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Tube Sns",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported a tube sensor error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Inlet",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported an acceptor blockage.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the changer tubes. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Tube Jam",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported a tube payout error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the changer tubes. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech ROM",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported a program memory error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Excess Esc",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported a large number of coin escrow requests.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the changer escrow lever position."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Coin Jam",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported a coin jammed in the coin path.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the changer coin path. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Low Accept",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The VMC has seen a low acceptance rate on coins.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Review the inserted coins. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Accpt Disc",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer has reported that the coin validation acceptor is disconnected.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Reconnect the changer's acceptor. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Coin Mech Route Err",
+   "type": "error",
+   "group": "Coin changer",
+   "meaning": "The coin changer reported that a coin did not follow the correct path.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the changer coin path. See the changer service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Comm",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The VMC has no communication with the bill validator.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the MDB harness to the validator.",
+    "Check for power on the validator."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Stack Full",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The bill validator has reported that the stacker is full of bills.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the bill stacker box for bills. See the validator service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Motor Err",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The bill validator reports a validator motor error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "See the validator service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Jam",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The bill validator reports a bill stuck in the bill path.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the validator bill path for bills. See the validator service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Stack Open",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The bill validator reports that the bill box is open or not installed.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the bill stacker box for an open lid. See the validator service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Bill Val Sensor Err",
+   "type": "error",
+   "group": "Bill validator",
+   "meaning": "The bill validator reports a sensor error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "See the validator service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Card RDR1 or 2 Comm",
+   "type": "error",
+   "group": "Card reader",
+   "meaning": "The VMC has no communication with the card reader.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "Check the MDB harness to the card reader.",
+    "Check for power on the card reader."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Card RDR1 or 2 Err",
+   "type": "error",
+   "group": "Card reader",
+   "meaning": "The card reader reports an error.",
+   "source": "seaga-env",
+   "ref": "'Error Code Messages' tables, pp. 48-51",
+   "fix": [
+    "See the card reader service manual."
+   ]
+  },
+  {
+   "brand": "seaga",
+   "family": "seaga-env",
+   "code": "Vend Error",
+   "type": "status",
+   "group": "Customer display (FAQ)",
+   "meaning": "Customer-facing message: the machine vended, showed 'Vend Error', then refunded or let the customer pick another selection. Means a vend motor problem: the motor's home switch signal did not come back in time.",
+   "source": "seaga-env",
+   "ref": "Troubleshooting Q&A, pp. 55-56",
+   "cause": "An individual motor, the tray wire harness, or a connection between the tray and the control board.",
+   "fix": [
+    "If a whole tray does this, suspect the tray harness or a connection back to the controller.",
+    "If a single motor, the motor count in service mode will be short.",
+    "Swap the tray harness plugs between two trays (with the same number of selections). If the problem follows the tray, suspect the motor or tray harness; if it stays with the receptacle, the fault is between that receptacle and the control board."
+   ]
+  },
+  {
+   "brand": "ap",
+   "family": "ap-120",
+   "code": "Make Another Selection",
+   "type": "status",
+   "group": "Display message",
+   "meaning": "The logic board has shut down this selection because the motor stalled, was unable to vend, or did not get to the home position the last time it was vended.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120 flowchart",
+   "fix": [
+    "Check whether the spiral appears to be at the home position.",
+    "If not, turn the spiral half way by hand and close the door; see whether the motor goes back to the home position.",
+    "Test vend the motor and see whether it runs."
+   ],
+   "note": "Follow Automatic Products' full flowchart for later steps; this entry lists only the first questions it asks.",
+   "safety": "Power down the machine before reaching in. Some makers (for example Wittern on its 3037 and AMS on Sensit) warn against turning a helix by hand."
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "LED on solid",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Enabled and ready to accept a bill.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "No action necessary."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "LED off",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "No power has been applied to the unit.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Check that power is applied."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "1 flash",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Something is obstructing the bill path.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Remove the magazine and LED housing and inspect for foreign material."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "2 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "The unit is not enabled by the machine.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Verify the configuration.",
+    "Check the coin tube levels in the coin changer and the option switches in the coin changer.",
+    "Many machines disable the bill acceptor if the door is open and the door switch is not activated, or if the machine is out of product."
+   ],
+   "note": "Most often the machine is telling the validator not to accept, not a validator fault."
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "3 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "The bill path needs cleaning for best performance.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Remove the magazine and LED housing and follow the manual's cleaning instructions."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "4 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Something is obstructing the bill path.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Remove the LED housing and look at the bill path on the housing and inside the unit for foreign material; clean as necessary."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "5 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "The magazine is removed (the unit will not accept without it).",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Reinstall the magazine."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "Continuous slow flashing",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "The unit is defective.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Replace the unit."
+   ]
+  },
+  {
+   "brand": "mei",
+   "family": "mei-vn2500",
+   "code": "Continuous fast flashing",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "The magazine is full of money.",
+   "source": "mei-s2000",
+   "ref": "LED status table, Maintenance section",
+   "fix": [
+    "Remove the money from the magazine."
+   ]
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "LED on solid",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Validator thinks it is functional.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "Per AP's table: replace the validator."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "1 flash",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Bill box full.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "Replace the validator (as printed in AP's table)."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "2 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Not used.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "No action given."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "3 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Check the bill path.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "Clear a bill jam; if none, the sensor is bad."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "4 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "All bill accept switches are off.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "Set the switches to short pulse and set the bill denominations to be accepted."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "coinco",
+   "family": "coinco-bv",
+   "code": "5 flashes",
+   "type": "status",
+   "group": "Status LED",
+   "meaning": "Bill jam or sensor error.",
+   "source": "ap-120",
+   "ref": "Techni-Tips 120, Coinco Bill Validator LED table",
+   "fix": [
+    "Clear a bill jam; if none, the sensor is bad."
+   ],
+   "note": "This table is Automatic Products' summary for a Coinco validator in its machines. Flash meanings differ from MEI/Mars units; check your validator's own guide."
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "V00",
+   "type": "error",
+   "group": "Nayax 'V' codes (vending side)",
+   "meaning": "No MDB signal reaches the Nayax device from the vending machine, so every cashless attempt fails. Shows with 'Cash Only' or 'Cashless Out of Order'.",
+   "source": "nayax-v",
+   "ref": "Help Center article",
+   "cause": "Most likely a loose or faulty MDB cable. Less obvious: cashless not enabled on the machine's board, or the device set to the wrong protocol (often after a board swap or firmware update).",
+   "fix": [
+    "Check and reseat the VMC and MDB cables.",
+    "If it persists, confirm cashless is enabled on the VMC board and reset the device's communication parameters in Nayax Core.",
+    "Run one small test transaction to confirm."
+   ]
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "V01",
+   "type": "error",
+   "group": "Nayax 'V' codes (vending side)",
+   "meaning": "The MDB connection exists but is inactive: the VMC has not finished initializing.",
+   "source": "nayax-v",
+   "ref": "Help Center article",
+   "cause": "The VMC is still in its startup sequence (often right after a power cycle), or the device's MDB Flags setting is not correct (it then never clears on its own).",
+   "fix": [
+    "Set MDB Flags to '06 Ignore + Pre Selection' on the device through Nayax Core or MoMa (Nayax says this resolves most V01 cases).",
+    "Give the VMC a couple of minutes after applying the setting."
+   ]
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "V02",
+   "type": "error",
+   "group": "Nayax 'V' codes (vending side)",
+   "meaning": "The VMC sent a READER DISABLE command, so cashless is blocked until it sends READER ENABLE.",
+   "source": "nayax-v",
+   "ref": "Help Center article",
+   "cause": "An open door or the machine still in service mode after restocking. Less obvious: pending cash credit left from a coin jam or partial vend; closing the door alone will not fix that.",
+   "fix": [
+    "Close the machine door, clear any pending cash credit, and restart the machine."
+   ]
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M01",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "The modem cannot detect a SIM card or an Ethernet connection (hardware).",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "Most likely the SIM was jarred loose; on an Ethernet-only device, the port or cable failed.",
+   "fix": [
+    "Reseat the SIM card.",
+    "Inspect and reseat the antenna cable.",
+    "Restart the device.",
+    "Switch to Ethernet if cellular is not available. Stop as soon as the error clears."
+   ]
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M02",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "No connection to the cellular network or Ethernet (network side). Often a countdown screen. Shown with M06.",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "Inactive, expired or no-coverage SIM, or a genuinely low-coverage location.",
+   "fix": [
+    "Replace the SIM with an active card on a compatible carrier.",
+    "If no replacement SIM is available or coverage is the issue, switch to Ethernet via Nayax Core."
+   ],
+   "note": "Nayax groups M02 and M06 together."
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M06",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "Same as M02: cannot connect to the cellular network or Ethernet (countdown screen).",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "See M02.",
+   "fix": [
+    "Replace the SIM with an active card on a compatible carrier.",
+    "If coverage is the issue, switch to Ethernet via Nayax Core."
+   ],
+   "note": "Nayax groups M02 and M06 together."
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M03",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "Modem stuck during initialization: device frozen on the Nayax logo (a QR code may appear). Shown with M00.",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "The modem got stuck mid-initialization after a restart or power interruption; or a factory reset was done and the configuration was never reloaded from Nayax Core.",
+   "fix": [
+    "Reseat the SIM card, reseat the antenna cable, restart the device, then switch to Ethernet if needed.",
+    "After a full factory reset from Technician Mode you must reload the device configuration from Nayax Core."
+   ],
+   "note": "Nayax groups M03 and M00 together."
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M00",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "Same as M03: device frozen on the Nayax logo screen.",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "See M03.",
+   "fix": [
+    "Same steps as M03."
+   ],
+   "note": "Nayax groups M03 and M00 together."
+  },
+  {
+   "brand": "nayax",
+   "family": "nayax-vpos",
+   "code": "M05",
+   "type": "error",
+   "group": "Nayax 'M' codes (modem)",
+   "meaning": "A failure occurred in the communication process with the modem itself (hardware).",
+   "source": "nayax-m",
+   "ref": "Help Center article",
+   "cause": "A loose SIM or antenna cable; if it keeps returning after the checks, an internal modem fault.",
+   "fix": [
+    "Reseat the SIM card, reseat the antenna cable, then restart the device. There is no Ethernet fallback step for M05.",
+    "If M05 keeps coming back after all three checks, contact Nayax Support rather than repeating the checks."
+   ]
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "Blinking green LED",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "The G11 telemeter has initialized.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 4, Verify the installation",
+   "fix": [
+    "Nothing to do."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "Yellow and/or blue LED on at start-up",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "The telemeter is still starting up.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 4, Verify the installation",
+   "fix": [
+    "Do not power down the machine until only the blinking green light remains."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "Swipe or Tap to Begin",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Normal ready message: the telemeter has initialized the LTE modem and connected to the wireless network.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 4, Verify the installation",
+   "fix": [
+    "You can run a test vend with a card."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "RSSI test: no LEDs (CSQ 00-07)",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Very poor signal strength.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 1, RSSI signal strength test table",
+   "fix": [
+    "Move the antennas to another location, wait 15 seconds for the signal to stabilize, and recheck."
+   ],
+   "note": "A CSQ:YY (bit error rate) value other than 00 indicates additional signal loss. Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "RSSI test: red LED (CSQ 08-09)",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Poor signal strength.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 1, RSSI signal strength test table",
+   "fix": [
+    "Move the antennas to another location, wait 15 seconds, and recheck."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "RSSI test: red + yellow (CSQ 10-14)",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Good signal strength.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 1, RSSI signal strength test table",
+   "fix": [
+    "No action needed."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "RSSI test: red + yellow + green (CSQ 15-19)",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Very good signal strength.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 1, RSSI signal strength test table",
+   "fix": [
+    "No action needed."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  },
+  {
+   "brand": "cantaloupe",
+   "family": "cantaloupe-g11",
+   "code": "RSSI test: red + yellow + green + blue (CSQ 20+)",
+   "type": "status",
+   "group": "Telemeter LEDs / reader display",
+   "meaning": "Excellent signal strength.",
+   "source": "cantaloupe-g11",
+   "ref": "Section 1, RSSI signal strength test table",
+   "fix": [
+    "No action needed."
+   ],
+   "note": "Cantaloupe publishes no numbered error-code list for the ePort in this guide; for other faults use the Cantaloupe Help Center or Customer Care (888-561-4748)."
+  }
+ ]
+}

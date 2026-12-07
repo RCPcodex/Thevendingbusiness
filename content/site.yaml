@@ -139,6 +139,16 @@ tools:
     icon: log
     summary: "Flash codes, symptoms and fixes for bill validators and changers."
     ready: false
+  - slug: new-machine-scorecard
+    title: "New machine scorecard"
+    icon: calc
+    summary: "Score any new machine type on eight factors and a red-flag list before you pay a deposit."
+    ready: false
+  - slug: vending-franchise-royalty-calculator
+    title: "Vending franchise royalty calculator"
+    icon: calc
+    summary: "See how royalties and brand fees taken from sales change what you keep."
+    ready: false
   - slug: vending-error-code-lookup
     title: "Vending machine error code lookup"
     icon: log
@@ -151,3 +161,4 @@ guide_category_sections:
   "Getting started basics": starting
   "Rules & compliance": starting
   "Pitfalls": starting
+  "New in vending": equipment

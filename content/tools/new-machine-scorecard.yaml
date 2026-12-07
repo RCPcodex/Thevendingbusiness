@@ -1,0 +1,18 @@
+who: Anyone looking at a new or trendy machine type, like claw and prize games, hot food robots, ice kiosks, smart coolers or cotton candy robots, before paying a deposit.
+how:
+- Score each of the eight factors from 1 (bad for you) to 5 (good for you).
+- Adjust the weights if a factor matters more to you. They should add to 100.
+- Answer the 12 red-flag questions on the second sheet.
+- Read the verdict. Three or more red flags, or any score of 1, overrides a good total.
+body: 'Researched tool. An Excel workbook with live formulas that applies the same eight-factor check to any machine: cost and payback, margin, product sourcing, placement, maintenance, maker longevity and support, resale value, and legal risk. The verdict thresholds are our rule of thumb, not an industry standard. A quick version also runs in the browser on the evaluation guide.'
+has_calculator: false
+coming_soon: false
+downloads:
+- file: new-machine-scorecard.xlsx
+  label: New machine scorecard
+  note: Excel workbook
+related_guides:
+- how-to-evaluate-a-new-type-of-vending-machine
+- claw-and-prize-machines-with-token-kiosks
+- pizza-and-hot-food-vending-machines
+- smart-coolers-and-ai-vending-machines

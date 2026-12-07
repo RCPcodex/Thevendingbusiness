@@ -1,0 +1,16 @@
+who: Anyone weighing a snack, soda or other vending franchise against running independently.
+how:
+- Enter weekly sales and your product cost, commission and card fee percentages.
+- Enter the royalty, marketing fund and fixed monthly fees from the franchise's FDD Item 6.
+- Enter your other monthly operating costs.
+- Compare monthly take-home, the share of gross profit paid to the franchisor, and break-even sales. Check the Sensitivity sheet.
+body: Researched tool. An Excel workbook with live formulas showing how percentage-of-sales royalties and brand fees interact with vending margins. It ships with made-up example numbers, not any franchise's terms. An in-browser version runs on the franchise guide.
+has_calculator: false
+coming_soon: false
+downloads:
+- file: vending-franchise-royalty-calculator.xlsx
+  label: Vending franchise royalty calculator
+  note: Excel workbook
+related_guides:
+- do-the-numbers-work-for-a-vending-franchise
+- scams-and-business-opportunity-red-flags

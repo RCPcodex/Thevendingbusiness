@@ -121,8 +121,11 @@ blocks:
     carry old buttons and old technology, and can usually only be placed in a warehouse-type spot. I'd rather
     pay fifteen hundred to two thousand dollars for one about ten years old or newer than five hundred for a
     fifteen- to twenty-year-old machine. I also change the locks and test the bill validator and coin mech
-    before buying. Card readers tie into the coin mech and bill validator wiring, and I haven't met a machine
-    I couldn't put one on.
+    before buying. See the lock-replacement guide for how to swap a T-handle cylinder. Older card readers
+    plug into the machine's main board (the controller, the computer that runs the machine) and also need
+    splitter cables to the coin mech and bill validator. Newer machines often come with a reader already
+    installed, or with a standard reader port on that board. I haven't met a machine I couldn't put a
+    reader on.
 - type: takeaway
   text: >-
     Never buy untested. Run every column, let the cooling run for at least half an hour, and confirm card-reader
@@ -136,6 +139,8 @@ blocks:
   - Every column vends and registers.
   - Cools to temperature within 30–60 minutes; no short-cycling.
   - Model, serial and parts availability checked.
+  - Year or apparent age noted; be wary of machines 15 or more years old.
+  - Lock change budgeted into the landed cost; change the locks after you buy.
   - Landed cost compared with refurbished and new.
 related_tools:
 - used-machine-inspection-checklist
@@ -146,6 +151,7 @@ related_guides:
 - refrigeration-basics-and-troubleshooting
 - mdb-protocol-explained
 - choosing-a-machine-type
+- replacing-vending-machine-locks
 downloads:
 - file: used-machine-inspection-checklist.pdf
   label: Used machine inspection checklist

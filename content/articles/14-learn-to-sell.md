@@ -43,7 +43,7 @@ The real change came when I understood something simple: people don't like being
 
 So I stopped walking in trying to close a commission. I started asking how their business actually ran. Were deliveries late? Was their rep hard to deal with? Were they paying a big markup on something hard to find? Then I offered what I could actually fix.
 
-Listening and asking questions beat a pitch. Once that clicked, I was the top rep year after year, and I sold medical equipment for almost eight years.
+Listening and asking questions beat a pitch. Once that clicked, I was the top rep year after year. I sold medical equipment for almost eight years, and after that I was made sales manager.
 
 ## Knowing when to walk
 
@@ -53,7 +53,7 @@ The other half is knowing when someone is already happy. If they like what they 
 
 ## Teaching it
 
-When I started vending, other reps asked how I'd gotten good at sales. Later, as a sales manager, I had to figure out how to teach it. I realized the hurdle for most people wasn't the pitch. It was getting comfortable talking to strangers.
+When I started vending, other reps asked how I'd gotten good at sales. By then I was a sales manager, and I had to figure out how to teach it. I realized the hurdle for most people wasn't the pitch. It was getting comfortable talking to strangers.
 
 ## The practice
 

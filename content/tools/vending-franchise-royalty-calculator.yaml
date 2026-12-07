@@ -4,7 +4,7 @@ how:
 - Enter the royalty, marketing fund and fixed monthly fees from the franchise's FDD Item 6.
 - Enter your other monthly operating costs.
 - Compare monthly take-home, the share of gross profit paid to the franchisor, and break-even sales. Check the Sensitivity sheet.
-body: Researched tool. An Excel workbook with live formulas showing how percentage-of-sales royalties and brand fees interact with vending margins. It ships with made-up example numbers, not any franchise's terms. An in-browser version runs on the franchise guide.
+body: Researched tool. An Excel workbook with live formulas showing how percentage-of-sales royalties and brand fees interact with vending margins. It ships with Ryan's real-world one-third split for product and operating costs; the royalty, brand-fund and fixed-fee rates are made-up examples, not any franchise's terms. An in-browser version runs on the franchise guide.
 has_calculator: false
 coming_soon: false
 downloads:

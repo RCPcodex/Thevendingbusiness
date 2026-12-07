@@ -1,0 +1,192 @@
+# Researched guide. Lock replacement for used and existing machines.
+title: 'How to replace a vending machine lock: T-handles, cylinders, key codes and rekeying'
+slug: replacing-vending-machine-locks
+category: Equipment & tech
+section: equipment
+label: Researched guide
+layer: library
+summary: >-
+  How to remove a T-handle or cam-lock cylinder, buy a replacement, read a key code, key locks alike
+  or rekey them, and change the locks on a used machine.
+updated: Dec 2026
+last_reviewed: '2026-12-07'
+read_time: 6 min
+word_count: 1100
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation, and not advice on opening a machine you do not own or have authority to service.
+safety_note: >-
+  Only work on a machine you own or are authorized to service. If the door is locked and you do not
+  have a key, use the lost-key guide: order a key by the lock code, or hire a locksmith who does
+  tubular vending locks. Do not force, pick or drill a lock on a machine that is not yours. Power the
+  machine down and keep fingers clear of the door mechanism when you test the new cylinder.
+disclaimer: >-
+  This is general education, not locksmith, legal or security advice. Follow the instructions that
+  ship with your lock, and check local rules if a locksmith must open a machine.
+intro: >-
+  Change the locks on every used machine you buy, and on any machine that came with a previous operator's
+  keys. The cylinder in a standard T-handle usually comes out with a key and a small screwdriver, and
+  replacements are widely sold. This guide covers the common lock types, how to swap a cylinder when
+  the door is already open, how to read a key code, and what "keyed alike" and rekeying actually mean.
+  If you cannot open the door, start with the [lost vending machine key](guide:lost-vending-machine-key)
+  guide instead of this one.
+blocks:
+- type: section
+  heading: The locks you will actually see
+  paragraphs:
+  - >-
+    Most full-size snack and drink machines use a pop-out T-handle. You turn the key, the handle pops
+    out, and you unscrew it to open the door. The lock itself is a small cylinder that sits in that
+    handle. Many of those handles follow a long-standing NAMA-style T-handle dimension, so a new cylinder
+    will often drop into the handle you already have, as long as you match the handle model [1][2].
+  - >-
+    Smaller cabinets, some bulk and gumball machines, inner cash boxes and auxiliary doors often use a
+    cam lock: a cylinder with a metal cam, or tail, that turns behind the door. The removal method is
+    different (usually a nut or clip on the back of the cylinder), so identify the lock before you order
+    a part.
+  - >-
+    The cylinder is often a tubular, or "ace," lock: a round key with pins arranged in a circle. CompX
+    Chicago (including the older Illinois Lock / Ace II line) is a common brand on T-handle cylinders.
+    Higher-security cylinders from Medeco and Abloy are sold as retrofits that fit the same T-handles [1][2].
+    Honor and other multi-state lock makers also sell vending cylinders and handles. Match the cylinder
+    to the handle; CompX, for example, makes more than one T-handle, and the cylinders are not interchangeable
+    between them [3].
+- type: section
+  heading: 'How to remove a T-handle cylinder (door already open)'
+  paragraphs:
+  - >-
+    Vendnet USA's barrel-lock instructions, and operators on VENDiscuss, describe the same basic sequence
+    when you already have the key and the door is open [4][5]:
+  - >-
+    Unlock the door and pop the T-handle out. Insert the key and turn it, usually to the right, to the
+    position the instructions call for. On the back of the cylinder, find the small retaining tab, latch
+    or wedge. Press it in with a small screwdriver and pull the cylinder straight out of the handle.
+  - >-
+    To install the new cylinder, put the T-handle in the correct position, then push the cylinder in,
+    key turned as the new lock's instructions direct, until the tab clicks. With the door still open,
+    lock the handle and then unlock it again to confirm it works, before you close the machine [4][5].
+  - >-
+    If the T-handle itself is damaged, or the threaded receiver on the cabinet is stripped, replacing
+    only the cylinder will not fix a loose door. Operators and techs on VENDiscuss recommend replacing
+    the worn handle or the threaded part so the door still pulls tight, especially on a refrigerated
+    machine [5].
+- type: callout
+  text: >-
+    If you do not have a key, do not start by drilling. Capital Vending, a multi-state parts supplier,
+    says a locksmith or parts house cannot identify the key from the machine's serial number. If you
+    can read the code on the key or, on older locks, on the face of the lock, you can often order a
+    key cut to that code. "FlexAce" is a lock type, not a code. If there is no code, a locksmith who
+    does tubular vending locks can pick or, as a last resort, drill the cylinder, and then you replace
+    it [6][7]. See the [lost-key guide](guide:lost-vending-machine-key) for that path.
+- type: section
+  heading: Buying a replacement
+  paragraphs:
+  - >-
+    Order by the handle and cylinder, not by the vending machine's serial number [6]. Write down the
+    handle model if it is stamped on the hardware, and compare the new cylinder's length and latch style
+    with the one you removed. Buy extra keys when you buy the lock; Capital Vending notes that extras
+    are inexpensive at the time of purchase and costly later [6].
+  - >-
+    You can buy cylinders keyed different (each lock has its own key) or keyed alike (one key opens
+    every lock in the set). Keyed alike is convenient on a route; keyed different limits the damage if
+    one key is lost or copied. High-security retrofit cylinders, including Abloy and Medeco T-handle
+    cylinders, cost more and have tighter key control [2].
+- type: section
+  heading: Key codes and rekeying
+  paragraphs:
+  - >-
+    The key code is usually stamped on the key. On some older locks it is also on the face of the cylinder.
+    Record it in a key log that is not stored with the keys themselves. With the code, a vending parts
+    supplier can often cut a replacement key without opening the machine [6][7].
+  - >-
+    Rekeying means changing a cylinder so it works with a different key, or so several cylinders work
+    with one key. Some specialty lock shops and vending-security dealers will rekey or master-key tubular
+    and high-security vending cylinders. For a common CompX or similar tubular cylinder, it is often
+    simpler and cheaper to buy new cylinders already keyed alike than to rekey the old ones. Ask the
+    seller which they offer before you assume a lock can be rekeyed in the field.
+- type: section
+  heading: Security habits worth keeping
+  paragraphs:
+  - >-
+    Change the locks on every used machine, and on machines you take over from a previous operator or
+    a partner you split with. Budget the new cylinder into the landed cost of a used machine; see the
+    [used machine inspection](guide:used-machine-inspection) guide and checklist.
+  - >-
+    Do not leave a factory or widely used "common" key in place. Keep a key log. Carry a spare on the
+    route, stored separately from the main ring. For machines in exposed public spots, consider a
+    higher-security cylinder. An inner cash-box lock adds a second barrier if the outer door is opened.
+- type: takeaway
+  text: >-
+    If the door is open and you have the key, a T-handle cylinder usually comes out by turning the key
+    and pressing the retaining tab. Match the new cylinder to the handle, test it with the door open,
+    and change the locks on every used machine you buy.
+- type: checklist
+  items:
+  - Confirm you own the machine or have authority to service it.
+  - Identify the lock: T-handle cylinder or cam lock, and the handle model if it is marked.
+  - If you have no key, stop and follow the lost-key guide or call a tubular-lock locksmith.
+  - With the door open, turn the key, press the retaining tab, and pull the cylinder out.
+  - Match the replacement to the handle; order extra keys, and decide keyed alike or keyed different.
+  - Install the new cylinder, then lock and unlock it several times before you close the door.
+  - Record the key code in a log that is stored away from the keys.
+  - Change the locks on every used machine, and budget that cost when you buy.
+related_tools:
+- used-machine-inspection-checklist
+related_guides:
+- used-machine-inspection
+- lost-vending-machine-key
+- choosing-a-machine-type
+downloads:
+- file: replacing-vending-machine-locks.pdf
+  label: Vending machine lock replacement checklist
+  note: PDF checklist
+sources:
+- n: 1
+  title: 'CompX Chicago C4255 ACE II 7-pin vending T-handle lock (NAMA-spec T-handles)'
+  publisher: Southern Lock & Supply / CompX
+  url: https://www.southernlock.com/itemdetail/180-4255
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 2
+  title: Abloy Protec2 T-handle vending machine cylinder
+  publisher: Security Snobs
+  url: https://securitysnobs.com/Abloy-Protec2-T-Handle-Vending-Machine-Cylinder.html
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 3
+  title: 'CompX Chicago C4260 T-handle cylinder (cylinders are not interchangeable between handle models)'
+  publisher: Mr. Lock / CompX Chicago
+  url: https://mrlock.com/cylinder-chicago-c4260-19-ka-l463-for-t-handle-ou-4260-keyed-alike-l463/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 4
+  title: Barrel lock replacement
+  publisher: Vendnet USA
+  url: https://vendnetusa.com/pages/barrel-lock-replacement
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 5
+  title: 'How to remove / replace a T-handle lock'
+  publisher: VENDiscuss forums, Oct 2009
+  url: https://vendiscuss.net/topic/4598-how-to-remove-replace-t-handle-lock/
+  type: forum
+  type_label: Operator forum
+  accessed: '2026-12-07'
+- n: 6
+  title: What if I lost my key or purchased a machine without a key?
+  publisher: Capital Vending, Inc.
+  url: https://www.capitalvending.com/what-if-i-lost-my-key-to-my-machine-or-purchased-a-machine-without-a-key-.html
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 7
+  title: Key by code number if you have lost your key and know the code
+  publisher: Capital Vending, Inc.
+  url: https://www.capitalvending.com/parts-for-vending-machines-dollar-bill-changers-bill-validators-and-coin-changers/locks-t-handles-drop-safes-alarms-security-products/lost-your-key-pre-cut-keys/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'

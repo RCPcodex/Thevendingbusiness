@@ -46,11 +46,13 @@ blocks:
     of it. Older machines had to be plugged into a GFCI-protected outlet [1]. The 2014 NEC extended the
     rule to hard-wired machines and required the GFCI device to be readily accessible [1].
   - >-
-    In the 2020 NEC, as summarized by EC&M and Mike Holt Enterprises, vending machines rated 150 volts
-    to ground or less and 60 amps or less must have Class A GFCI protection under Section 422.5(A). The
-    protection must be readily accessible and can be a GFCI breaker, a GFCI receptacle or device, a GFCI
-    built into the plug, one in the cord within 12 inches of the plug, or one factory-installed in the
-    appliance [2]. A summary of the 2023 NEC lists the same appliance categories and locations [3].
+    Older editions of the code put this rule in Section 422.51. In the 2020 and 2023 NEC, as summarized
+    by EC&M, Mike Holt Enterprises, IAEI and Eaton, vending machines rated 150 volts to ground or less
+    and 60 amps or less must have Class A GFCI protection under Section 422.5(A). The 2023 NEC also
+    lists vending machines in Section 210.8(D), which requires GFCI protection on the branch circuit or
+    outlet that supplies the machine, whether it is plugged in or hard-wired [2][5][6]. The protection
+    must be readily accessible and can be a GFCI breaker, a GFCI receptacle or device, a GFCI built into
+    the plug, one in the cord within 12 inches of the plug, or one factory-installed in the appliance [2].
   - >-
     Which edition applies depends on what your state or city has adopted. IAEI's advice is to check with
     the local authority having jurisdiction (AHJ) [1].
@@ -63,6 +65,26 @@ blocks:
     means you want the reset button reachable without sliding the machine. Ask where it is before you
     set the machine in place.
 - type: section
+  heading: What the outlet itself should be
+  paragraphs:
+  - >-
+    Manufacturer installation manuals are more specific than "any wall outlet." SandenVendo's setup guide
+    for its GF9 machine tells the installer to match the nameplate, plug only into a properly grounded and
+    polarized outlet, use a dedicated 15-amp circuit for one machine, and never use an extension cord or
+    a plug adapter [7]. AMS's Sensit 3 manual recommends a dedicated outlet that can supply 15 to 20 amps
+    per vendor, and tells you to check that hot-to-ground reads 110–130 volts and neutral-to-ground reads
+    0 volts before you plug in. It also says never to use an extension cord [8]. An older Crane/National
+    snack-machine setup guide says each merchandiser should have its own circuit, and describes the same
+    voltage, polarity and ground checks [9].
+  - >-
+    A commercial outlet that is up to code — properly grounded, correctly polarized, and able to carry
+    the load on the machine's nameplate, with the GFCI protection the code requires — is generally what
+    those manuals are asking for. That is not the same as assuming every outlet in a building is fine.
+    In an older building or at an old outlet, it makes sense to check. An inexpensive outlet tester or
+    amp checker will show whether the outlet is grounded and polarized and what the circuit can carry.
+    If the reading is off, or the outlet is loose, ungrounded or shared with a heavy load, have a licensed
+    electrician correct it before you place the machine.
+- type: section
   heading: Questions to ask at a new location
   paragraphs:
   - >-
@@ -73,8 +95,8 @@ blocks:
     Nuisance trips and voltage dips are more likely on a crowded circuit. Your machine's manual lists
     its electrical rating; compare it with the circuit, and ask an electrician if you're unsure.
   - >-
-    Is the outlet close enough that no extension cord is needed? Check your machine's manual and local
-    code before using any cord; don't assume an extension cord is allowed.
+    Is the outlet close enough that no extension cord is needed? Manufacturer manuals tell you not to
+    use one [7][8]. Never run a vending machine on an extension cord.
   - >-
     Outdoors or near water (pools, wash bays)? These are exactly the settings IAEI describes in its incident
     history [1]. Use outdoor-rated equipment and have an electrician confirm the installation.
@@ -95,10 +117,11 @@ blocks:
     the host pays [4]. See the refrigeration guide for energy tips.
 - type: callout
   text: >-
-    **From the route, Ryan Pafumi:** This guide is research, not a description of my own practice. I don't use
-    extension cords, and I only accept spots in front of or near an outlet. I've never checked the amperage
-    at most locations, and I've plugged machines, refrigerated ones included, into the standard outlets at
-    the business. Treat the guidance above as the more careful standard.
+    **From the route, Ryan Pafumi:** I don't use extension cords on any machine, and I only accept spots
+    in front of or near an outlet. A commercial outlet that is up to code is generally fine for a vending
+    machine. In an older building or at an old outlet, it makes sense to check with an inexpensive outlet
+    or amp checker. The manuals and code sections above are the standard to follow, and a licensed electrician
+    can correct an outlet that isn't right.
 - type: takeaway
   text: >-
     Vending machines need accessible, Class A GFCI protection under the NEC. Confirm it at every new location,
@@ -109,7 +132,8 @@ blocks:
   - Make sure the GFCI test/reset is reachable with the machine in place.
   - >-
     Avoid shared, overloaded circuits; compare the machine's rating with the circuit.
-  - No extension cords unless the manufacturer and local code allow it.
+  - Check the outlet with an inexpensive outlet or amp tester, especially in an older building.
+  - Never use an extension cord.
   - Put outlet, wiring cost and power-bill responsibility in the agreement.
   - >-
     Any shock or repeated tripping: take the machine out of service and call a professional.
@@ -151,3 +175,38 @@ sources:
   type: official
   type_label: Government or regulation
   accessed: '2026-12-06'
+- n: 5
+  title: 'Plugged into Electrical Appliance Safety (NEC 210.8(D), including vending machines)'
+  publisher: IAEI Magazine, Dean Austin, June 2023
+  url: https://iaeimagazine.org/columns/nfpa-code-talk/plugged-into-electrical-appliance-safety/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-07'
+- n: 6
+  title: 'GFCI 210.8(D) Protection for Specific Appliances'
+  publisher: Eaton, 2023 NEC updates
+  url: https://www.eaton.com/us/en-us/products/residential/nec-2023-updates/210-8d-appliances-gfci-requirements.html
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-07'
+- n: 7
+  title: 'SandenVendo GF9 vendor setup and installation (safety and power)'
+  publisher: SandenVendo America, P/N 1239503, Rev B, Aug 2017
+  url: https://www.webstaurantstore.com/documents/pdf/gf9_setup.pdf
+  type: official
+  type_label: Manufacturer documentation
+  accessed: '2026-12-07'
+- n: 8
+  title: 'AMS Sensit 3 vendor preparation and installation: confirming power at the outlet'
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://www.easymanua.ls/ams/sensit-3/manual?p=19
+  type: official
+  type_label: Manufacturer documentation
+  accessed: '2026-12-07'
+- n: 9
+  title: 'National GPL snack merchandiser setup and programming manual (P/N 1590050, March 1999)'
+  publisher: Crane/National Vendors
+  url: https://www.vend-resource.com/sites/default/files/national-gpl-setup-prog-manual.pdf
+  type: official
+  type_label: Manufacturer documentation
+  accessed: '2026-12-07'

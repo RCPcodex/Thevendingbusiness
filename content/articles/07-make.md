@@ -96,9 +96,9 @@ Today, after years of building trucking relationships, I pay about a hundred and
 
 Product costs move too. In recent years some of what I buy went up thirty to fifty percent and never came back down. Later, when prices rose again, manufacturers started shrinking the products, so I couldn't make my costs any lower. That's one more reason to rebuild these numbers with what you're paying now.
 
-## What experience does to the number
+## Getting better at the costs
 
-With experience, better vendors, smarter buying and better pricing, net margins can move toward forty-five or fifty percent. That three hundred thirty-three on a thousand dollars becomes four hundred fifty to five hundred. [Improving margins after you start](article:improve-your-vending-margins) covers how.
+Experience, better vendors, smarter buying and better pricing can improve what you keep, but I still plan on a third. [Improving margins after you start](article:improve-your-vending-margins) covers how.
 
 It won't fall into place on day one. So when someone shows you a screenshot of thousands a month from a couple of machines, ask what the machines sold, and what it cost to keep them full.
 

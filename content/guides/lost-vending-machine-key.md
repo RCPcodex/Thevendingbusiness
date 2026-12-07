@@ -91,7 +91,7 @@ Watch a video of the exact lock type before you start, and wear eye protection.
 3. Slide in a new cylinder of the same type, with the key turned as the instructions direct, until the tab snaps into place.
 4. Test it several times with the door open before you close it.
 
-Replacement cylinders are inexpensive and widely sold by vending parts suppliers and lock makers.
+Replacement cylinders are inexpensive and widely sold by vending parts suppliers and lock makers. For a fuller walk-through of T-handle and cam locks, key codes, brands and rekeying, see [how to replace a vending machine lock](/guides/replacing-vending-machine-locks/).
 
 ## Good key habits
 

@@ -45,7 +45,7 @@ sources:
   type: authority
 faq:
 - q: Can I remove the coin mechanism and bill validator from a vending machine?
-  a: Yes. Operators do it routinely and connect a card reader to the machine's controller. Cover the coin and bill slots and label the machine clearly.
+  a: Yes. Operators do it routinely. The controller is the machine's main board, the computer that runs it. On newer machines the reader often comes installed, or it plugs into a standard port (MDB) on that board. Older readers also plugged into the main board, but needed splitter cables to the coin mech and bill validator. Cover the coin and bill slots and label the machine clearly.
 - q: Do customers avoid cashless-only vending machines?
   a: At some sites, yes. That's why operators measure the cash share at each location before removing cash.
 - q: What happens if the card reader goes offline?
@@ -79,7 +79,7 @@ Industry press makes the same point. A July 2026 [Vending Times piece](https://w
 4. **Talk to the host.** Some locations want cash accepted for their staff or visitors.
 5. **Check local rules.** Some states and cities require many businesses to accept cash. Check whether a rule applies to vending where you operate before you remove cash completely.
 
-> **From the route, Ryan Pafumi:** My own card readers are Greenlite, which gives me item sales by coil. They cost about twenty dollars a month per reader, with fees of five to six percent plus ten cents per swipe, and I add ten cents to credit card purchases to offset part of it. Those are my figures, not a market average.
+> **From the route, Ryan Pafumi:** My own card readers are Greenlite, which gives me item sales by coil. They cost about twenty dollars a month per reader, with fees of five to six percent plus ten cents per swipe, and I add ten cents to credit card purchases to offset part of it. Those are my figures, not a market average. I installed mine years ago. They plug into the machine's main board (the controller, the computer that runs the machine) and also needed splitter cables to the coin mech and bill validator. Most newer machines come with a reader already installed, or with a standard reader port on that same board, so the hookup is simpler.
 
 ## In-between options
 
@@ -99,7 +99,7 @@ Early on, offering card readers could set an operator apart and win accounts. To
 ## FAQ
 
 **Can I remove the coin mechanism and bill validator from a vending machine?**
-Yes. Operators do it routinely and connect a card reader to the machine's controller. Cover the coin and bill slots and label the machine clearly.
+Yes. Operators do it routinely. The controller is the machine's main board, the computer that runs it. On newer machines the reader often comes installed, or it plugs into a standard port (MDB) on that board. Older readers also plugged into the main board, but needed splitter cables to the coin mech and bill validator. Cover the coin and bill slots and label the machine clearly.
 
 **Do customers avoid cashless-only vending machines?**
 At some sites, yes. That's why operators measure the cash share at each location before removing cash.

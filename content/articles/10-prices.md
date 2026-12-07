@@ -58,7 +58,7 @@ I've talked prices with other operators online. Some think mine are pretty avera
 
 ## My rule of thumb, with real examples
 
-I mark up about three times my cost on average: most of what I buy for a dollar, I sell for three. The snacks in the chip rows cost me forty to seventy cents and all sell for two dollars. I lump those costs into one range instead of tracking each item. Soda, my best seller, costs me forty to fifty cents and sells for a dollar twenty-five to a dollar fifty. Monster costs me about a dollar sixty and I charge three ninety-five. Last time I checked, my local convenience store was close to four seventy. My prices include sales tax, so the price on the machine is what the customer puts in.
+I mark up about three times my cost on average: most of what I buy for a dollar, I sell for three. The snacks in the chip rows cost me forty to seventy cents and all sell for two dollars. I lump those costs into one range instead of tracking each item. Soda, my best seller, costs me forty to fifty cents and sells for a dollar twenty-five to a dollar fifty. Monster costs me about a dollar sixty and I charge three ninety-five. At convenience stores in my area, Monster usually runs about four dollars to four seventy-nine, depending on the store. My prices include sales tax, so the price on the machine is what the customer puts in.
 
 And round up. If you're going to charge three seventy-five, charge three ninety-five. If it's two twenty-five, make it two fifty or two ninety-five. Those extra cents add up.
 

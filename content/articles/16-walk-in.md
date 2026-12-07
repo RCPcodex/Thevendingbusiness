@@ -101,7 +101,7 @@ Walk the property with whoever signed. Measure the doors. With a full-size machi
 
 I always add a surge protector, and every machine I place has a card reader.
 
-On power, I don't use extension cords on any machine, and I only accept spots in front of or near an outlet. I haven't checked the amperage at most locations. Even for refrigerated machines, I've plugged into the standard outlets at the business. That's what I do, not a recommendation. The researched [power, GFCI and outlets guide](guide:power-gfci-and-outlets) covers GFCI protection and shared circuits, and an electrician can confirm what a given circuit can handle.
+On power, I don't use extension cords on any machine, and I only accept spots in front of or near an outlet. A commercial outlet that is up to code is generally fine for a vending machine: manufacturers ask for a properly grounded, polarized outlet that matches the machine's nameplate, often on its own 15- or 20-amp circuit, and the electrical code requires GFCI protection for vending machines. In an older building or at an old outlet, it makes sense to check. An inexpensive outlet or amp checker will tell you whether the outlet is grounded and polarized and what the circuit can carry. More in the researched [power, GFCI and outlets guide](guide:power-gfci-and-outlets).
 
 Give the customer a clear delivery window, often within five business days, or up to two weeks if freight is routed the cheap way. Then stop in after about a week, even if it isn't due, as in [the service article](article:never-let-it-run-empty).
 

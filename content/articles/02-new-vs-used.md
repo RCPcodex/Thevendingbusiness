@@ -52,7 +52,7 @@ I wouldn't buy a machine fifteen or more years old in most cases. They usually l
 
 So even if you can get one for seven hundred dollars, I'd rather look at something about ten years old or newer for fifteen hundred to two thousand, than spend even five hundred on a fifteen- to twenty-year-old machine. In the long run the newer one runs longer, fits more places and has better technology, which is worth the extra cost.
 
-Before you pay for any used machine, change the locks and test the bill validator and coin mech. A card reader ties into the wiring of the coin mech and bill validator, and I haven't met a machine I couldn't put one on, but check your model before you buy. [The used machine inspection guide](guide:used-machine-inspection) has a full test sequence.
+Before you pay for any used machine, change the locks and test the bill validator and coin mech. See [how to replace a vending machine lock](guide:replacing-vending-machine-locks) for the cylinder swap. Older card readers plug into the machine's main board (the controller, the computer that runs the machine) and also need splitter cables to the coin mech and bill validator. Newer machines often come with a reader already installed, or with a standard reader port on that same board, so the hookup is simpler. I haven't met a machine I couldn't put a reader on, but check your model before you buy. [The used machine inspection guide](guide:used-machine-inspection) has a full test sequence.
 
 Once you're experienced, you'll even find machines for almost nothing. A business may have an old cabinet a vendor left behind, because hauling it away costs more than it's worth. Even if it's not worth placing, the parts can be useful. That's a later-stage move, not a first machine.
 

@@ -91,9 +91,14 @@ blocks:
   heading: 'Step 3: connect MDB in the right place'
   paragraphs:
   - >-
-    This is the step that causes most failures. Unplug the MDB harness between the machine's control board
-    and the existing payment devices, then connect the reader's MDB cable between them so the connectors
-    latch firmly [3].
+    The control board, also called the controller, is the machine's main board: the computer that runs
+    it. On most newer machines the card reader either comes already installed or plugs into a standard
+    MDB port on that board. Older readers also plugged into the main board, but they often needed splitter
+    cables onward to the coin mech and bill validator.
+  - >-
+    This is the step that causes most failures on a retrofit. Unplug the MDB harness between the machine's
+    control board and the existing payment devices, then connect the reader's MDB cable between them so
+    the connectors latch firmly [3].
   - >-
     Position matters. Cantaloupe says to connect the Engage directly from the main board, first in line,
     because a reader plugged in behind other equipment can cause reporting or communication errors [2].

@@ -64,7 +64,7 @@ We started with one machine so the manager could get comfortable. Then we added 
 
 ## The ninety-day promise
 
-I start every vending customer with a ninety-day trial. If they don't like it, for any reason, the machine comes out, no cost and no grief. That's for vending, not ATMs. When the risk is on me, it's easy for them to say yes.
+I start every vending customer with a ninety-day agreement they can cancel at any time. Customers always have my number. If they don't like it, for any reason, the machine comes out, no cost and no grief. That's for vending, not ATMs. When the risk is on me, it's easy for them to say yes.
 
 ## Don't win by being the cheapest
 

@@ -19,7 +19,7 @@ different:
   - "Wholesaler minimums of roughly one to three thousand dollars, and needing a commercial delivery address, are how it worked when I started. That may be different now."
   - "My move cost dropped to about a hundred and fifty dollars over years of building trucking relationships. That took time, and rates differ by area."
 checklist:
-  - "Get a membership at the warehouse club you can reach most easily, and track prices on your top ten items."
+  - "Check the warehouse clubs in your area, compare prices on your top ten items, and only add a second or third membership if the extra drive and dues are worth the deals."
   - "Ask the store manager whether they can tell you when big markdowns are coming."
   - "Before any bulk buy, check the dates and how long the stock will tie up your cash."
   - "Introduce yourself to the manager at your nearest truck rental and ask about business rates."
@@ -30,7 +30,7 @@ Once your first machines are placed, the fastest way to make more money usually 
 
 ## Start at the warehouse clubs
 
-When you're starting, buy at the warehouse clubs: [Costco](affiliate:costco), [Sam's Club](affiliate:sams-club) and [BJ's](affiliate:bjs). Get a membership at all three if you can, because their sales rotate. Early on I filled the car every week, kept product in my garage, and later moved to a storage unit.
+When you're starting, buy at the warehouse clubs. Check [Costco](affiliate:costco), [Sam's Club](affiliate:sams-club) and [BJ's](affiliate:bjs) in your area and compare prices, because their sales rotate and each club has its own perks. If more than one is nearby, memberships at two or three can pay off. If only one is geographically convenient, driving far for a discount may not make sense. Early on I filled the car every week, kept product in my garage, and later moved to a storage unit.
 
 Watch for deep discounts and overstock. I once found Twix at seventy percent off and bought six to twelve months of it. I've seen fifty percent off some energy drinks and teas. When that happens, load up, as long as you'll sell it before the date. If you're in a store regularly, get to know the manager. Sometimes they can tell you when a deal is coming.
 

@@ -1,0 +1,164 @@
+name: The Vending Business
+tagline: "17 years in vending. Teaching it for free."
+description: "Honest vending education from a 17-year operator. Videos and written guides on starting, running and growing a vending business."
+footer_blurb: "Honest vending education from a 17-year operator. Free guides, tools and videos."
+youtube_handle: "@thevendingbusiness"
+youtube_url: "https://www.youtube.com/@thevendingbusiness"
+base_url: "https://thevendingbusiness.com"
+year: 2026
+
+# While true: a banner shows, every page says noindex, and robots.txt blocks crawlers.
+# Set to false on launch day and rebuild.
+prelaunch: true
+prelaunch_banner: "Pre-launch preview, not published yet. Tool pages and the About page still use placeholder copy marked *."
+
+nav:
+  - label: Start Here
+    path: start-here/
+    key: start-here
+  - label: Guides
+    path: guides/
+    key: guides
+  - label: Equipment & tech
+    path: equipment/
+    key: equipment
+  - label: Tools
+    path: tools/
+    key: tools
+  - label: Videos
+    path: videos/
+    key: videos
+  - label: About
+    path: about/
+    key: about
+
+# Homepage "Latest videos & guides" (first six that are published). Reorder freely.
+home_latest:
+  - new-vs-used-vending-machines
+  - how-much-can-you-make-in-vending
+  - never-let-it-run-empty
+  - walk-in-and-get-a-vending-location
+  - how-to-move-a-vending-machine
+  - how-much-does-an-atm-make
+
+# Groups on the Videos page, keyed by the "module" field in each article.
+modules:
+  A: "Getting started and running it"
+  B: "Finding locations"
+  C: "ATMs"
+  D: "Other machines"
+  Later: "Coming later"
+
+# Section pages. Articles and guides pick a section with "section: <slug>".
+sections:
+  - slug: starting
+    title: Starting
+    nav_title: Starting out
+    crumb: Starting out
+    summary: "What it costs, what it pays, setting up the business, and getting your first locations."
+  - slug: operating
+    title: Operating
+    nav_title: Operating
+    crumb: Operating
+    summary: "Service, pricing, moving machines, and the days that go wrong."
+  - slug: managing
+    title: Managing and growing
+    nav_title: Managing & growing
+    crumb: Managing and growing
+    summary: "Building a route that makes sense, improving margins, and growing without burning out."
+    aliases: [managing-and-growing, growing, growth, already-operating]
+  - slug: equipment
+    title: Equipment & tech
+    nav_title: Equipment & tech
+    crumb: Equipment & tech
+    nav_key: equipment
+    summary: "Machines, card readers, and the specialty equipment worth a second look, or a pass."
+    aliases: [equipment-and-tech, equipment-tech, machines, tech, technology]
+  - slug: atms
+    title: ATMs
+    nav_title: ATMs
+    crumb: ATMs
+    summary: "How ATMs differ from vending: contracts, surcharge math, cash loaders and theft."
+    aliases: [atm]
+  - slug: buying-a-route
+    title: Buying a route
+    nav_title: Buying a route
+    crumb: Buying a route
+    summary: "What to check before paying for someone else's vending business. Guidance only. This site does not list routes for sale."
+    guidance_only: true
+    aliases: [buying, buying-guidance, buying-an-existing-route]
+
+tools:
+  - slug: machine-profit-calculator
+    title: "Machine profit calculator*"
+    icon: calc
+    summary: "Plug in price, cost and sales per week to see what a machine really earns."
+    ready: false
+  - slug: location-pitch-script
+    title: "Location pitch script*"
+    icon: script
+    summary: "A plain-English script and follow-up email for first conversations."
+    ready: false
+  - slug: restock-and-service-log
+    title: "Restock and service log*"
+    icon: log
+    summary: "A printable sheet to track visits, stock and cash."
+    ready: false
+  - slug: location-commission-calculator
+    title: "Location commission calculator*"
+    icon: calc
+    summary: "See how a commission split changes what you keep on a typical week.*"
+    ready: false
+  - slug: startup-cost-worksheet
+    title: "Startup cost worksheet*"
+    icon: book
+    summary: "A first-pass budget for a machine, card reader, stock and a cash cushion.*"
+    ready: false
+  - slug: new-location-checklist
+    title: "New-location checklist*"
+    icon: script
+    summary: "What to look at before you agree to a spot.*"
+    ready: false
+  - slug: used-machine-inspection-checklist
+    title: "Used-machine inspection checklist*"
+    icon: log
+    summary: "A walk-around list before you buy a used machine.*"
+    ready: false
+  - slug: card-reader-install-checklist
+    title: "Card reader install checklist"
+    icon: script
+    summary: "A printable install and test checklist for MDB card readers."
+    ready: false
+  - slug: card-reader-fee-calculator
+    title: "Card reader fee calculator"
+    icon: calc
+    summary: "Compare cashless providers using the fees from your own quotes."
+    ready: false
+  - slug: validator-coin-mech-troubleshooting-flow
+    title: "Validator & coin mech troubleshooting flow"
+    icon: log
+    summary: "Flash codes, symptoms and fixes for bill validators and changers."
+    ready: false
+  - slug: new-machine-scorecard
+    title: "New machine scorecard"
+    icon: calc
+    summary: "Score any new machine type on eight factors and a red-flag list before you pay a deposit."
+    ready: false
+  - slug: vending-franchise-royalty-calculator
+    title: "Vending franchise royalty calculator"
+    icon: calc
+    summary: "See how royalties and brand fees taken from sales change what you keep."
+    ready: false
+  - slug: vending-error-code-lookup
+    title: "Vending machine error code lookup"
+    icon: log
+    summary: "Pick a brand, type the code on the display (IC, OPT, V01), get the meaning and the manual it came from."
+    ready: false
+
+
+# Guides whose category isn't a section name get listed on this section's page too.
+guide_category_sections:
+  "Getting started basics": starting
+  "Rules & compliance": starting
+  "Pitfalls": starting
+  "New in vending": equipment

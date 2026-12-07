@@ -1,0 +1,285 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Combo machine buyer''s guide: snacks and cold drinks in one cabinet'
+slug: combo-machines-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  When a snack-and-drink combo makes sense, the trade-offs in capacity and refrigeration, and the combo
+  lines from Crane, AMS, Seaga and Jofemar.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 811
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  A combo machine puts ambient snacks and refrigerated drinks (and sometimes food) in one cabinet. It's
+  a common answer for small locations that only have room, or traffic, for one machine. This guide covers
+  the trade-offs and the lines to compare.
+blocks:
+- type: section
+  heading: When a combo makes sense
+  paragraphs:
+  - >-
+    Small offices, shops, waiting rooms and small manufacturing sites where one machine is all the space
+    or sales will support. Crane describes its combo line as 'ideal for space-conscious locations' [1].
+  - >-
+    When it doesn't: high-traffic sites where a combo would sell out of drinks between visits. Two dedicated
+    machines may then earn more and need fewer trips.
+- type: section
+  heading: Trade-offs to understand
+  paragraphs:
+  - Fewer selections of each category than two separate machines.
+  - >-
+    You now maintain refrigeration. Keep coils clean and airflow clear, and leave sealed-system repairs
+    to an EPA-certified technician (see the refrigeration guide) [2] [3].
+  - >-
+    Temperature zones. Some combos refrigerate the whole cabinet so they can hold food at safe temperatures.
+    AMS's manuals include 'Low Temp' combo and food models [4]. If you plan to sell perishable food, the
+    FDA Food Code standard for cold holding is 41°F or below [5], and permits may apply (see the healthy
+    and fresh guide).
+  - >-
+    Energy. ENERGY STAR's beverage-vending criteria define combination machines separately from fully
+    refrigerated machines [6], and hosts paying the power bill will appreciate efficient models.
+- type: table
+  heading: Manufacturers and combo lines
+  columns:
+  - Maker
+  - Combo lines to look at
+  - Source
+  rows:
+  - - Crane Convenience
+    - Merchant Combo MEDIA2
+    - '[1]'
+  - - AMS
+    - Visi-Combo and Food Combo; Low Temp Combo; Multitasker
+    - '[7] [8] [4]'
+  - - Seaga
+    - EnVision ENV5C combo; Quick Break Combo SL3100
+    - '[8]'
+  - - Jofemar
+    - Combo machines
+    - '[9]'
+  note: Confirm current models and specs with the maker or a distributor. Not a ranking.
+- type: section
+  heading: Questions to ask the seller
+  paragraphs:
+  - >-
+    Is the drink side a spiral, a stack or an elevator delivery, and which bottle and can sizes does it
+    handle?
+  - >-
+    Is the whole cabinet refrigerated, or only the drink section? What temperature can it hold, and does
+    it have a health-safety shutdown option for food?
+  - >-
+    Does it carry an ENERGY STAR certification? Check the ENERGY STAR product finder [10].
+  - What are the electrical rating and the rear clearance requirement?
+- type: section
+  heading: Planning the mix in a combo
+  paragraphs:
+  - >-
+    With fewer slots, every selection has to earn its place. Start with a balanced mix of best-selling
+    drinks and snacks, then let sales data decide. Vending Market Watch reports that most operators refresh
+    their product mix at least monthly or quarterly [11].
+  - >-
+    Watch the drink side closely in hot weather. If it sells out before your next visit, either visit
+    more often or argue for a second, dedicated drink machine.
+- type: section
+  heading: Service and repair considerations
+  paragraphs:
+  - >-
+    A combo has both a snack vend system and a refrigeration system, so it has more to maintain. Keep
+    the condenser clean, keep the door gasket sealing, and know your manual's troubleshooting table [2]
+    [12]. When buying used, run the cool-down test for at least 30 to 60 minutes as dealer checklists
+    suggest [13].
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [14].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: section
+  heading: Delivery and first-week setup
+  paragraphs:
+  - >-
+    Before delivery, confirm the route in: doorway widths, stairs, elevators and floor protection. Machines
+    are heavy, so use a rated appliance dolly and enough help, or pay for professional delivery. OSHA's
+    ergonomics guidance is a reminder that lifting and awkward handling are leading causes of workplace
+    injury risk [15].
+  - >-
+    Once it's in place, level the machine, check the outlet's GFCI protection and reachability [16], leave
+    the rear clearance your manual requires [12], and let refrigerated machines settle and cool before
+    loading. Program prices, test every selection with cash and card, and write down the serial numbers
+    of the machine and the card reader.
+  - >-
+    In the first weeks, visit more often than you plan to long-term. Record what sells by slot, adjust
+    the planogram, and set par levels from real sales. The restock and par sheet is built for this.
+- type: takeaway
+  text: >-
+    Choose a combo when the site supports one machine; choose two machines when traffic will empty a combo's
+    drink side between visits.
+- type: checklist
+  items:
+  - >-
+    Ask for the spec sheet: dimensions, weight, electrical rating, selections and capacity.
+  - Confirm MDB and card-reader compatibility (or a factory reader option).
+  - Ask about warranty length and what it covers (parts, labor, refrigeration).
+  - Find the nearest parts source and service tech before you buy.
+  - >-
+    Check the door clearance and route into the location (doorways, stairs, elevators).
+  - Price delivery, a card reader and first inventory along with the machine.
+related_tools:
+- machine-profit-calculator
+- startup-cost-worksheet
+- restock-and-service-log
+related_guides:
+- snack-machines-buyers-guide
+- cold-drink-machines-buyers-guide
+- refrigeration-basics-and-troubleshooting
+- healthy-and-fresh-vending-buyers-guide
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+affiliate_links:
+- name: Crane Convenience
+  official_url: https://www.craneconvenience.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:crane-convenience
+- name: AMS
+  official_url: https://amsvendors.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:ams
+- name: Seaga
+  official_url: https://seaga.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:seaga
+- name: Jofemar USA
+  official_url: https://www.jofemarusa.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:jofemar
+sources:
+- n: 1
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 2
+  title: EZ Vender (model 480) Service & Parts Manual (PDF)
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/wp-content/uploads/2014/04/ez.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Section 608 Technician Certification Requirements
+  publisher: U.S. EPA
+  url: https://www.epa.gov/section608/section-608-technician-certification-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 4
+  title: AMS vending machine manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/ams
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 5
+  title: FDA Food Code 2022
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/fda-food-code/food-code-2022
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 6
+  title: Refrigerated Beverage Vending Machines Key Product Criteria
+  publisher: ENERGY STAR (U.S. EPA)
+  url: https://www.energystar.gov/products/vending_machines/key_product_criteria
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 7
+  title: Our Machines
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://amsvendors.com/our-machines/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Jofemar USA home page
+  publisher: Jofemar USA
+  url: https://www.jofemarusa.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: ENERGY STAR Certified Vending Machines (product finder)
+  publisher: ENERGY STAR (U.S. EPA)
+  url: >-
+    https://www.energystar.gov/productfinder/product/certified-vending-machines/results
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 11
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 12
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 14
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 15
+  title: Ergonomics — Overview
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/ergonomics
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 16
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'

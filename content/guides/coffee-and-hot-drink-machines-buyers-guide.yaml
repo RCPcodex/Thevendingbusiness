@@ -1,0 +1,224 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Coffee and hot drink machines: what's different, and what to check before you buy
+slug: coffee-and-hot-drink-machines-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  How vended coffee differs from snack and drink vending (water, cleaning, ingredients, calorie labeling
+  by option), where it fits next to office coffee service, and the makers to look at.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 746
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Coffee machines combine water, heat and electricity. Follow the manufacturer's installation requirements
+  for plumbing or water reservoirs and electrical supply, confirm GFCI protection [1], and use a licensed
+  plumber and electrician for any connections.
+intro: >-
+  Hot drink vending can serve workplaces, waiting rooms and 24-hour sites well, but it behaves more like
+  small food service than snack vending: there's water, heat, ingredients to keep fresh, and daily cleaning.
+  This guide covers what changes when you add coffee, and points to the main equipment makers.
+blocks:
+- type: section
+  heading: Where coffee vending fits
+  paragraphs:
+  - >-
+    Workplace coffee is also served by office coffee service (OCS), where an operator supplies brewers
+    and coffee to an employer. NAMA's census put OCS revenue at about $2.6 billion in 2023, well below
+    vending, and noted that OCS and pantry services depend heavily on remote-work trends [2].
+  - >-
+    A vended coffee machine makes sense where people pay per cup: hospitals, auto service waiting areas,
+    plants with shift workers, and campuses. Where an employer wants to provide free coffee, OCS or pantry
+    service is the usual model [2].
+- type: section
+  heading: What's different from snack and drink vending
+  paragraphs:
+  - >-
+    Water. Machines are either plumbed or reservoir-fed. Plumbed models need a water line and often a
+    filter; reservoir models need refilling.
+  - >-
+    Cleaning. Brewers, mixing bowls and dispensing paths need regular cleaning per the manual. Service
+    manuals for vended coffee machines, such as Automatic Products' coffee models and Crane's Hot Drink
+    Centers, are hosted by distributors [3] [4].
+  - >-
+    Ingredients. Coffee, powdered milk, sugar and chocolate have shelf lives and attract moisture. Rotate
+    stock and log dates.
+  - >-
+    Calorie labeling. Under the FDA rule, for drinks where the buyer chooses options like sugar, milk
+    or cream, calories must be declared per option or for the final products [5]. This applies once you
+    operate 20 or more machines or register voluntarily [6].
+  - Cups and spills. Plan for cup supply, drip trays and a clean, stable surface.
+- type: section
+  heading: Equipment makers to look at
+  paragraphs:
+  - >-
+    Crane Convenience describes itself as bringing together vending, coffee and payment brands, and its
+    resource center includes hot beverage service and parts manuals [7] [8]. Evoca Group describes itself
+    as a global leader in coffee machines for out-of-home locations [9]. Seaga lists a Single Serve Coffee
+    Station in its product range [10]. Older Automatic Products coffee machines (211, 213, 223) have manuals
+    online [3]. Confirm current models, cashless compatibility and local service support before buying;
+    coffee machines are less forgiving of a missing parts supply than snack machines.
+- type: section
+  heading: Payments and telemetry
+  paragraphs:
+  - >-
+    As with other machines, confirm MDB compatibility for card readers [11]. Coffee machines often have
+    many options and prices, so check how the reader and the VMS handle per-option pricing and reporting.
+- type: section
+  heading: Pricing and per-cup economics
+  paragraphs:
+  - >-
+    Per-cup costs include coffee, creamer, sugar, cups, lids and stirrers, plus water filtration and cleaning
+    time. Build a per-option cost sheet before setting prices, and include card fees and commission. The
+    machine profit and ROI calculator works for coffee if you enter a blended price and a blended cost
+    per cup.
+- type: section
+  heading: Questions to ask before buying
+  paragraphs:
+  - >-
+    Is the machine bean-to-cup, fresh-brew or instant (soluble)? Each has different ingredient costs and
+    cleaning needs.
+  - What cleaning does the manual require, and how long does it take?
+  - What water connection and filtration does it need, and who installs it?
+  - >-
+    Does it support a card reader over MDB, and can the reader handle multiple prices [11]?
+  - Who services it locally, and how fast can parts arrive?
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [12].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: takeaway
+  text: >-
+    Coffee vending is closer to small food service: budget time for daily or weekly cleaning, ingredient
+    rotation, water and calorie labeling by option before you add it.
+- type: checklist
+  items:
+  - Confirm water supply (plumbed or reservoir) and drainage needs.
+  - Get the cleaning schedule from the manual and plan visits around it.
+  - Plan ingredient rotation and date logging.
+  - Prepare calorie information per option if labeling applies.
+  - Confirm GFCI protection; use licensed trades for water and power.
+  - Check local service and parts support for the model.
+related_tools:
+- restock-and-service-log
+- machine-profit-calculator
+related_guides:
+- fda-calorie-labeling-vending
+- choosing-a-machine-type
+- power-gfci-and-outlets
+- manufacturer-manual-library
+affiliate_links:
+- name: Crane Convenience
+  official_url: https://www.craneconvenience.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:crane-convenience
+- name: Evoca Group
+  official_url: https://www.evocagroup.com/en
+  affiliate_url: AFFILIATE_PLACEHOLDER:evoca
+- name: Seaga
+  official_url: https://seaga.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:seaga
+sources:
+- n: 1
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: 2022–2023 Industry Census (PDF, 2023 forecast data)
+  publisher: NAMA Foundation / Technomic
+  url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 3
+  title: Vending machine manuals (AMS, Automatic Products, American Changer and more)
+  publisher: A&M Equipment Sales (distributor)
+  url: https://www.amequipmentsales.com/vending-manuals/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: Crane / National manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/crane
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 5
+  title: 21 CFR 101.8 — Vending machines
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: >-
+    https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.8
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 6
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 7
+  title: Crane Merchandising Systems is now Crane Convenience
+  publisher: Crane Convenience
+  url: >-
+    https://www.craneconvenience.com/crane-merchandising-systems-is-now-crane-convenience
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Resource Center documents (service and parts manuals)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/support/resource-center/documents
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Evoca Group home page
+  publisher: Evoca Group
+  url: https://www.evocagroup.com/en
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: >-
+    Multi-Drop Bus / Internal Communication Protocol (MDB/ICP) Version 4.3, July 2019 (PDF)
+  publisher: NAMA (National Automatic Merchandising Association)
+  url: >-
+    https://namanow.org/wp-content/uploads/Multi-Drop-Bus-and-Internal-Communication-Protocol.pdf
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 12
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

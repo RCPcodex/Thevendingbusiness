@@ -1,0 +1,64 @@
+# New-content batch index (coffee, bulk, New in vending, franchise math), Dec 6 2026.
+category: New content (Dec 6, 2026 batch)
+note: Owned by the new-content worker. Bodies live beside this file as <slug>.md.
+guides:
+- title: 'Running Coffee Vending Machines: The Real Workload Behind the Margin'
+  slug: coffee-vending-machine-operations
+  category: Equipment & tech
+  section: operating
+  summary: 'Coffee can pay well per cup, but it runs on cleaning: daily rinses, weekly teardowns of mixers and grinders, milk that spoils and ingredients that expire.'
+  label: Researched guide
+- title: Is Coffee Vending Right for You? A 10-Question Check
+  slug: is-coffee-vending-right-for-you
+  category: Equipment & tech
+  section: starting
+  summary: Ten yes-or-no questions about visits, water, milk, volume and repairs that tell you whether coffee fits your business or will drag down the rest of your route.
+  label: Researched guide
+- title: 'Gumball and Bulk Vending: Economics, Machines, Placement and Problems'
+  slug: gumball-and-bulk-vending-guide
+  category: Equipment & tech
+  section: starting
+  summary: Bulk vending has the lowest product cost in the business and no electricity, but each head earns little. Here's the math, the machines, charity stickers and what goes wrong.
+  label: Researched guide
+- title: How to Evaluate a New Type of Vending Machine Before You Buy
+  slug: how-to-evaluate-a-new-type-of-vending-machine
+  category: New in vending
+  section: equipment
+  summary: A standard eight-factor check for any new machine type, covering cost, margin, sourcing, placement, upkeep, maker longevity, resale and legal risk, plus the warning signs of hype.
+  label: Researched guide
+- title: 'Mini Claw and Prize Machines With Token Kiosks: What to Know Before You Buy or Host One'
+  slug: claw-and-prize-machines-with-token-kiosks
+  category: New in vending
+  section: equipment
+  summary: Those stacked mini claw cabinets full of anime plush and capsule toys, with a token kiosk beside them, are crane games. Here's how the money, settings, prizes and state laws work.
+  label: Researched guide
+- title: 'Pizza and Hot Food Vending Machines: Read This Before You Buy'
+  slug: pizza-and-hot-food-vending-machines
+  category: New in vending
+  section: equipment
+  summary: 'Pizza robots and hot food machines are food service in a box: health permits, cold and hot holding, daily restocking, spoilage and complex repairs. Operators report mixed results.'
+  label: Researched guide
+- title: 'Ice Vending Machines: The Costs and Upkeep Sellers Underplay'
+  slug: ice-vending-machines
+  category: New in vending
+  section: equipment
+  summary: Ice is food, the machines are big and seasonal, and owners report more maintenance than advertised. Here's what to check before you buy an ice and water vending kiosk.
+  label: Researched guide
+- title: 'Smart Coolers and AI Vending Machines: Theft, Wi-Fi and Support Problems Operators Report'
+  slug: smart-coolers-and-ai-vending-machines
+  category: New in vending
+  section: equipment
+  summary: Open-door AI coolers are cheap to stock and easy to sell, but operators keep reporting theft in public spots, connection failures and overseas support. Placement decides everything.
+  label: Researched guide
+- title: 'Cotton Candy Robot Vending Machines: What Owners Report'
+  slug: cotton-candy-robot-vending-machines
+  category: New in vending
+  section: equipment
+  summary: Robot cotton candy machines draw crowds, but owners describe frequent cleaning, sugar buildup, humidity trouble, part failures and very uneven support. Some love them.
+  label: Researched guide
+- title: Do the Numbers Work for a Vending Franchise? Royalty Math and How to Read an FDD
+  slug: do-the-numbers-work-for-a-vending-franchise
+  category: Pitfalls
+  section: starting
+  summary: Royalties and brand fees come off sales, before your costs. On snack and soda margins that can take a big share of what's left. Here's the math and how to read FDD Items 19, 20 and 21.
+  label: Researched guide

@@ -1,0 +1,29 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main">
+  <section class="about about-page page" style="padding-top:48px">
+    <div class="wrap">
+      <span class="eyebrow">{{ page.eyebrow }}</span>
+      <h1 class="page-title">{{ page.title }}</h1>
+    </div>
+    <div class="wrap arow">
+      <img src="{{ rel }}assets/img/about_operator.jpg" width="1024" height="1024" alt="Illustrated operator with a hand truck of unlabeled sodas and snacks, beside a generic snack machine">
+      <div>
+        <h2>{{ page.lede }}</h2>
+        {% for para in page.paragraphs %}
+        <p>{{ para }}</p>
+        {% endfor %}
+        <p class="small">Placeholder bio. Illustration is a generic figure, not a likeness, and not a real location or customer.</p>
+        <a class="btn" href="{{ site.youtube_url }}" rel="noopener noreferrer">YouTube {{ site.youtube_handle }}</a>
+      </div>
+    </div>
+  </section>
+  <section class="page" id="contact" style="padding-top:0">
+    <div class="wrap page-panel">
+      <h2>Contact</h2>
+      <p>{{ page.contact }}</p>
+    </div>
+  </section>
+  {% include "workbook.html" %}
+</main>
+{% include "footer.html" %}

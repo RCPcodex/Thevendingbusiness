@@ -1,0 +1,18 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <h1 class="page-title">Videos</h1>
+  <p class="lede-page">Every video on the {{ site.youtube_handle }} channel gets a written article here, so you can read it, skim it, or come back to the checklist later. Videos marked "Video soon" have their article up first.</p>
+  {% for group in groups %}
+  <section class="vgroup">
+    <h2>{{ group.title }}</h2>
+    <div class="grid">
+      {% for article in group.articles %}
+      {% include "article-card.html" %}
+      {% endfor %}
+    </div>
+  </section>
+  {% endfor %}
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

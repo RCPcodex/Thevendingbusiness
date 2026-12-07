@@ -1,0 +1,33 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <h1 class="page-title">Tools</h1>
+  <p class="lede-page">Free calculators, scripts and checklists. Each page explains who it's for and how to use it, and most have a file you can download. These tools are in the local preview and have not been signed off for launch yet. Titles marked * still include some placeholder wording.</p>
+  <div class="tgrid">
+    {% for tool in ready_tools %}
+    <a class="tool" href="{{ tool.href }}">
+      {{ tool.icon_svg|safe }}
+      <h4>{{ tool.title }}</h4>
+      <p>{{ tool.summary }}</p>
+      <span class="go">{% if tool.has_downloads %}Open tool →{% else %}Open tool →{% endif %}</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% if has_soon_tools %}
+  <h2 style="margin-top:56px">Planned tools</h2>
+  <p class="lede-page">These are in the site outline but not built yet. The pages exist as placeholders.</p>
+  <div class="tgrid">
+    {% for tool in soon_tools %}
+    <a class="tool tool-soon" href="{{ tool.href }}">
+      {{ tool.icon_svg|safe }}
+      <p class="coming">Coming later</p>
+      <h4>{{ tool.title }}</h4>
+      <p>{{ tool.summary }}</p>
+      <span class="go">View placeholder →</span>
+    </a>
+    {% endfor %}
+  </div>
+  {% endif %}
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

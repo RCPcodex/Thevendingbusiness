@@ -1,0 +1,19 @@
+# PROPOSED replacement for content/tools/restock-and-service-log.yaml (not live; the guide-library worker may not edit existing tool files).
+# Keeps who/how from the current file; adds the download and replaces the placeholder body.
+who: Anyone already running a machine who wants a simple record of visits, stock and cash.*
+how:
+- Print a sheet or copy the headings into a notebook.
+- Fill it in at the machine, not later from memory.
+- Review a month of logs before you change prices or drop a location.
+body: Set a par level for every slot, count on arrival, and the sheet works out what to load and builds
+  a pick list. A blank printable version is included for the clipboard.
+has_calculator: false
+downloads:
+- file: restock-par-sheet.xlsx
+  label: Restock & par sheet
+  note: Excel workbook
+- file: restock-par-sheet.pdf
+  label: Restock & par sheet (printable)
+  note: PDF sheet
+coming_soon: false
+proposed_site_yaml_change: 'set ready: true and drop the * placeholder markers once Ryan approves'

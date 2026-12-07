@@ -1,0 +1,13 @@
+# Applied from content/tools/_proposed/ (library worker, Dec 6 2026).
+# Previous version: /workspace/thevendingbusiness/backups/tools-pre-library/.
+who: Placeholder audience, to be written when the tool is built.*
+how:
+- This tool is not ready yet.*
+body: 'Score a site before you pitch, bring the right things to the meeting, and get the key terms in
+  writing: commission base and rate, removal notice, power, space and insurance.'
+has_calculator: false
+coming_soon: false
+downloads:
+- file: location-pitch-checklist.pdf
+  label: Location pitch & site checklist
+  note: PDF checklist

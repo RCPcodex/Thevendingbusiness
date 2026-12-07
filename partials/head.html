@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="description" content="{{ description }}">
+  {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
+  <link rel="canonical" href="{{ canonical }}">
+  <meta property="og:title" content="{{ title }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ canonical }}">
+  <meta name="theme-color" content="#2A1A63">
+  <link rel="icon" href="{{ rel }}assets/icons/favicon.ico" sizes="48x48">
+  <link rel="icon" href="{{ rel }}assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="{{ rel }}assets/icons/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{ rel }}assets/icons/apple-touch-icon-180.png">
+  <link rel="manifest" href="{{ rel }}site.webmanifest">
+  <link rel="stylesheet" href="{{ rel }}assets/css/site.css">
+  {{ jsonld|safe }}
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+{% if banner %}<div class="mocknote">{{ banner }}</div>{% endif %}

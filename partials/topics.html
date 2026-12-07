@@ -1,0 +1,4 @@
+<div class="topics">
+  {% for t in topics %}<a class="topic{% if t.current %} on{% endif %}" href="{{ t.href }}"{% if t.current %} aria-current="page"{% endif %}>{{ t.nav_title }}</a>{% endfor %}
+  <a class="topic q" href="{{ rel }}common-questions/">Common questions</a>
+</div>

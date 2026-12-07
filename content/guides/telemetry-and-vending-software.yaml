@@ -1,0 +1,193 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Telemetry and vending management software: do you need it with a few machines?'
+slug: telemetry-and-vending-software
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  What telemetry and a VMS actually do, how DEX data feeds them, what operators say they're worth, and
+  how to decide at small scale.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 834
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Telemetry means your machines report sales and stock levels to you remotely, usually through the card
+  reader's cellular connection. A vending management system (VMS) is the software that turns that data
+  into pick lists, routes and reports. Both are sold hard at trade shows. This guide explains what they
+  do and gives a framework for deciding whether you need them with only a few machines.
+blocks:
+- type: section
+  heading: How the data gets out of the machine
+  paragraphs:
+  - >-
+    Machines keep audit counters, such as sales by selection and cash collected, which can be read through
+    the DEX port in the EVA-DTS data format [1]. A telemetry device or a card reader with a DEX cable
+    reads those counters and sends them to the cloud over cellular. Cantaloupe's G11 guide describes connecting
+    the DEX cable 'for remote DEX reporting', or leaving it loose if you don't want remote DEX [2]. Nayax's
+    VPOS Touch menu includes options to start a DEX read and send it, or view the audit on screen [3].
+  - >-
+    Card readers also report every cashless sale as it happens, so even without DEX you see card sales
+    in near real time. DEX fills in cash sales and per-selection counts.
+- type: section
+  heading: What a VMS does with it
+  paragraphs:
+  - >-
+    Typical features include live sales by machine and product, low-stock and out-of-service alerts, pick
+    lists (what to load before you leave the warehouse), route scheduling and planograms. Vendor blogs
+    make the case plainly. Neuroshop, which sells connected machines, argues that calendar-based restocking
+    causes both stockouts and wasted trips to machines that are still mostly full. It recommends restocking
+    driven by threshold alerts [4]. Treat that as a vendor's view, but the logic is sound: you can't decide
+    what to load without knowing what sold.
+  - >-
+    Big operators also use prekitting, packing each machine's refill at the warehouse from the pick list.
+- type: section
+  heading: What operators report about value
+  paragraphs:
+  - >-
+    Vending Market Watch's 2024 State of the Industry survey found that 56% of respondents viewed VMS
+    as a 'great investment with good ROI', down from 81% the previous year. Prekitting fell from 69% to
+    45%. The magazine linked the drop to the influx of new operators and expected it to be cyclical as
+    they scale [5]. The same survey found 96% of respondents called cashless technology a great investment,
+    and more than 70% of machines accept cashless [5].
+  - >-
+    Read that as: cashless pays almost immediately; full VMS pays once you have enough machines and routes
+    that planning becomes the bottleneck.
+- type: section
+  heading: A decision framework for a small operator
+  paragraphs:
+  - >-
+    With one to three machines close together, you can usually see what sold when you open the door. Telemetry's
+    main benefit is avoiding trips to full machines and catching an out-of-service machine early. The
+    card reader's own portal often covers this.
+  - >-
+    As machines spread out or multiply, wasted trips cost real fuel and hours. Neuroshop suggests remote
+    monitoring 'becomes important' past two or three machines [4]. That's a vendor opinion, not a rule.
+    A better test is to estimate the minutes and miles a month you'd save, price them, and compare that
+    with the monthly fees.
+  - >-
+    Questions to ask any provider: What is the monthly fee per machine, and is it bundled with card processing?
+    Does it read DEX for cash sales? Can I export my data? Is there a contract term? Does it work with
+    the readers I already own?
+- type: section
+  heading: The main platforms you'll hear about
+  paragraphs:
+  - >-
+    Cantaloupe pairs its ePort readers with its own software and markets a 'full cycle' set of tools for
+    operators [6]. Its readers ship with a DEX cable for remote audit [7]. Nayax pairs VPOS readers with
+    its Management Suite and a mobile app [3] [8]. 365 Retail Markets focuses on micro markets and smart
+    stores and describes a connected hardware, software and payments platform [9]. Many independent VMS
+    products exist too. Check that any VMS integrates with the reader you already own.
+  - >-
+    This site doesn't recommend one platform over another. Features and pricing change often, so compare
+    current quotes. Some links on this site may become affiliate links, which will always be disclosed.
+- type: section
+  heading: Getting value from the data you already have
+  paragraphs:
+  - >-
+    Even without a paid VMS, a card reader's portal shows card sales by machine and time. Use it to spot
+    a machine that's gone quiet (often a jam, a sold-out favorite or a payment fault), to find your best
+    hours, and to compare locations.
+  - >-
+    If you add DEX, compare cash plus card sales with what you counted at each visit. Gaps can point to
+    coin mech problems, theft or miscounts.
+- type: takeaway
+  text: >-
+    Cashless readers pay for themselves fastest. Add full telemetry and VMS when wasted trips and stockouts
+    start costing more per month than the fees.
+- type: checklist
+  items:
+  - List your machines, miles between them and visits per week.
+  - Estimate trips you'd skip with stock alerts; price your time and fuel.
+  - Get written per-machine monthly fees, contract terms and data-export terms.
+  - Confirm DEX support so cash sales are counted.
+  - Start with the reader's own portal before paying for a separate VMS.
+related_tools:
+- card-reader-fee-calculator
+- restock-and-service-log
+- machine-profit-calculator
+related_guides:
+- card-reader-installation
+- mdb-protocol-explained
+- industry-trends
+downloads:
+- file: restock-par-sheet.xlsx
+  label: Restock & par sheet (Excel)
+  note: Excel workbook
+- file: restock-par-sheet.pdf
+  label: Restock & par sheet (printable)
+  note: PDF checklist
+sources:
+- n: 1
+  title: Technical & Standards (EVA-DTS data transfer standard)
+  publisher: European Vending & Coffee Service Association
+  url: https://www.vending-europe.eu/activities/technical-standards/
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 2
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: VPOS Touch User Manual (PDF, hosted by a UK distributor)
+  publisher: Nayax
+  url: >-
+    https://www.livewellvending.co.uk/wp-content/uploads/2025/06/VPOS-Touch-User-Manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 5
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 6
+  title: Smart coolers become a strategic business decision
+  publisher: Vending Market Watch, Jun 2026
+  url: >-
+    https://www.vendingmarketwatch.com/equipment/article/55382920/smart-coolers-become-a-strategic-business-decision
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 7
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Spike in theft reminds operators to remain diligent about micro market security
+  publisher: Vending Market Watch, Aug 2023
+  url: >-
+    https://www.vendingmarketwatch.com/micro-market/article/53066270/spike-in-theft-reminds-operators-to-remain-diligent-about-micro-market-security
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 9
+  title: 365 Retail Markets home page
+  publisher: 365 Retail Markets
+  url: https://365retailmarkets.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'

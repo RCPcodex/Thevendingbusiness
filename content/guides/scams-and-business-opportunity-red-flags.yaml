@@ -1,0 +1,186 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Vending scams and red flags: locators, deposits and 'turnkey' business opportunities
+slug: scams-and-business-opportunity-red-flags
+category: Pitfalls
+label: Researched guide
+layer: library
+summary: >-
+  How the FTC Business Opportunity Rule applies to vending offers that promise locations, the disclosures
+  sellers must give, and the red flags operators warn about.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 755
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+disclaimer: >-
+  General information, not legal advice. Read 16 CFR Part 437 or consult a lawyer about a specific offer.
+intro: >-
+  Vending attracts people looking for an easy start, and that attracts sellers of shortcuts: 'guaranteed'
+  locations, turnkey packages, and routes with impressive but unverified numbers. Some are honest; many
+  aren't. This guide explains the federal rule that covers these offers and the warning signs experienced
+  operators describe. It's general information, not legal advice.
+blocks:
+- type: section
+  heading: The federal rule that covers 'we'll find your locations' offers
+  paragraphs:
+  - >-
+    The FTC's Business Opportunity Rule (16 CFR Part 437) covers arrangements where a seller solicits
+    you to start a new business, you make a required payment, and the seller claims it will provide locations
+    for vending machines or similar devices, or provide outlets, accounts or customers [1].
+  - >-
+    If an offer falls under the rule, the seller must give you a one-page disclosure document at least
+    seven calendar days before you sign a contract or pay any money. It covers legal actions against the
+    seller, the cancellation or refund policy, whether earnings claims are made, and a list of references
+    (prior buyers) [1]. If the seller makes an earnings claim, a separate earnings claim statement with
+    written substantiation is required [1].
+  - >-
+    Practical test: if someone selling you machines and locations hasn't handed you this disclosure, that's
+    a red flag. Read the rule's text or ask a lawyer if you're unsure whether it applies.
+- type: section
+  heading: Red flags operators describe
+  paragraphs:
+  - >-
+    In a long-running r/vending thread on scams, an operator lists location finders ('just don't'), deposits
+    for anything, buying a route or machine with locations without seeing card-reader reports or bank
+    statements, YouTube cash-collection videos that may use prop money, the 'passive income' pitch, and
+    claims that you don't need insurance or an LLC [2]. These are operator opinions, not legal findings,
+    but they match the risks the FTC rule addresses.
+  - >-
+    Other warning signs follow from the rule itself: pressure to pay before you've had seven days with
+    the disclosure, refusal to give references, and earnings promises without a written earnings statement
+    [1].
+- type: section
+  heading: Locator services
+  paragraphs:
+  - >-
+    A locator promises to place your machine with a host for a fee. Even honest locators can't guarantee
+    sales; one operator notes that even the more legitimate packages come with no guarantee the location
+    will perform (operator opinion) [2]. Ask: Is the placement agreement between you and the host, signed
+    by the host? What happens if the host removes you in month two? Is any part of the fee refundable?
+    Can you call the host before paying?
+- type: section
+  heading: 'Buying an existing route: guidance only'
+  paragraphs:
+  - >-
+    This site doesn't list or sell routes. If you're evaluating one, operators recommend verifying the
+    seller's numbers with card-reader reports or bank statements rather than screenshots or videos (operator
+    opinion) [2]. Check that each placement agreement transfers to you, and ask how long each location
+    has been active. Value a route on verified profit, not gross sales.
+- type: section
+  heading: Equipment deals that are too cheap
+  paragraphs:
+  - >-
+    A vendor blog warns that very cheap machines from low-cost makers bring jams, unreliable payment hardware
+    and slow parts [3]. Be wary of sellers who won't let you test a used machine before paying; dealer
+    checklists treat refusal to allow testing as a reason to walk away [4].
+- type: section
+  heading: If you think you've been scammed
+  paragraphs:
+  - >-
+    Stop paying, keep every document, message and receipt, and write a timeline while it's fresh. You
+    can report fraud to the Federal Trade Commission at ReportFraud.ftc.gov [5] and to your state attorney
+    general's consumer protection office [6]. If the seller should have given you an FTC disclosure document
+    and didn't, mention that in your report [1].
+  - >-
+    Talk to a lawyer about getting money back, especially if you paid by bank transfer. Card disputes
+    have their own deadlines, so contact your card issuer promptly.
+- type: section
+  heading: A safer way to start
+  paragraphs:
+  - >-
+    Find your first locations yourself. Visit businesses, talk to the decision-maker, and use a written
+    placement agreement. Buy equipment only after a location has agreed [7]. Set up your business structure
+    and permits early: the IRS explains the main business structures [8], and the SBA explains federal,
+    state and local licenses and permits [9].
+- type: takeaway
+  text: >-
+    If someone wants money to provide locations, they likely owe you an FTC disclosure seven days before
+    you pay. Verify every claim with documents and talk to the host yourself.
+- type: checklist
+  items:
+  - Ask for the FTC disclosure document; wait seven days before paying.
+  - Call at least several listed references.
+  - Never pay a deposit for a 'guaranteed' location.
+  - Speak with the host directly; get the placement agreement in your name.
+  - Verify route numbers with card-reader reports or bank statements.
+  - Test equipment before you buy it.
+related_tools:
+- new-location-checklist
+- used-machine-inspection-checklist
+related_guides:
+- mistakes-new-operators-make
+- used-machine-inspection
+downloads:
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
+sources:
+- n: 1
+  title: 16 CFR Part 437 — Business Opportunity Rule
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-437
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 2
+  title: Let's discuss some scams in this industry
+  publisher: r/vending (operator forum — opinion)
+  url: >-
+    https://www.reddit.com/r/vending/comments/1i1k6l0/lets_discuss_some_scams_in_this_industry/
+  type: forum
+  type_label: Operator forum (opinion, not fact)
+  accessed: '2026-12-06'
+- n: 3
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 5
+  title: ReportFraud.ftc.gov
+  publisher: Federal Trade Commission
+  url: https://reportfraud.ftc.gov/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 6
+  title: State attorneys general
+  publisher: USA.gov
+  url: https://www.usa.gov/state-attorney-general
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 7
+  title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'
+  publisher: VMFS (dealer blog)
+  url: https://vmfsusa.com/blogs/business/guide-to-buy-a-used-vending-machine
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: Business structures
+  publisher: Internal Revenue Service
+  url: >-
+    https://www.irs.gov/businesses/small-businesses-self-employed/business-structures
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 9
+  title: Apply for licenses and permits
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

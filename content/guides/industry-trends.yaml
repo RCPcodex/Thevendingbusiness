@@ -1,0 +1,155 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Vending industry trends: what the 2024–2026 data says'
+slug: industry-trends
+category: Getting started basics
+label: Researched guide
+layer: library
+summary: >-
+  Industry size, cashless adoption, micro market and smart cooler growth, consolidation and product trends,
+  from NAMA, Vending Market Watch and Cantaloupe data, with notes on how to read each source.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 786
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  It helps to know where the industry is heading before you commit money. This guide pulls together the
+  most-cited recent data. Different sources measure different things (all convenience services vs vending
+  only, survey vs payment data), so their numbers won't match. Each figure below is attributed so you
+  can see what it measures.
+blocks:
+- type: section
+  heading: Industry size and mix
+  paragraphs:
+  - >-
+    NAMA's census, prepared with Technomic, estimated the U.S. convenience services industry at $26.6
+    billion for 2023. Vending was about $18.2 billion of that, roughly 68%. Micro markets grew from $2.4
+    billion in 2019 to an estimated $5.4 billion in 2023, rising from 9% to 20% of industry revenue [1].
+  - >-
+    The same census estimated 10,450 operators offered vending in 2023, out of 11,450 unique operators
+    across all segments, and average sales per vending machine of $6,284 [1]. NAMA has since released
+    a 2024–2025 census, which it describes as covering industry scale, benchmarks and five-year expectations
+    [2]. Check it for the newest figures; the report requires registration.
+  - >-
+    Vending Market Watch's survey-based 2024 State of the Industry report put vending and micro market
+    sales at $33.85 billion in 2024, up from $26.04 billion [3]. Its method and scope differ from NAMA's,
+    so don't compare the two totals directly.
+- type: section
+  heading: Consolidation and the new-operator wave
+  paragraphs:
+  - >-
+    NAMA's census reported a 4.4% average annual decline in the number of operators and attributed it
+    to consolidation by larger operators [1]. Vending Market Watch says new operators kept arriving in
+    2024, 'drawn by the promise of passive income' from social media. It reports that small operators
+    (under $1 million in annual revenue) were 52% of operators but 7.4% of sales, while extra-large operators
+    (over $10 million) were 10% of operators and 65.2% of sales [3].
+  - >-
+    What it means for a newcomer: you'll compete with well-capitalized companies for large accounts, but
+    plenty of smaller sites aren't worth a big operator's time.
+- type: section
+  heading: Cashless is now the default
+  paragraphs:
+  - >-
+    Cantaloupe's 2026 report, based on its own transaction data, says 78% of food and beverage vending
+    sales were cashless in 2025, up from 73%. The average cashless ticket was $2.45 versus $1.57 in cash,
+    and contactless made up 85% of cashless vending sales [4]. NAMA's census found about 75% of vending
+    machines took cashless payments in 2023, up from 69% in 2018 [1]. Vending Market Watch reports more
+    than 70% of machines accept cashless [3].
+  - >-
+    Early in many veterans' careers, a card reader could set an operator apart. Today it's expected.
+- type: section
+  heading: Micro markets and smart coolers
+  paragraphs:
+  - >-
+    Vending Market Watch counted 55,770 micro market locations in 2024, up 30% from 42,900. It reported
+    operators averaging 4% shrink, and said smart coolers let operators create 'micro-stores' in sites
+    not secure enough for an open market [3].
+  - >-
+    Cantaloupe reported its 'Smart Store' locations grew from 71 to 572 during 2025, with average tickets
+    of $4.49 versus $3.02 at micro markets and $2.01 at vending machines [4]. At the 2026 NAMA Show, one
+    veteran operator estimated 25 to 30 smart cooler suppliers were exhibiting, and advised committing
+    to one ecosystem rather than mixing many [5].
+  - >-
+    NAMA's census projected micro markets would grow fastest, at 19% a year from 2023 through 2028, compared
+    with 5% for traditional vending [1]. These are forecasts, not guarantees.
+- type: section
+  heading: Products and pricing
+  paragraphs:
+  - >-
+    More than 75% of operators offer better-for-you products, according to Vending Market Watch. Top sellers
+    in vending include nuts and trail mix, energy bars, jerky and baked salty snacks [3]. Price increases
+    were among the drivers operators cited for 2024 sales gains [3]. Cantaloupe describes consumers as
+    'spending more carefully, but still spending' [4].
+- type: section
+  heading: Technology adoption
+  paragraphs:
+  - >-
+    Vending Market Watch found 96% of respondents called cashless technology a great investment. Only
+    56% said the same of vending management software, down from 81% the year before, which the magazine
+    linked to the influx of new, smaller operators [3].
+- type: section
+  heading: How to read industry numbers
+  paragraphs:
+  - >-
+    Check what each source measures. NAMA's census covers the whole convenience services industry and
+    separates vending, micro markets, office coffee and pantry [1]. Vending Market Watch's report is survey-based
+    [3]. Cantaloupe's report reflects transactions on its own platform [4]. None of them predicts what
+    one machine at one location will earn. Use them for direction, and your own numbers for decisions.
+- type: takeaway
+  text: >-
+    Vending is still the biggest piece of the market, but growth is in cashless, micro markets and smart
+    coolers. A new operator today should plan for card readers from day one and treat new formats as options
+    to grow into.
+- type: checklist
+  items:
+  - Read the latest NAMA census summary before writing a business plan.
+  - Plan every machine with a card reader.
+  - Note which segment (vending, micro market, smart cooler) fits your target sites.
+  - Revisit these numbers yearly; this page is reviewed each year.
+related_tools:
+- machine-profit-calculator
+related_guides:
+- choosing-a-machine-type
+- micro-markets-and-smart-coolers-buyers-guide
+- telemetry-and-vending-software
+sources:
+- n: 1
+  title: 2022–2023 Industry Census (PDF, 2023 forecast data)
+  publisher: NAMA Foundation / Technomic
+  url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: The State of Convenience Services Industry Census, 2024–2025
+  publisher: NAMA Foundation
+  url: https://namanow.org/foundation/census/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 3
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 4
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 5
+  title: Smart coolers become a strategic business decision
+  publisher: Vending Market Watch, Jun 2026
+  url: >-
+    https://www.vendingmarketwatch.com/equipment/article/55382920/smart-coolers-become-a-strategic-business-decision
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'

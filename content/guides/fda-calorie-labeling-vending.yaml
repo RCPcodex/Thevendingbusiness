@@ -1,0 +1,139 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'FDA calorie labeling for vending machines: who must comply and how'
+slug: fda-calorie-labeling-vending
+category: Rules & compliance
+label: Researched guide
+layer: library
+summary: >-
+  Plain-English summary of the federal vending calorie rule (21 CFR 101.8): the 20-machine threshold,
+  voluntary registration, what's exempt, and how to display calories.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 835
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+disclaimer: >-
+  General information, not legal advice. Check the current regulation and FDA guidance.
+intro: >-
+  Federal law requires calorie disclosure for food sold from vending machines run by larger operators.
+  If you're starting out, it may not apply to you yet, but it will if you grow, and some hosts ask about
+  it anyway. This guide summarizes the FDA rule. It isn't legal advice; read the regulation and FDA's
+  guidance, and contact FDA with specific questions.
+blocks:
+- type: section
+  heading: Who the rule covers
+  paragraphs:
+  - >-
+    FDA's vending labeling page says the 2014 final rule requires operators who own or operate 20 or more
+    vending machines to disclose calorie information for food sold from them. Operators with fewer than
+    20 can choose to be covered by registering voluntarily [1]. The regulation's wording is a machine
+    'operated by a person engaged in the business of owning or operating 20 or more vending machines'
+    [2].
+  - >-
+    The regulation defines the vending machine operator as the person or business that controls the machine's
+    function, including choosing which foods are sold and where they go in the machine, and is compensated
+    for it [2]. In a typical placement, that's you, not the host.
+  - >-
+    Compliance dates: FDA lists December 1, 2016 for most provisions. It gave glass-front machines more
+    time for front-of-package labeling, and made a 2019 change to the type-size rule [1].
+- type: section
+  heading: Foods that are already covered by their packaging
+  paragraphs:
+  - >-
+    You don't need separate calorie signs for an item if the buyer can see enough information before buying.
+    Under 101.8(b), that applies when the buyer can see the Nutrition Facts calories, serving size and
+    servings per container without obstruction, in a size that's easy to read. It also applies when visible
+    front-of-package nutrition information shows at least the total calories [2].
+  - >-
+    For front-of-pack calories on glass-front machines, the 2019 rule says the calorie declaration must
+    be at least 150% of the minimum required size of the package's net-weight statement [1] [2]. That's
+    why many snacks sold through glass-front machines need no extra sign: the front of the bag already
+    shows calories large enough. Check each product, though, because not every package qualifies.
+  - >-
+    FDA has also said it intends to use enforcement discretion for gums, mints and roll candy in packages
+    too small for front-of-pack labeling in glass-front machines [1].
+- type: section
+  heading: How to display calories when you must
+  paragraphs:
+  - >-
+    Calories are rounded to the nearest 5 up to 50 calories and to the nearest 10 above 50. Amounts under
+    5 may be shown as zero. The word 'Calories' or 'Cal' must sit next to the number [2].
+  - >-
+    For packaged food, declare total calories for the whole package, even if it holds several servings.
+    You may add calories per serving [2].
+  - >-
+    For drinks with options (vended coffee with sugar, milk or cream), declare calories per option or
+    per final product [2].
+  - >-
+    Placement: on a sign in, on or next to the machine, visible at the same time as the food, its name,
+    price or selection button. On the machine itself, the type must be no smaller than the smallest of
+    the food name, selection number or price as displayed, with the same prominence and contrast. A separate
+    sign beside the machine must be easy to read, in all-black or single-color type on a white or neutral
+    background [2].
+  - >-
+    Electronic machines with screens must show calories before purchase. Machines with few choices, such
+    as popcorn, may show calories on the machine face if prominent and uncrowded [2].
+- type: section
+  heading: Voluntary registration
+  paragraphs:
+  - >-
+    Operators below the threshold can register with FDA to be covered. The regulation says a voluntarily
+    registered operator can't be subject to state or local nutrition labeling requirements that aren't
+    identical to the federal ones [2]. Registration asks for contact details, the address of each registered
+    machine and a certification. FDA's page lists Form 3757 for voluntary registration and a contact email
+    for vending labeling questions [1] [2].
+  - >-
+    Whether registering makes sense depends on your state and city. If a local rule differs from the federal
+    one, ask a professional whether registering would help you.
+- type: section
+  heading: Practical steps for a growing operator
+  paragraphs:
+  - >-
+    Track how many vending machines you own or operate. The threshold is about the business as a whole,
+    not one location, so read the definitions in 101.8 if you're getting close [2].
+  - >-
+    For glass-front snack machines, audit your planogram: which items show compliant front-of-pack calories,
+    and which don't?
+  - >-
+    For spiral machines without visible labels, and for coffee, prepare signs or selection labels with
+    rounded calories.
+  - >-
+    Keep a simple file: product, calories, source label and date. Update it when you change products.
+  - Read FDA's Small Entity Compliance Guide, linked from FDA's vending page [1].
+- type: takeaway
+  text: >-
+    Calorie labeling applies automatically at 20 or more machines. Glass-front machines often comply through
+    front-of-pack labels; other machines need signs or labels with rounded, total-package calories.
+- type: checklist
+  items:
+  - Count your machines against the 20-machine threshold.
+  - Check each product's front-of-pack calorie size in glass-front machines.
+  - Make signs or labels for items that aren't visibly labeled.
+  - Show coffee calories per option or per drink.
+  - Keep a calorie file by product.
+  - Read FDA's compliance guide; ask FDA or a professional about edge cases.
+related_tools:
+- restock-and-service-log
+related_guides:
+- healthy-and-fresh-vending-buyers-guide
+- coffee-and-hot-drink-machines-buyers-guide
+- ada-vending-placement
+sources:
+- n: 1
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 2
+  title: 21 CFR 101.8 — Vending machines
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: >-
+    https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.8
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

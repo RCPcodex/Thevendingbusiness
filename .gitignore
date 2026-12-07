@@ -1,0 +1,8 @@
+# Built output. Netlify rebuilds public/ from source on every deploy (see netlify.toml).
+# If you ever host somewhere that can't run Python, delete the "public/" line and commit it.
+public/
+# Private draft preview. Never commit or upload.
+preview-drafts/
+__pycache__/
+*.pyc
+.DS_Store

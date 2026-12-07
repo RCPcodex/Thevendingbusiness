@@ -1,0 +1,15 @@
+# PROPOSED replacement for content/tools/used-machine-inspection-checklist.yaml (not live; the guide-library worker may not edit existing tool files).
+# Keeps who/how from the current file; adds the download and replaces the placeholder body.
+who: Placeholder audience, to be written when the tool is built.*
+how:
+- This tool is not ready yet.*
+body: 'A walk-around and power-on test before you pay: cabinet and seal, controller, payments, every column,
+  refrigeration, and a landed-cost box. Summarized from dealer and manufacturer guides; see the Used machine
+  inspection guide.'
+has_calculator: false
+coming_soon: false
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+proposed_site_yaml_change: 'set ready: true and drop the * placeholder markers once Ryan approves'

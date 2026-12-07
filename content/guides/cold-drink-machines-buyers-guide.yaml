@@ -1,0 +1,304 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Cold drink machine buyer''s guide: stack vs glass-front, energy and manufacturers'
+slug: cold-drink-machines-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  How stack and glass-front drink machines differ, why energy and refrigeration matter, remanufactured
+  options, and lines from Royal Vendors, Crane (Dixie-Narco), SandenVendo and Seaga.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 920
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Cold drink machines are heavy and top-heavy. Move them upright with a rated appliance dolly and enough
+  help, and never rock or tip a machine to free a product. IAEI notes that tip-overs from shaking machines
+  cause deaths [1].
+intro: >-
+  Cold drinks are a staple of vending, and the machine you choose affects which products you can sell,
+  how often it breaks and what it costs the host in electricity. This guide explains the main designs
+  and the brands built for them.
+blocks:
+- type: section
+  heading: Stack vs glass-front
+  paragraphs:
+  - >-
+    Stack venders keep cans and bottles in vertical columns behind a solid front with selection buttons
+    or a graphic panel. SandenVendo's V21 stack line is an example [2].
+  - >-
+    Glass-front drink machines show the products and usually deliver with a shelf-and-elevator or spiral
+    mechanism. Examples include Crane's BevMax line [3], SandenVendo's GF9-H glass-front vendor [2] and
+    Seaga's EnVision ENV5B [4]. Royal Vendors describes its current vendor with five pull-out shelves
+    holding 40 SKUs, first-in-first-out dispensing and a 35.5" x 37" footprint [5].
+  - >-
+    Glass-front machines show variety and newer products well; stack machines can suit sites that sell
+    a few fast-moving drinks. Glass-front also interacts with FDA calorie-labeling rules if you sell food
+    items (see the FDA guide) [6].
+- type: section
+  heading: Energy and refrigeration
+  paragraphs:
+  - >-
+    Refrigeration is the costliest system to repair, and a dealer guide cites failed cooling as the top
+    reason machines are scrapped [7]. Look for easy-to-clean condenser access and good airflow design.
+  - >-
+    ENERGY STAR sets maximum daily energy use for refrigerated beverage machines by refrigerated volume,
+    and requires a low-power mode [8]. Use the ENERGY STAR product finder to compare certified models
+    [9]. Royal Vendors lists ENERGY STAR qualification on its current vendor [5].
+  - >-
+    Placement matters as much as the model. Dixie-Narco's manual lists direct sunlight, blocked rear screens
+    and too little wall clearance among the causes of poor cooling [10].
+- type: section
+  heading: Outdoor placement
+  paragraphs:
+  - >-
+    Outdoor sites need models rated for it, plus weather and vandal protection and GFCI-protected power
+    [11]. Ask the maker specifically about outdoor ratings. If you add a card reader, fit its weather
+    gasket; Cantaloupe's Engage guide stresses this for outdoor machines [12].
+- type: section
+  heading: Bottler machines and remanufactured equipment
+  paragraphs:
+  - >-
+    Many cold drink machines on the used market were built for beverage bottlers and carry brand graphics;
+    SandenVendo's catalog lists Coca-Cola, Pepsi and Dr Pepper versions of its stack and glass-front models
+    [2]. Royal Vendors' site says its remanufacturing arm refurbishes machines and coolers from all manufacturers
+    [5]. Remanufactured machines can be a middle path between as-is used and new, and rebuilt machines
+    can qualify for ENERGY STAR with an efficiency kit [8].
+- type: table
+  heading: Manufacturers and cold drink lines
+  columns:
+  - Maker
+  - Lines to look at
+  - Source
+  rows:
+  - - Royal Vendors
+    - Refrigerated beverage vendors (RVV and G-series manuals online); remanufacturing
+    - '[5] [13]'
+  - - Crane Convenience (incl. Dixie-Narco)
+    - BevMax Classic, BevMax MEDIA2
+    - '[3] [14]'
+  - - SandenVendo America
+    - V21 stack; GF9-H glass-front; HV3 and HVV
+    - '[2]'
+  - - Seaga
+    - EnVision ENV5B beverage; EnVision Ultra Stack; glass door merchandisers
+    - '[4]'
+  - - AMS
+    - Beverage models
+    - '[4] [15]'
+  note: Confirm current models with the maker or a distributor. Not a ranking.
+- type: section
+  heading: Matching the machine to the product mix
+  paragraphs:
+  - >-
+    List the drinks you expect to sell: cans, 20 oz bottles, larger bottles, energy drinks, water. Then
+    check each machine's spec sheet for the package sizes and the number of selections that can take each
+    one. Glass-front machines with adjustable shelves handle a wider mix; stack machines are configured
+    column by column.
+  - >-
+    Ask how the machine handles new package shapes. Glass-front designs can usually be reconfigured more
+    easily, which matters as brands change bottles.
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [16].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: section
+  heading: Delivery and first-week setup
+  paragraphs:
+  - >-
+    Before delivery, confirm the route in: doorway widths, stairs, elevators and floor protection. Machines
+    are heavy, so use a rated appliance dolly and enough help, or pay for professional delivery. OSHA's
+    ergonomics guidance is a reminder that lifting and awkward handling are leading causes of workplace
+    injury risk [17].
+  - >-
+    Once it's in place, level the machine, check the outlet's GFCI protection and reachability [11], leave
+    the rear clearance your manual requires [10], and let refrigerated machines settle and cool before
+    loading. Program prices, test every selection with cash and card, and write down the serial numbers
+    of the machine and the card reader.
+  - >-
+    In the first weeks, visit more often than you plan to long-term. Record what sells by slot, adjust
+    the planogram, and set par levels from real sales. The restock and par sheet is built for this.
+- type: takeaway
+  text: >-
+    Pick the delivery style that fits your product mix, check ENERGY STAR status, and place the machine
+    where it can breathe.
+- type: checklist
+  items:
+  - >-
+    Ask for the spec sheet: dimensions, weight, electrical rating, selections and capacity.
+  - Confirm MDB and card-reader compatibility (or a factory reader option).
+  - Ask about warranty length and what it covers (parts, labor, refrigeration).
+  - Find the nearest parts source and service tech before you buy.
+  - >-
+    Check the door clearance and route into the location (doorways, stairs, elevators).
+  - Price delivery, a card reader and first inventory along with the machine.
+  - Check ENERGY STAR certification in the product finder.
+  - Confirm outdoor rating if the site is outside.
+related_tools:
+- machine-profit-calculator
+- startup-cost-worksheet
+- used-machine-inspection-checklist
+related_guides:
+- refrigeration-basics-and-troubleshooting
+- power-gfci-and-outlets
+- combo-machines-buyers-guide
+- manufacturer-manual-library
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+affiliate_links:
+- name: Royal Vendors
+  official_url: https://www.royalvendors.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:royal-vendors
+- name: Crane Convenience
+  official_url: https://www.craneconvenience.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:crane-convenience
+- name: SandenVendo America
+  official_url: https://www.vendoco.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:sandenvendo
+- name: Seaga
+  official_url: https://seaga.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:seaga
+sources:
+- n: 1
+  title: Vending Machines (GFCI requirements in NEC Article 422)
+  publisher: IAEI Magazine, Joseph Wages Jr., Jan/Feb 2014
+  url: https://iaeimagazine.org/2014/januaryfebruary-2014/vending-machines/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: Vending equipment (V21 stack, GF9-H glass front, G-Snack)
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/vending-equipment
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: Royal Vendors home page
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 7
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: Refrigerated Beverage Vending Machines Key Product Criteria
+  publisher: ENERGY STAR (U.S. EPA)
+  url: https://www.energystar.gov/products/vending_machines/key_product_criteria
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 9
+  title: ENERGY STAR Certified Vending Machines (product finder)
+  publisher: ENERGY STAR (U.S. EPA)
+  url: >-
+    https://www.energystar.gov/productfinder/product/certified-vending-machines/results
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 10
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 12
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: Vender manuals
+  publisher: Royal Vendors, Inc.
+  url: >-
+    https://www.royalvendors.com/customer-service/technical-info/manuals/manuals-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 14
+  title: Crane Merchandising Systems is now Crane Convenience
+  publisher: Crane Convenience
+  url: >-
+    https://www.craneconvenience.com/crane-merchandising-systems-is-now-crane-convenience
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 15
+  title: Our Machines
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://amsvendors.com/our-machines/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 16
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 17
+  title: Ergonomics — Overview
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/ergonomics
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

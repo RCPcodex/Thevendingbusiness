@@ -1,0 +1,42 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="wrap art">
+  <div class="crumbs"><a href="{{ rel }}guides/">Guides</a> › Start Here</div>
+  <span class="kind kind-route">{{ page.eyebrow }}</span>
+  <div class="thead">
+    <h1 class="atitle">{{ page.title }}</h1>
+    {{ icons.machine|safe }}
+  </div>
+  <p class="meta">The order I'd go in if I were starting today</p>
+  <div class="acols">
+    <div class="prose">
+      {{ page.body_html|safe }}
+    </div>
+    <aside class="side">
+      <div class="rtools">
+        <h3>Read in this order</h3>
+        {% for article in starter_articles %}
+        <a class="rt" href="{{ article.href }}">
+          <div class="tdot" aria-hidden="true"></div>
+          <div><b>{{ article.title }}</b><span>{{ article.tag }}</span></div>
+        </a>
+        {% endfor %}
+      </div>
+      <div class="rtools">
+        <h3>Related tools</h3>
+        {% for tool in related_tools %}
+        <a class="rt" href="{{ tool.href }}">
+          {{ tool.icon_svg|safe }}
+          <div><b>{{ tool.title }}</b><span>{{ tool.summary }}</span></div>
+        </a>
+        {% endfor %}
+      </div>
+      {% include "sidework.html" %}
+    </aside>
+  </div>
+  <section class="topics-block">
+    <h2>Browse by topic</h2>
+    {% include "topics.html" %}
+  </section>
+</main>
+{% include "footer.html" %}

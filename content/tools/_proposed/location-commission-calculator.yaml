@@ -1,0 +1,15 @@
+# PROPOSED replacement for content/tools/location-commission-calculator.yaml (not live; the guide-library worker may not edit existing tool files).
+# Keeps who/how from the current file; adds the download and replaces the placeholder body.
+who: Placeholder audience, to be written when the tool is built.*
+how:
+- This tool is not ready yet.*
+body: 'Compare commission structures side by side: percent of gross, percent of net after sales tax, percent
+  of gross profit, a flat monthly fee, and a tiered rate. Enter your own weekly sales, tax rate and product
+  cost.'
+has_calculator: false
+coming_soon: false
+downloads:
+- file: location-commission-calculator.xlsx
+  label: Location commission calculator
+  note: Excel workbook
+proposed_site_yaml_change: 'set ready: true and drop the * placeholder markers once Ryan approves'

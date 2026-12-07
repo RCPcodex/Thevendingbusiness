@@ -1,0 +1,13 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <h1 class="page-title">{{ page.title }}</h1>
+  <p class="lede-page">{{ page.lede }}</p>
+  <div class="page-panel">
+    {% for para in page.paragraphs %}
+    <p>{{ para }}</p>
+    {% endfor %}
+  </div>
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

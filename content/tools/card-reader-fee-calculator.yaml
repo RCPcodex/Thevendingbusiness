@@ -1,0 +1,24 @@
+# Researched tool page (guide-library worker, Dec 6 2026). site_yaml_entry is the suggested site.yaml tools entry; the integrator adds it.
+who: Anyone comparing cashless providers, or checking what card fees really cost per machine.
+how:
+- Enter your card sales, transaction counts and the number of machines.
+- Type each provider’s quoted hardware, activation, monthly, percentage and per-transaction fees from
+  your own quote. The sheet ships with zeros; it does not include any provider’s pricing.
+- Compare monthly cost, cost per transaction, effective rate and total cost over the contract.
+body: Researched tool. An Excel workbook that compares up to three cashless providers side by side using
+  the fees from your own quotes. Fees change and vary by account, so get written quotes before you sign.
+has_calculator: false
+coming_soon: false
+downloads:
+- file: card-reader-fee-calculator.xlsx
+  label: Card reader fee calculator
+  note: Excel workbook
+related_guides:
+- card-reader-installation
+- telemetry-and-vending-software
+site_yaml_entry:
+  slug: card-reader-fee-calculator
+  title: Card reader fee calculator
+  icon: calc
+  summary: Compare cashless providers using the fees from your own quotes.
+  ready: true

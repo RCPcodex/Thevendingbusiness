@@ -1,0 +1,344 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: Mistakes new vending operators make (and how to avoid them)
+slug: mistakes-new-operators-make
+category: Pitfalls
+label: Researched guide
+layer: library
+summary: >-
+  The recurring errors reported by operators, manufacturers, regulators and industry press, from 'passive
+  income' expectations and weak locations to wiring and code mistakes, each with a fix.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 5 min
+word_count: 1108
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Most first-year vending problems are predictable. This guide gathers the pitfalls that show up repeatedly
+  in manufacturer documents, government rules, industry surveys and operator discussions. Forum points
+  are labeled as operator opinion; everything else links to its source. These are general lessons, not
+  anyone's personal story.
+blocks:
+- type: section
+  heading: 1. Expecting passive income
+  paragraphs:
+  - >-
+    Vending Market Watch says new operators keep entering 'drawn by the promise of passive income touted
+    by social media influencers' [1]. Operators on r/vending push back hard: one widely shared post lists
+    'this is passive income' as a myth, saying there's a lot involved in running even one machine well
+    (operator opinion) [2].
+  - >-
+    Fix: budget weekly time for restocking, cleaning, cash handling, repairs, host contact and bookkeeping
+    before you buy anything.
+- type: section
+  heading: 2. Buying the machine before the location
+  paragraphs:
+  - >-
+    A dealer guide is blunt: secure the location first, then pick the machine to fit its traffic, products,
+    floor space, power and payment needs. Buying first can leave you with a machine that doesn't suit
+    the site you eventually find [3].
+  - 'Fix: sign the placement first, and only then order or buy equipment.'
+- type: section
+  heading: 3. Choosing locations by gut feel
+  paragraphs:
+  - >-
+    Neuroshop, a vendor, warns against picking sites for convenience or personal connections. It recommends
+    checking traffic at different times of day and moving on early if the numbers are weak [4].
+  - >-
+    Fix: use the location pitch checklist to score traffic, competition, access, power and hours before
+    you agree.
+- type: section
+  heading: 4. Overestimating early returns and underestimating costs
+  paragraphs:
+  - >-
+    Neuroshop says supplier projections tend to be optimistic. It lists commissions, fuel and time, card
+    processing fees, servicing and spoilage as costs first-timers underestimate [4]. For a reality check,
+    NAMA's census estimated average sales per vending machine at $6,284 a year in 2023 [5]. That's an
+    industry average of sales, not profit, and your sites may be higher or lower.
+  - >-
+    Fix: model conservatively with the profit and ROI calculator, including commission, card fees, sales
+    tax and spoilage.
+- type: section
+  heading: 5. Cheap equipment with no support, or no card reader
+  paragraphs:
+  - >-
+    Neuroshop warns that low-cost machines often bring jams, unreliable payment mechanisms and weak software
+    compatibility, and that parts for niche imports can take weeks [4]. On payments, 78% of vending sales
+    in Cantaloupe's 2025 data were cashless [6].
+  - >-
+    Fix: weigh parts availability, support and MDB compatibility, not just price. Plan a card reader on
+    every machine.
+- type: section
+  heading: 6. Buying used without testing
+  paragraphs:
+  - >-
+    Dealer checklists insist on a live test: every column vended, payments tested, and refrigeration run
+    long enough to reach temperature [7].
+  - >-
+    Fix: run the used-machine inspection checklist and walk away if the seller won't let you test.
+- type: section
+  heading: 7. Falling for location sellers, deposits and fake proof
+  paragraphs:
+  - >-
+    Operators on r/vending warn against paying 'location finders', leaving deposits, and trusting cash-collection
+    videos, which they say can use prop money. They advise asking route or machine sellers for card-reader
+    reports or bank statements (operator opinion) [2]. Federal law also requires sellers of business opportunities
+    that promise locations to give buyers a disclosure document before payment [8]. See the scams guide.
+  - >-
+    Fix: find locations yourself, never pay a deposit for a 'guaranteed' location, and verify any numbers
+    with records.
+- type: section
+  heading: 8. Skipping the business basics
+  paragraphs:
+  - >-
+    The same r/vending post says you need both insurance and an LLC (operator opinion) [2]. Insurance
+    agencies sell vending-specific coverage, so get quotes before you need a certificate for a host [9].
+    Sales tax and health permits vary by state; a vendor-compiled directory is a starting point, but confirm
+    with your state agencies [10].
+  - >-
+    Fix: talk to an accountant and an insurance agent before your first placement, and check your state's
+    sales tax and food rules.
+- type: section
+  heading: 9. Low coin tubes shutting off bill acceptance
+  paragraphs:
+  - >-
+    MEI's troubleshooting tables show a validator flashing twice when the machine has disabled it, and
+    point to coin tube levels as a first check [11].
+  - 'Fix: top up tubes at every visit; read the bill validator guide.'
+- type: section
+  heading: 10. Wiring the card reader in the wrong place
+  paragraphs:
+  - >-
+    Cantaloupe's guides say the reader should be first in line from the main board and ahead of any bill
+    recycler, or you risk communication errors [12] [13].
+  - 'Fix: follow your reader''s install guide and the card reader install checklist.'
+- type: section
+  heading: 11. Ignoring GFCI and power
+  paragraphs:
+  - >-
+    The electrical code requires Class A GFCI protection for vending machines, readily accessible [14].
+    IAEI's history of the rule includes electrocution deaths that prompted it [15].
+  - >-
+    Fix: confirm GFCI protection at every location, never bypass a tripping GFCI, and use a licensed electrician
+    for wiring.
+- type: section
+  heading: 12. Opening the refrigeration system yourself
+  paragraphs:
+  - >-
+    Royal Vendors says its sealed refrigeration unit should never be cut or tapped [16]. EPA rules require
+    Section 608 Type I certification to service small appliances such as vending machines in ways that
+    could release refrigerant [17] [18].
+  - >-
+    Fix: clean coils and check airflow yourself; leave sealed-system work to a certified tech.
+- type: section
+  heading: 13. Calendar restocking and same mix everywhere
+  paragraphs:
+  - >-
+    Neuroshop argues that fixed-schedule restocking causes stockouts on fast sellers and wasted trips
+    to full machines, and that product mix must match each location [4].
+  - >-
+    Fix: track sales by slot, set par levels per machine, and adjust the mix with the restock and par
+    sheet.
+- type: section
+  heading: 14. Not tracking numbers per machine
+  paragraphs:
+  - >-
+    Without per-machine numbers you can't tell which locations make money. Vending Market Watch reports
+    operators citing 'eliminating poorly performing locations' among their drivers of sales gains [1].
+  - 'Fix: record sales, cost of goods, commission and fees by machine from day one.'
+- type: section
+  heading: 15. Scaling before the model is proven
+  paragraphs:
+  - >-
+    Neuroshop suggests running a small number of machines for a few months and answering what sold, what
+    the real net margin was, and which location type paid best before expanding [4].
+  - 'Fix: prove a few machines before buying many.'
+- type: section
+  heading: 16. Open micro markets in unsecured sites
+  paragraphs:
+  - >-
+    Industry press reports most operators estimate micro market shrink at 3% to 5%. Experts recommend
+    cameras, regular inventory counts, good design and honest communication with the client [19]. The
+    2024 survey reported 4% average shrink [1].
+  - >-
+    Fix: only open markets in controlled-access sites, count inventory regularly, and price in some shrink.
+- type: takeaway
+  text: >-
+    Most beginner losses come from three things: a weak location, unrealistic expectations, and skipped
+    basics like testing equipment, insurance and correct wiring. Each has a simple fix if you catch it
+    before you buy.
+- type: checklist
+  items:
+  - Sign the location before buying the machine.
+  - Model profit with commission, fees, tax and spoilage.
+  - Test any used machine fully.
+  - Never pay for 'guaranteed' locations or deposits up front.
+  - Set up entity, insurance and sales tax before the first placement.
+  - Card reader first in line on MDB; tubes full; GFCI confirmed.
+  - Track every machine's numbers from day one.
+related_tools:
+- machine-profit-calculator
+- new-location-checklist
+- used-machine-inspection-checklist
+- restock-and-service-log
+- location-commission-calculator
+related_guides:
+- scams-and-business-opportunity-red-flags
+- used-machine-inspection
+- card-reader-installation
+- power-gfci-and-outlets
+downloads:
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
+- file: location-pitch-checklist.pdf
+  label: Location pitch & site checklist
+  note: PDF checklist
+sources:
+- n: 1
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: Let's discuss some scams in this industry
+  publisher: r/vending (operator forum — opinion)
+  url: >-
+    https://www.reddit.com/r/vending/comments/1i1k6l0/lets_discuss_some_scams_in_this_industry/
+  type: forum
+  type_label: Operator forum (opinion, not fact)
+  accessed: '2026-12-06'
+- n: 3
+  title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'
+  publisher: VMFS (dealer blog)
+  url: https://vmfsusa.com/blogs/business/guide-to-buy-a-used-vending-machine
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 5
+  title: 2022–2023 Industry Census (PDF, 2023 forecast data)
+  publisher: NAMA Foundation / Technomic
+  url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 6
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 7
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: 16 CFR Part 437 — Business Opportunity Rule
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-437
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 9
+  title: Vending machine insurance
+  publisher: Insureon (insurance agency)
+  url: https://www.insureon.com/retail-business-insurance/vending-machine-operators
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 10
+  title: 'Vending Machine Laws & Permits: All 50 States (2026)'
+  publisher: VendSoft (software vendor)
+  url: https://www.vendsoft.com/resources/vending-laws-permits-50-state-directory/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 11
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 12
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 14
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 15
+  title: Vending Machines (GFCI requirements in NEC Article 422)
+  publisher: IAEI Magazine, Joseph Wages Jr., Jan/Feb 2014
+  url: https://iaeimagazine.org/2014/januaryfebruary-2014/vending-machines/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 16
+  title: EZ Vender (model 480) Service & Parts Manual (PDF)
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/wp-content/uploads/2014/04/ez.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 17
+  title: 40 CFR 82.161 — Technician certification
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: >-
+    https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.161
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 18
+  title: Definitions of Section 608 Terms
+  publisher: U.S. EPA
+  url: https://www.epa.gov/section608/definitions-section-608-terms
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 19
+  title: Spike in theft reminds operators to remain diligent about micro market security
+  publisher: Vending Market Watch, Aug 2023
+  url: >-
+    https://www.vendingmarketwatch.com/micro-market/article/53066270/spike-in-theft-reminds-operators-to-remain-diligent-about-micro-market-security
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'

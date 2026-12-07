@@ -1,0 +1,11 @@
+<a class="card" href="{{ article.href }}">
+  <div class="th">
+    {% if article.thumbv.has_img %}<img src="{{ rel }}assets/img/{{ article.thumbv.img }}" alt="">{% else %}<div class="phthumb {{ article.thumbv.variant }}" aria-hidden="true"><span class="l1">{{ article.thumbv.line1 }}</span><span class="l2">{{ article.thumbv.line2 }}</span><img class="phmark" src="{{ rel }}assets/img/mark-machine.svg" alt=""></div>{% endif %}
+    <span class="dur">{{ article.badge }}</span>
+  </div>
+  <div class="cb">
+    <span class="tag">{{ article.tag }}</span>
+    <h4>{{ article.title }}</h4>
+    <p>{{ article.card_note }}</p>
+  </div>
+</a>

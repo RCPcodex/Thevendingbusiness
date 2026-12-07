@@ -1,0 +1,208 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  MDB explained: how your card reader, bill validator and coin mech talk to the machine
+slug: mdb-protocol-explained
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  What the Multi-Drop Bus is, what the six pins carry, which device sits at which address, and the wiring
+  mistakes that cause most 'reader won't talk to the machine' problems.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 5 min
+word_count: 1129
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Almost every modern snack, drink and combo machine in North America uses MDB, the Multi-Drop Bus, to
+  connect the machine's controller to its payment devices. You don't need to read the 344-page specification
+  to install a card reader, but knowing what MDB is and how it's wired will save you hours when something
+  won't communicate. This guide explains the basics in plain English and points to the official documents.
+blocks:
+- type: section
+  heading: What MDB is and who maintains it
+  paragraphs:
+  - >-
+    MDB/ICP stands for Multi-Drop Bus / Internal Communication Protocol. It's a published standard that
+    defines how a vending machine controller (the VMC, the main control board) communicates with the devices
+    that take money: coin changers, bill validators and cashless readers. The National Automatic Merchandising
+    Association (NAMA) publishes it. The current release is Version 4.3, dated July 2019, which the document
+    describes as the seventh release of the standard [1].
+  - >-
+    Because every major maker builds to the same standard, an MDB card reader from one company can work
+    with an MDB machine from another. That interoperability is the main reason cashless retrofits are
+    practical on machines that are 10 or more years old.
+  - >-
+    In the specification's own words, the interface is a 9600 baud master-slave arrangement. The machine's
+    controller is the master and polls each payment device in turn. The devices only answer when they're
+    spoken to [1].
+- type: section
+  heading: The six wires in the MDB harness
+  paragraphs:
+  - >-
+    The MDB connector has six positions. The specification lists the pin-out as: Line 1, 34 VDC; Line
+    2, DC power return; Line 3, not connected; Line 4, master receive; Line 5, master transmit; Line 6,
+    communications common [1]. Power and data travel down the same harness, which is why a single cable
+    can both run and talk to a card reader.
+  - >-
+    The specification gives the controller's power output as nominally 34 VDC (rectified and filtered),
+    with a minimum of 20 VDC and a maximum of 42.5 VDC, noting that high line input may allow 45 VDC [1].
+    That's why a reader such as the Nayax VPOS Touch lists a wide accepted input range (12–42 V DC) [2].
+    Treat these numbers as reference only. Don't probe a live harness unless you know how to use a meter
+    safely, and always power the machine down before you unplug or plug in MDB connectors.
+  - >-
+    Dealer guides often describe the MDB plug as a white six-pin connector near the control board. That's
+    a handy visual cue when you're checking whether a used machine is MDB-ready [3].
+- type: table
+  heading: MDB device addresses (from the MDB/ICP 4.3 specification)
+  columns:
+  - Device
+  - Address
+  rows:
+  - - Coin changer
+    - 08H
+  - - 'Cashless device #1 (most card readers)'
+    - 10H
+  - - Energy management system
+    - 28H
+  - - Bill validator / recycler
+    - 30H
+  - - 'Universal satellite devices #1–#3'
+    - 40H, 48H, 50H
+  - - Coin hopper or tube dispenser 1
+    - 58H
+  - - 'Cashless device #2'
+    - 60H
+  - - Age verification device
+    - 68H
+  note: >-
+    Source: NAMA MDB/ICP Version 4.3, peripheral address table [1]. You normally never set these by hand;
+    they explain why a machine can run a card reader and a second cashless device (for example a mobile-pay
+    unit) at the same time.
+- type: section
+  heading: Why the order on the bus matters
+  paragraphs:
+  - >-
+    MDB is called a multi-drop bus because several devices hang off one harness. Most card readers come
+    with a pass-through or Y cable: you unplug the harness between the controller and the existing payment
+    devices, then plug the reader's cable in between so everything stays connected [4].
+  - >-
+    Manufacturers are specific about where the reader goes. Cantaloupe's ePort Engage guide says to connect
+    the MDB cable directly from the main board, with all other MDB connections following after the Engage
+    ('first in line'). It warns that plugging it in behind other equipment can cause reporting or communication
+    errors [5]. The G11 guide adds that when a bill recycler is present, the ePort must be plugged into
+    the bus ahead of the recycler so it gets enough power and can communicate properly with the controller
+    [4].
+  - >-
+    If a reader powers up but never shows ready, or works for a while and then drops out, check the bus
+    order before you blame the reader.
+- type: section
+  heading: Feature levels, and why an old machine may need an update
+  paragraphs:
+  - >-
+    MDB devices report a feature level. Coin changers are defined at levels 2 and 3 (level 1 was never
+    released), and bill validators at levels 1 and 2. The higher levels add optional features such as
+    extended diagnostics, the file transport layer and bill recycling [1]. A newer reader in an older
+    machine usually still works at the lower level, but some machines need a controller firmware update
+    or an accessory first. Cantaloupe says some machines, particularly older models, may need a firmware
+    update or additional accessories, and publishes a compatibility chart [5].
+  - >-
+    Practical rule: before you buy a reader for an older machine, look up the machine's make and model
+    on the reader maker's compatibility list or call their support line.
+- type: section
+  heading: 'MDB vs DEX: two different cables'
+  paragraphs:
+  - >-
+    New operators often confuse MDB with DEX. MDB carries payments in real time. DEX (Direct Exchange)
+    is a separate data port that lets a device read the machine's audit data: sales by selection, cash
+    in the box and similar counters. That data follows the EVA-DTS data transfer standard maintained by
+    the European Vending & Coffee Service Association [6].
+  - >-
+    Card readers with telemetry often ship with both an MDB cable and a DEX cable. Cantaloupe's Engage
+    kit includes both, and its guide says to connect the DEX cable to a DEX port in the machine [5]. The
+    G11 guide notes you can leave the DEX cable unconnected if you don't want remote DEX reporting [4].
+- type: section
+  heading: Machines that aren't MDB
+  paragraphs:
+  - >-
+    Older or simpler machines may use pulse, serial or other proprietary interfaces. Some readers can
+    work with these: the G11 lists coin-pulse and serial modes alongside MDB [4], and the Nayax VPOS Touch
+    lists MDB, DEX, DDCMP, pulse, VCCS, ccTalk and JVMA among its machine protocols [2]. Non-MDB installs
+    are more involved, so confirm support with the reader maker before buying. Dealers commonly suggest
+    budgeting for an MDB conversion kit or board swap when a used machine lacks MDB [3].
+- type: takeaway
+  text: >-
+    MDB is a shared standard, so most modern readers work with most modern machines. The mistakes are
+    physical: the wrong spot on the bus, a loose connector, or an older controller that needs an update.
+- type: checklist
+  items:
+  - Power the machine down before touching MDB connectors.
+  - >-
+    Confirm the machine has an MDB harness (six-pin connector at the controller) before buying a reader.
+  - Check the reader maker's compatibility list for your make and model.
+  - >-
+    Put the card reader first in line from the controller, and ahead of any bill recycler.
+  - >-
+    Make sure every connector latches; a half-seated MDB plug is a common cause of intermittent faults.
+  - Keep MDB (payments) and DEX (audit data) straight when wiring.
+related_tools:
+- card-reader-install-checklist
+- card-reader-fee-calculator
+related_guides:
+- card-reader-installation
+- bill-validator-troubleshooting
+- coin-mechs-and-change
+- vending-glossary
+downloads:
+- file: card-reader-install-checklist.pdf
+  label: Card reader install checklist
+  note: PDF checklist
+sources:
+- n: 1
+  title: >-
+    Multi-Drop Bus / Internal Communication Protocol (MDB/ICP) Version 4.3, July 2019 (PDF)
+  publisher: NAMA (National Automatic Merchandising Association)
+  url: >-
+    https://namanow.org/wp-content/uploads/Multi-Drop-Bus-and-Internal-Communication-Protocol.pdf
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 2
+  title: VPOS Touch User Manual (PDF, hosted by a UK distributor)
+  publisher: Nayax
+  url: >-
+    https://www.livewellvending.co.uk/wp-content/uploads/2025/06/VPOS-Touch-User-Manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: Technical & Standards (EVA-DTS data transfer standard)
+  publisher: European Vending & Coffee Service Association
+  url: https://www.vending-europe.eu/activities/technical-standards/
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'

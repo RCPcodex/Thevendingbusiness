@@ -1,0 +1,242 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: Refrigeration basics and troubleshooting for cold drink and combo machines
+slug: refrigeration-basics-and-troubleshooting
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  How the sealed cooling system works, routine cleaning that prevents most failures, a symptom-by-symptom
+  checklist from manufacturer manuals, and the line where you must call a certified tech.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 1011
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Never cut, tap or open the sealed refrigeration system. Royal Vendors' manual says the refrigeration
+  unit comes completely sealed and should never be cut or tapped into, or the warranty is void [2]. Federal
+  rules also apply: under EPA Section 608, anyone who maintains, services or repairs small appliances
+  (EPA's definition explicitly includes vending machines) in a way that could release refrigerant must
+  be certified as a Type I technician [3] [4]. Attaching gauges and adding or removing refrigerant count
+  [5]. Unplug the machine before cleaning coils or touching fans, and call a qualified refrigeration tech
+  for anything inside the sealed system.
+intro: >-
+  Refrigeration is the most expensive part of a cold drink or combo machine to fix, and a warm machine
+  stops selling. A dealer's inspection guide cites failed cooling as the main reason machines get replaced
+  [1]. Most cooling problems, though, start with simple things you can check: dirty coils, blocked airflow,
+  a bad door seal or an iced evaporator. This guide covers what owners can safely check and where the
+  job becomes a technician's.
+blocks:
+- type: section
+  heading: How the system works, in brief
+  paragraphs:
+  - >-
+    A vending machine's refrigeration deck has a compressor, a condenser coil and a condenser fan in the
+    bottom (warm) section of the cabinet, and an evaporator with its fan in the cold section [2]. The
+    condenser dumps heat into the room, so it needs clean coils and open airflow. A cold control or the
+    controller's temperature sensor switches the compressor on and off [2].
+  - >-
+    If food that needs temperature control is involved, the bar is higher. The FDA Food Code sets cold
+    holding for time/temperature-control-for-safety foods at 41°F (5°C) or below [6]. Drinks in a soda
+    machine don't carry that legal requirement, but customers notice warm drinks right away.
+- type: section
+  heading: Routine cleaning prevents most failures
+  paragraphs:
+  - >-
+    Royal Vendors' maintenance table says to keep the condenser and evaporator coils free of dirt with
+    a brush, vacuum cleaner or compressed air [2]. Its cooler manual adds that you should inspect the
+    condenser periodically and be careful not to bend the fins [7].
+  - >-
+    Dixie-Narco's manual says to clean the condenser of dirt and lint with a brush or vacuum, or blow
+    it out with compressed air through an approved safety nozzle. It also says nothing should block the
+    air intake at the bottom of the door or the exhaust at the rear [8].
+  - >-
+    Leave space behind the machine. Dixie-Narco's troubleshooting table calls for at least 4 inches between
+    the back of the cabinet and the wall [8]. Check your own model's manual, because clearances vary.
+- type: table
+  heading: Symptom checklist (from Dixie-Narco and Royal Vendors manuals)
+  columns:
+  - Symptom
+  - Likely causes to check
+  - Source
+  rows:
+  - - Machine not cooling
+    - >-
+      Dirty or clogged condenser; restricted airflow or blocked rear screen; too close to the wall; direct
+      sunlight; faulty product door seal; condenser or evaporator fan not running; iced evaporator; defective
+      thermostat
+    - '[8]'
+  - - Ice or frost on evaporator
+    - Plugged condensate drain; air leak at the door seal or cable openings
+    - '[8]'
+  - - Condensation on outside of door
+    - Direct sunlight; humidity above 70%
+    - '[8]'
+  - - Unit runs constantly
+    - >-
+      Dirty condenser; cold control stuck; evaporator fan not working; cut-out temperature set wrong;
+      failing refrigeration unit
+    - '[7] [2]'
+  - - Short-cycling
+    - Overload protector; cold control setting; failing refrigeration unit
+    - '[7]'
+  - - Freezing drinks
+    - Cold control set incorrectly
+    - '[7]'
+  - - Refrigeration won't come on
+    - >-
+      Cold control, wiring harness or relay; Royal's test is to plug the sealed unit into external power
+      to see whether the fault is the unit or the control circuit
+    - '[2]'
+- type: section
+  heading: A safe order of checks
+  paragraphs:
+  - >-
+    1. Confirm the reading. Royal suggests comparing the temperature shown on the display with a thermometer
+    reading inside the cabinet [2].
+  - >-
+    2. Look and listen. Are both fans turning? Is the compressor running? Is there ice on the evaporator?
+  - >-
+    3. Airflow. Clear the rear screen and front intake, pull the machine off the wall to the clearance
+    the manual requires, and move it out of direct sun if you can [8].
+  - 4. Clean the condenser with the machine unplugged [2] [8].
+  - >-
+    5. Door seal. A dealer guide suggests closing the door on a dollar bill and pulling; you should feel
+    firm resistance all the way around. A leaking gasket makes the compressor run constantly and can freeze
+    the evaporator coil [1].
+  - >-
+    6. Settings. Check the cut-out temperature in the controller's refrigeration menu [2].
+  - >-
+    7. Stop there. If the sealed unit itself is the problem, it's a technician job. Royal's manuals say
+    to replace the refrigeration unit when it's defective rather than repair it in place [2] [7].
+- type: section
+  heading: Energy use and ENERGY STAR
+  paragraphs:
+  - >-
+    Many hosts pay the power bill, so efficiency helps you keep the location. ENERGY STAR sets a maximum
+    daily energy use formula for refrigerated beverage machines based on refrigerated volume. Qualifying
+    machines must also support a low-power mode, such as lights off or letting drink temperature rise
+    to 40°F or higher during long idle periods, and return to normal on their own [9]. Rebuilt machines
+    can qualify with an efficiency kit [9]. The ENERGY STAR product finder lists certified models [10],
+    and federal efficiency standards for these machines sit in 10 CFR Part 431, Subpart Q [11].
+  - >-
+    Royal Vendors' site, for example, describes its current vendor as ENERGY STAR qualified [12]. Check
+    the finder for any specific model.
+- type: section
+  heading: Repair cost and when to walk away
+  paragraphs:
+  - >-
+    One dealer cites third-party figures of $400 to $800 in parts and labor for a compressor replacement,
+    and a rule of thumb that a repair costing more than half the machine's market value means the machine
+    wasn't worth buying [1]. Treat those as rough dealer estimates. Get a written quote from a local refrigeration
+    tech before deciding.
+- type: takeaway
+  text: >-
+    Most warm machines are dirty, boxed in or leaking air. Clean coils and check airflow and seals yourself,
+    but leave anything inside the sealed system to an EPA Section 608 certified technician.
+- type: checklist
+  items:
+  - Unplug before cleaning coils or touching fans.
+  - Clean the condenser on a set schedule.
+  - Keep the rear clearance your manual requires; clear front and rear grilles.
+  - Check the door gasket with the dollar-bill test.
+  - Compare the display temperature against a thermometer.
+  - Call a certified technician for compressor, refrigerant or sealed-system work.
+related_tools:
+- used-machine-inspection-checklist
+related_guides:
+- power-gfci-and-outlets
+- manufacturer-manual-library
+- used-machine-inspection
+- cold-drink-machines-buyers-guide
+sources:
+- n: 1
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 2
+  title: EZ Vender (model 480) Service & Parts Manual (PDF)
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/wp-content/uploads/2014/04/ez.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Definitions of Section 608 Terms
+  publisher: U.S. EPA
+  url: https://www.epa.gov/section608/definitions-section-608-terms
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 4
+  title: 40 CFR 82.161 — Technician certification
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: >-
+    https://www.ecfr.gov/current/title-40/chapter-I/subchapter-C/part-82/subpart-F/section-82.161
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 5
+  title: Section 608 Technician Certification Requirements
+  publisher: U.S. EPA
+  url: https://www.epa.gov/section608/section-608-technician-certification-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 6
+  title: FDA Food Code 2022
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/fda-food-code/food-code-2022
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 7
+  title: Royal Vision Cooler Operation, Service and Parts Manual (PDF)
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/wp-content/uploads/2017/09/cooler.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Refrigerated Beverage Vending Machines Key Product Criteria
+  publisher: ENERGY STAR (U.S. EPA)
+  url: https://www.energystar.gov/products/vending_machines/key_product_criteria
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 10
+  title: ENERGY STAR Certified Vending Machines (product finder)
+  publisher: ENERGY STAR (U.S. EPA)
+  url: >-
+    https://www.energystar.gov/productfinder/product/certified-vending-machines/results
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 11
+  title: >-
+    10 CFR Part 431 Subpart Q — Refrigerated Bottled or Canned Beverage Vending Machines
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: https://www.ecfr.gov/current/title-10/chapter-II/subchapter-D/part-431/subpart-Q
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 12
+  title: Royal Vendors home page
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'

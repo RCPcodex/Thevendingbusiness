@@ -1,0 +1,298 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Manufacturer manual and support library: where to find the manual for your machine
+slug: manufacturer-manual-library
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  Links to official manual and support pages for Crane/National/Dixie-Narco, AMS, Royal Vendors, Seaga,
+  SandenVendo (Vendo), MEI/CPI, Coinco, Cantaloupe (USA Technologies) and Nayax, plus trusted distributor
+  libraries.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 621
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Every repair is easier with the right manual. It has the programming steps, error codes, wiring diagrams
+  and parts numbers. Use this page to find the official source for your machine first, and fall back to
+  distributor libraries for older models. Find the model and serial number on the label inside the door
+  or cabinet before you search.
+blocks:
+- type: table
+  heading: Vending machine makers
+  columns:
+  - Maker / brand
+  - Where to look
+  - Notes
+  rows:
+  - - >-
+      Crane Convenience (formerly Crane Merchandising Systems; includes National Vendors, Dixie-Narco,
+      Automatic Products, GPL/Glasco, Polyvend)
+    - >-
+      craneconvenience.com Resource Center documents (hot beverage, food, snack and cold-drink service
+      and parts manuals)
+    - >-
+      Crane says Crane Merchandising Systems, Dixie-Narco, National Vendors and MEI are now unified as
+      Crane Convenience [1] [2].
+  - - Crane / National (older models)
+    - >-
+      VE Solutions Crane/National manual pages: BevMax and Merchant, Snacktron/SnackCenter, Premier, 167/168,
+      Shoppertron, Hot Drink Centers and more
+    - Distributor library [3].
+  - - Dixie-Narco (older glass-front beverage)
+    - DN 55##/54##/35##/2145 manual hosted at Vend-Resource
+    - Older model manual [4]; current support is through Crane Convenience [1].
+  - - AMS (Automated Merchandising Systems)
+    - >-
+      amsvendors.com; VE Solutions AMS manuals (Epoch, Sensit 1–3, glass front 35/39, Outsider, SlimGem);
+      A&M Equipment Sales AMS manuals
+    - AMS builds in Kearneysville, West Virginia [5] [6] [7].
+  - - Royal Vendors (cold drink)
+    - >-
+      royalvendors.com Manuals – Vendors and Coolers (EZ Vender, GII, GIII Plus, RVV 700 and more)
+    - Official manual library [8].
+  - - Seaga (EnVision glass front, Quick Break combo, bill changers)
+    - >-
+      seaga.com Training & Support: operation manuals, knowledgebase, training videos, firmware updates
+    - Seaga's site also lists AMS product lines [9].
+  - - SandenVendo America (Vendo)
+    - >-
+      vendoco.com: search product manuals, advisories and warranties; 'Retired Products' archive
+    - Official [10].
+  - - Automatic Products (AP)
+    - >-
+      A&M Equipment Sales hosts AP service and parts manuals (4000–7000, 111/112/113/121/122/123, LCM,
+      coffee 211/213/223)
+    - Brand now under Crane Convenience [7] [1].
+  - - Jofemar
+    - jofemarusa.com (cold drinks, combo, food, extra capacity)
+    - Contact the US office for manuals [11].
+- type: table
+  heading: Payment devices and cashless
+  columns:
+  - Maker / brand
+  - Where to look
+  - Notes
+  rows:
+  - - MEI (bill validators and changers)
+    - >-
+      VN2500 install guide; Series 2000 operation and service guide (distributor-hosted)
+    - MEI is now part of Crane Convenience / CPI [1] [12] [13].
+  - - CPI (Crane Payment Innovations)
+    - 'cranepi.com: coins, notes, cashless, tools, software, depot repair'
+    - Official [14].
+  - - Coinco
+    - 9300-L/9302-L/9302-LF changer operation guide (distributor-hosted)
+    - Model-specific manual [15].
+  - - Cantaloupe (formerly USA Technologies)
+    - >-
+      cantaloupe.com Help Center; ePort G11 install guide; Engage quick start; installation videos
+    - USA Technologies relaunched as Cantaloupe in 2021 [16] [17] [18] [19] [20].
+  - - Nayax
+    - >-
+      VPOS Touch user manual; the latest installation guide is in Nayax's own portal (NayaxVend)
+    - The manual says to download the current install guide from NayaxVend [21].
+- type: section
+  heading: Distributor and archive libraries
+  paragraphs:
+  - >-
+    When the maker no longer hosts an older model, distributors often do. VE Solutions keeps a manuals
+    section by brand [22], and A&M Equipment Sales lists manuals for American Changer, AMS, Automatic
+    Products and others [7]. These are third-party copies: check the model and serial range on the cover
+    matches your machine, and prefer the maker's version when one exists.
+- type: section
+  heading: How to search efficiently
+  paragraphs:
+  - >-
+    Search with the exact model number from the label plus 'service manual' or 'parts manual'. Service
+    manuals cover programming and troubleshooting; parts manuals have exploded views and part numbers.
+    You'll often want both.
+  - >-
+    Note the controller or software version too. Dixie-Narco's DN 55 manual, for example, states the software
+    version it applies to [4], and procedures differ between versions.
+  - >-
+    Save PDFs offline, since some hosting links break over time. This page will be re-checked regularly,
+    and broken links will be replaced.
+- type: takeaway
+  text: >-
+    Start at the maker's site, then use distributor libraries for older machines, and always match the
+    manual to your model, serial range and controller version.
+- type: checklist
+  items:
+  - Write down make, model, serial and controller version from the label.
+  - Download both the service manual and the parts manual.
+  - Save copies offline and in your phone for service visits.
+  - Bookmark your card reader's support page and install guide.
+related_tools:
+- used-machine-inspection-checklist
+related_guides:
+- bill-validator-troubleshooting
+- coin-mechs-and-change
+- refrigeration-basics-and-troubleshooting
+- card-reader-installation
+sources:
+- n: 1
+  title: Crane Merchandising Systems is now Crane Convenience
+  publisher: Crane Convenience
+  url: >-
+    https://www.craneconvenience.com/crane-merchandising-systems-is-now-crane-convenience
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 2
+  title: Resource Center documents (service and parts manuals)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/support/resource-center/documents
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Crane / National manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/crane
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: Our Machines
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://amsvendors.com/our-machines/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: AMS vending machine manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/ams
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 7
+  title: Vending machine manuals (AMS, Automatic Products, American Changer and more)
+  publisher: A&M Equipment Sales (distributor)
+  url: https://www.amequipmentsales.com/vending-manuals/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: Vender manuals
+  publisher: Royal Vendors, Inc.
+  url: >-
+    https://www.royalvendors.com/customer-service/technical-info/manuals/manuals-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Seaga home page (products, manuals, support)
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: SandenVendo America home page
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: Jofemar USA home page
+  publisher: Jofemar USA
+  url: https://www.jofemarusa.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 12
+  title: VN2500 Series Installation Guide (PDF)
+  publisher: MEI (Mars Electronics International)
+  url: https://vendingworld.com/Manuals/Mars/VN2500%20Bill%20Acceptor.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 14
+  title: Crane Payment Innovations (CPI) home page
+  publisher: Crane Payment Innovations
+  url: https://www.cranepi.com/en
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 15
+  title: 9300-L / 9302-L / 9302-LF Changer Operation Guide (PDF)
+  publisher: Coinco
+  url: https://www.vendingworld.com/Manuals/Coinco/9300/9300-L%20Operation%20Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 16
+  title: USA Technologies officially launches as Cantaloupe Inc. under Nasdaq ticker CTLP
+  publisher: Vending Market Watch, 2021
+  url: >-
+    https://www.vendingmarketwatch.com/home/news/21218998/usa-technologies-officially-launches-as-cantaloupe-inc-under-nasdaq-ticker-ctlp
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 17
+  title: Help Center and installation guides
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/help-center/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 18
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 19
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 20
+  title: Touchscreen installation guides
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/help-center/r/touchscreen-installation-guides
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 21
+  title: VPOS Touch User Manual (PDF, hosted by a UK distributor)
+  publisher: Nayax
+  url: >-
+    https://www.livewellvending.co.uk/wp-content/uploads/2025/06/VPOS-Touch-User-Manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 22
+  title: Manuals library
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

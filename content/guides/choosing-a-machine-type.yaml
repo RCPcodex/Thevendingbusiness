@@ -1,0 +1,283 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Choosing a machine type: snack, combo, cold drink, micro market, healthy or coffee
+slug: choosing-a-machine-type
+category: Getting started basics
+label: Researched guide
+layer: library
+summary: >-
+  A side-by-side starting point for picking equipment by location, budget and service load, linking to
+  a buyer's guide for each type with manufacturer suggestions.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 729
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  The machine you buy decides which locations you can serve, what you can sell and how often you'll be
+  on site. Choose the location first, then the machine. VMFS, a dealer, advises the same: match the machine
+  to the site's traffic, product demand, floor space, power and payment needs [1]. Use this overview to
+  narrow down, then read the buyer's guide for the type you choose.
+blocks:
+- type: table
+  heading: Machine types at a glance
+  columns:
+  - Type
+  - Best fit
+  - Watch out for
+  - Guide
+  rows:
+  - - Snack (ambient spiral)
+    - Offices, shops, schools where a drink option exists nearby
+    - No cold drinks; product heat sensitivity in hot rooms
+    - Snack machines buyer's guide
+  - - Combo (snack + cold drink)
+    - Small sites with room for one machine
+    - Fewer selections of each; refrigeration to maintain
+    - Combo machines buyer's guide
+  - - Cold drink (stack or glass-front)
+    - Anywhere with steady traffic; outdoors with the right model
+    - Refrigeration and power; heavier to move
+    - Cold drink machines buyer's guide
+  - - Micro market / smart cooler
+    - Secure workplaces with larger headcounts
+    - Theft (shrink), monthly software fees, more frequent service
+    - Micro markets and smart coolers guide
+  - - Healthy / fresh / frozen
+    - Hospitals, gyms, schools, campuses with demand for fresh items
+    - Food safety temperatures, permits, spoilage
+    - Healthy and fresh vending guide
+  - - Coffee / hot drink
+    - Workplaces, waiting rooms, 24-hour sites
+    - Cleaning, water, ingredient waste; calorie labeling by option
+    - Coffee machines buyer's guide
+- type: section
+  heading: Questions that decide it
+  paragraphs:
+  - >-
+    How many people pass the machine each day, and do they have other options nearby? A vendor blog suggests
+    looking for consistent daily traffic and a captive audience [2]. Treat its specific thresholds as
+    one vendor's rule of thumb.
+  - >-
+    How secure is the space? Open, public sites suit locked machines; controlled-access workplaces can
+    support micro markets or smart coolers [3].
+  - >-
+    What power and floor space are available? Refrigerated machines need GFCI-protected power and rear
+    clearance (see the power and refrigeration guides) [4] [5].
+  - >-
+    How often can you service it? Fresh food and micro markets need more frequent visits than snack machines.
+  - >-
+    Will the host expect specific brands, healthier options or card payments? Cashless is now the norm
+    [6].
+- type: section
+  heading: New, refurbished or used
+  paragraphs:
+  - >-
+    Price is only part of it. VMFS cites used machines at roughly $1,200–$3,000 and new at $3,000–$10,000
+    (NerdWallet figures), with dealer-refurbished units in between [1]. A vendor blog warns that cheap
+    machines from low-cost manufacturers tend to bring jams, unreliable payment hardware and poor software
+    compatibility, and recommends weighing parts availability and support [2]. If you buy used, follow
+    the inspection guide.
+- type: section
+  heading: Manufacturers you'll see most in North America
+  paragraphs:
+  - >-
+    Crane Convenience (BevMax drink and Merchant snack and combo lines; the National Vendors, Dixie-Narco
+    and Automatic Products brands) [7] [8]; AMS, built in West Virginia [9]; Royal Vendors, which focuses
+    on refrigerated beverage vending [10]; Seaga (EnVision glass-front snack, beverage and combo) [11];
+    SandenVendo America (stack and glass-front drink, G-Snack) [12]; and Jofemar (cold drink, combo, food)
+    [13]. Each buyer's guide lists the relevant lines. This site compares on features, not favorites,
+    and any affiliate links are disclosed.
+- type: section
+  heading: Budget before you choose
+  paragraphs:
+  - >-
+    Build a first-pass budget with the startup cost worksheet: the machine, delivery, a card reader, first
+    inventory, insurance, permits and a cash cushion. Dealer and vendor sources give wide ranges. VMFS
+    cites $1,200–$3,000 for used and $3,000–$10,000 for new machines [1], and a dealer prices an MDB conversion
+    plus card reader at $150–$250 plus installation [14]. Treat these as rough guides and get real quotes.
+  - >-
+    Then run the machine profit and ROI calculator with conservative sales. If the payback period only
+    works at optimistic sales, choose a cheaper format or a better location.
+- type: section
+  heading: Permits and rules by machine type
+  paragraphs:
+  - >-
+    Every type needs basic business registration and, in most states, sales tax registration. Perishable
+    food adds health permits in many states [15] [16]. Federal calorie labeling applies at 20 or more
+    machines [17], and ADA operable-parts rules apply to at least one of each type of machine you provide
+    [18]. Refrigerated machines bring EPA rules for anyone servicing the sealed system [19].
+- type: takeaway
+  text: >-
+    Pick the location first, then the machine type that fits its traffic, security, power and service
+    frequency.
+- type: checklist
+  items:
+  - Visit the site at different times and note traffic and nearby alternatives.
+  - Confirm power, GFCI and floor space with the host.
+  - Decide how often you can realistically service it.
+  - Shortlist two machine types and read their buyer's guides.
+  - Budget card reader, delivery and first inventory, not just the machine.
+related_tools:
+- startup-cost-worksheet
+- machine-profit-calculator
+- new-location-checklist
+related_guides:
+- snack-machines-buyers-guide
+- combo-machines-buyers-guide
+- cold-drink-machines-buyers-guide
+- micro-markets-and-smart-coolers-buyers-guide
+- healthy-and-fresh-vending-buyers-guide
+- coffee-and-hot-drink-machines-buyers-guide
+- used-machine-inspection
+downloads:
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+- file: startup-cost-worksheet.xlsx
+  label: Startup cost worksheet
+  note: Excel workbook
+sources:
+- n: 1
+  title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'
+  publisher: VMFS (dealer blog)
+  url: https://vmfsusa.com/blogs/business/guide-to-buy-a-used-vending-machine
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 2
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 3
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 4
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 5
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 7
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Crane Merchandising Systems is now Crane Convenience
+  publisher: Crane Convenience
+  url: >-
+    https://www.craneconvenience.com/crane-merchandising-systems-is-now-crane-convenience
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Our Machines
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://amsvendors.com/our-machines/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: Royal Vendors home page
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 12
+  title: Vending equipment (V21 stack, GF9-H glass front, G-Snack)
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/vending-equipment
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: Jofemar USA home page
+  publisher: Jofemar USA
+  url: https://www.jofemarusa.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 14
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 15
+  title: 'Vending Machine Laws & Permits: All 50 States (2026)'
+  publisher: VendSoft (software vendor)
+  url: https://www.vendsoft.com/resources/vending-laws-permits-50-state-directory/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 16
+  title: Apply for licenses and permits
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/business-guide/launch-your-business/apply-licenses-permits
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 17
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 18
+  title: 2010 ADA Standards for Accessible Design (PDF)
+  publisher: U.S. Department of Justice
+  url: https://www.ada.gov/assets/pdfs/2010-design-standards.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 19
+  title: Section 608 Technician Certification Requirements
+  publisher: U.S. EPA
+  url: https://www.epa.gov/section608/section-608-technician-certification-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

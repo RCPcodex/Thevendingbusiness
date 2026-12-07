@@ -1,0 +1,24 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <div class="crumbs"><a href="{{ rel }}guides/">Guides</a> › Common questions</div>
+  <h1 class="page-title">Common questions</h1>
+  <p class="lede-page">Short answers to the questions vending operators ask most often in forums and groups. Each answer lists its sources. Rules and prices change, so check what applies where you operate.</p>
+  {% if has_faqs %}
+  {% for group in faq_groups %}
+  <section class="sblock">
+    <h2 class="lib-h">{{ group.title }}</h2>
+    <ul class="glist">
+      {% for g in group.items %}
+      <li><a href="{{ g.href }}"><b>{{ g.title }}</b>{% if g.summary %}<span>{{ g.summary }}</span>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  {% else %}
+  <p class="empty">The first questions are being written. They'll appear here as they're finished.</p>
+  {% endif %}
+  <p style="margin-top:32px"><a class="btn ghost" href="{{ rel }}start-here/">New to vending? Start Here</a></p>
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

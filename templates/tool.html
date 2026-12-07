@@ -1,0 +1,149 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <div class="crumbs"><a href="{{ rel }}tools/">Tools</a> › {{ tool.title }}</div>
+  <h1 class="page-title">{{ tool.title }}</h1>
+  <p class="lede-page">{{ tool.summary }}</p>
+  {% if tool.coming_soon %}
+  <div class="notice">
+    <strong>Placeholder — not built yet</strong>
+    This page holds a spot for a planned tool. There is no spreadsheet or checklist to download yet.
+  </div>
+  {% endif %}
+  <div class="tool-layout">
+    <div class="page-panel">
+      {% if tool.has_error_lookup %}
+      <div class="ec" id="ec-app">
+        <noscript><p class="notice"><strong>JavaScript is off</strong>The search box needs JavaScript. The full list of codes is further down this page, grouped by brand, so you can still find your code.</p></noscript>
+        <form class="ec-form" id="ec-form" autocomplete="off" novalidate>
+          <div class="ec-row">
+            <div class="ec-field">
+              <label for="ec-brand">1. Brand</label>
+              <select id="ec-brand"><option value="">Not sure: search all brands</option></select>
+            </div>
+            <div class="ec-field">
+              <label for="ec-family">2. Model family <span class="ec-opt">(optional)</span></label>
+              <select id="ec-family" disabled><option value="">Pick a brand first</option></select>
+            </div>
+          </div>
+          <div class="ec-field ec-codefield">
+            <label for="ec-code">3. What does the display show?</label>
+            <div class="ec-combo">
+              <input id="ec-code" type="text" role="combobox" aria-expanded="false" aria-controls="ec-list" aria-autocomplete="list" spellcheck="false" autocapitalize="none" placeholder="Try IC, OPT, SS 3, V01 or a number">
+              <ul id="ec-list" role="listbox" hidden></ul>
+            </div>
+          </div>
+          <button class="btn" type="submit">Look it up</button>
+        </form>
+        <p class="ec-meta">{{ tool.lookup_count }} entries from {{ tool.lookup_brand_count }} makers, each linked to its manual or help page. Last checked {{ tool.lookup_reviewed }}.</p>
+        <div id="ec-chips" class="ec-chips" aria-label="Codes for this brand"></div>
+        <div id="ec-results" aria-live="polite"></div>
+      </div>
+      <script type="application/json" id="ec-data">{{ tool.lookup_json|safe }}</script>
+      <script src="{{ rel }}assets/js/error-lookup.js" defer></script>
+      <div class="ec-quick">
+        <h2>The two you asked about</h2>
+        <p><strong>IC</strong> is an error: <em>inlet chute blocked</em>, meaning the coin changer has not sensed a coin in about 96 hours. It shows on the Royal Vendors, Vendo V-Max and USI CB700 controllers listed here. It clears itself when a coin is accepted. Check the coin chute for a blockage and drop a few test coins in.</p>
+        <p><strong>OPT</strong> is not an error. It is a menu: the options (or space-to-sales preset) screen in service mode. On a Wittern/Selectivend 3037 it is the vending options (force vend, multi vend, no cheat, bill escrow). On Royal and USI controllers, <strong>OPt1 to OPt9</strong> are space-to-sales presets. Nothing needs resetting.</p>
+        <p>The number you usually see first when you press the service button, such as <strong>16</strong>, is the motor count. If it is lower than your number of selections, a motor circuit is not complete.</p>
+      </div>
+      {% endif %}
+      <h2>Who it’s for</h2>
+      <p>{{ tool.who }}</p>
+      <h2>How to use it</h2>
+      <ol>
+        {% for step in tool.how %}
+        <li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+      <p>{{ tool.body }}</p>
+      {% if tool.has_calculator %}
+      <form class="calc" id="profit-calc" action="#" method="get">
+        <p class="placeholder-flag">Sample calculator*</p>
+        <h3>Weekly profit worksheet</h3>
+        <p>Runs in your browser and does not store or send your numbers. Results are a rough sketch, not advice.</p>
+        <label for="price">Selling price per item ($)</label>
+        <input id="price" name="price" type="number" min="0" step="0.01" value="1.50">
+        <label for="cost">Your cost per item ($)</label>
+        <input id="cost" name="cost" type="number" min="0" step="0.01" value="0.60">
+        <label for="sales">Estimated sales per week</label>
+        <input id="sales" name="sales" type="number" min="0" step="1" value="80">
+        <div class="calc-result" id="calc-result">
+          <span>Estimated weekly profit before commission, fuel and your time*</span>
+          <b id="calc-out">$72.00</b>
+        </div>
+      </form>
+      <script>
+      (function () {
+        var price = document.getElementById("price");
+        var cost = document.getElementById("cost");
+        var sales = document.getElementById("sales");
+        var out = document.getElementById("calc-out");
+        function run() {
+          var p = parseFloat(price.value) || 0;
+          var c = parseFloat(cost.value) || 0;
+          var s = parseFloat(sales.value) || 0;
+          var weekly = (p - c) * s;
+          out.textContent = (weekly < 0 ? "-$" : "$") + Math.abs(weekly).toFixed(2);
+        }
+        ["input", "change"].forEach(function (ev) {
+          price.addEventListener(ev, run);
+          cost.addEventListener(ev, run);
+          sales.addEventListener(ev, run);
+        });
+        run();
+      })();
+      </script>
+      {% endif %}
+      {% if tool.has_downloads %}
+      <h2>Downloads</h2>
+      <p>Files you can keep and use on your own computer. Nothing is sent back to this site.</p>
+      <div class="downloads">
+        {% for d in tool.downloads %}
+        <a class="btn" href="{{ d.href }}" download="{{ d.filename }}">{{ d.label }}{% if d.note %} <span class="dl-note">({{ d.note }})</span>{% endif %}</a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if tool.has_error_lookup %}
+      <h2 id="all-codes">Every code in the lookup, by brand</h2>
+      <p>This is the same data the search uses, so it also works if you would rather scroll. Open a brand to see its model families, with a link to the manual each list came from.</p>
+      {{ tool.lookup_static|safe }}
+      <div class="notice ec-notice">
+        <strong>Check your own manual before you replace parts</strong>
+        Codes differ between models and software versions. This lookup only lists codes read from the manuals and help pages linked on each entry, and it will never be a complete list. Power the machine down before reaching into the cabinet, a vend motor or a bill path. If your code is not here, use the <a href="{{ rel }}guides/manufacturer-manual-library/">manufacturer manual library</a> to find the right manual.
+      </div>
+      {% endif %}
+    </div>
+    <aside class="side">
+      {% if has_related_guides %}
+      <div class="rtools">
+        <h3>Related guides</h3>
+        {% for g in related_guides %}
+        <a class="rt" href="{{ g.href }}">
+          <div class="tdot" aria-hidden="true"></div>
+          <div>
+            <b>{{ g.title }}</b>
+            <span>{{ g.category }}</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if has_related_articles %}
+      <div class="rtools">
+        <h3>From the route</h3>
+        {% for article in related_articles %}
+        <a class="rt" href="{{ article.href }}">
+          <div>
+            <b>{{ article.title }}</b>
+            <span>{{ article.tag }}</span>
+          </div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+    </aside>
+  </div>
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

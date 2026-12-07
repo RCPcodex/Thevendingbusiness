@@ -1,0 +1,190 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Coin mechs and change: keeping tubes full, exact-change lights and common faults'
+slug: coin-mechs-and-change
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  How a coin changer decides where coins go, why low tubes shut off bill acceptance, and a basic troubleshooting
+  order drawn from Coinco and Automatic Products service documents.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 789
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: Power down before removing the changer or clearing jams inside the machine.
+intro: >-
+  Cashless keeps growing, but in Cantaloupe's 2025 data about a fifth of food and beverage vending sales
+  (22%) were still paid in cash [1], and the coin mechanism (changer) is what makes cash work. When it's
+  low on coins or jammed, the machine may refuse bills too, so a cheap coin problem can cost you all your
+  cash sales. This guide explains how changers manage coins and what to check first.
+blocks:
+- type: section
+  heading: How a changer routes coins
+  paragraphs:
+  - >-
+    A changer has an acceptor on top that validates coins, and tubes that store coins for making change.
+    Coinco's 9300-L service guide explains that low-tube sensors in each tube continually report whether
+    coins cover them, which determines whether change is available for paybacks, escrow and the exact-change
+    condition. Full-tube sensors decide where the next accepted coin goes: into the tube if it isn't full,
+    or to the cash box if it is [2].
+  - >-
+    Coinco's guide also notes that the machine's controller board is in constant communication with the
+    changer. The controller supplies the changer's operating voltage and is largely responsible for how
+    it behaves, and the logic for correct change starts at the controller [2]. That's why some changer
+    symptoms are really controller or wiring issues.
+- type: section
+  heading: Why low coins stop bills
+  paragraphs:
+  - >-
+    When the low-tube sensors are uncovered, the machine knows it can't guarantee change. Many controllers
+    then light 'exact change' and disable the bill validator. MEI's guidance for a validator flashing
+    twice is to check coin tube levels and the changer's option switches [3]. The VN2500 guide says to
+    make sure the coin mech has enough change to cover all the lower tube sensors [4]. Automatic Products'
+    flowchart for a validator disabled from the coin mech also says to check for empty tubes, a bad tube
+    sensor, or the wrong payout setting [5].
+  - >-
+    Practical habit: top up tubes at every service visit, using the machine's tube-fill or coin-dump mode
+    if it has one, so coins are counted correctly.
+- type: section
+  heading: A troubleshooting order that works
+  paragraphs:
+  - >-
+    1. Is anything jammed? Automatic Products' 'won't pay change' flowchart starts by asking whether a
+    coin is jammed in a tube, and says to clear the jam and test before anything else [5].
+  - >-
+    2. Are the tubes filled past the low sensors? Fill them and test a vend that needs change.
+  - >-
+    3. Is the changer seated and the harness latched? Coinco notes many failures come from minor problems
+    such as loose or faulty connections [2].
+  - >-
+    4. Swap test. Coinco's troubleshooting guide assumes you've confirmed the machine works with a known-good
+    changer, which tells you whether the fault is in the changer or the machine [2].
+  - >-
+    5. Repair or send out. Coinco's guide says a changer that can't be fixed with its troubleshooting
+    steps should go to a Coinco service center, with a short description of the fault [2]. Crane Payment
+    Innovations (CPI) also lists depot repair among its services [6].
+- type: section
+  heading: Coins going to the wrong place
+  paragraphs:
+  - >-
+    If accepted coins always go to the tubes, Coinco's table points to a stuck tube gate or a bad tube-sensor
+    board. If quarters keep going to the tube when an option switch says otherwise, it may be that the
+    tube holds fewer coins than the sensor needs (the 9300-L table cites 22 quarters to cover the Lo-$.25
+    sensor) [2]. These details are model-specific, so use your changer's manual. The manual library guide
+    shows where to find it.
+- type: section
+  heading: MDB vs older changers
+  paragraphs:
+  - >-
+    On MDB machines, the changer sits at address 08H on the bus. MDB defines changer feature levels 2
+    and 3 (level 1 was never released), with level 3 adding optional features such as extended diagnostics
+    and controlled manual fill and payout [7]. Older non-MDB machines use proprietary interfaces, so a
+    replacement changer must match the machine's interface. Check part numbers before ordering.
+- type: section
+  heading: Bill changers are a different machine
+  paragraphs:
+  - >-
+    Standalone bill changers (change machines), such as those in laundromats, are a separate product category
+    with their own manuals. Seaga lists a bill changer in its product range [8], and distributors host
+    American Changer manuals [9]. Note that the ADA standards treat change machines like vending machines:
+    where provided, at least one of each type must meet the operable-parts rules [10].
+- type: takeaway
+  text: >-
+    Full coin tubes prevent most cash complaints. Fill past the low sensors at every visit, clear jams
+    first, and swap-test before you replace anything.
+- type: checklist
+  items:
+  - Fill tubes past the low sensors at each visit.
+  - Use tube-fill mode so the machine counts loaded coins.
+  - Clear jams before diagnosing further.
+  - Check the changer is seated and the harness latched.
+  - Swap-test with a known-good changer before buying parts.
+  - Match replacement changers to the machine's interface (MDB or not).
+related_tools:
+- validator-coin-mech-troubleshooting-flow
+- restock-and-service-log
+related_guides:
+- bill-validator-troubleshooting
+- mdb-protocol-explained
+- manufacturer-manual-library
+downloads:
+- file: validator-coin-mech-troubleshooting-flow.pdf
+  label: Validator & coin mech troubleshooting flow
+  note: PDF checklist
+sources:
+- n: 1
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: 9300-L / 9302-L / 9302-LF Changer Operation Guide (PDF)
+  publisher: Coinco
+  url: https://www.vendingworld.com/Manuals/Coinco/9300/9300-L%20Operation%20Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: VN2500 Series Installation Guide (PDF)
+  publisher: MEI (Mars Electronics International)
+  url: https://vendingworld.com/Manuals/Mars/VN2500%20Bill%20Acceptor.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: 'Techni-Tips: troubleshooting flowcharts (PDF)'
+  publisher: Automatic Products
+  url: https://www.vendingworld.com/Manuals/AP/120%20Trouble%20shooting.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: Crane Payment Innovations (CPI) home page
+  publisher: Crane Payment Innovations
+  url: https://www.cranepi.com/en
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 7
+  title: >-
+    Multi-Drop Bus / Internal Communication Protocol (MDB/ICP) Version 4.3, July 2019 (PDF)
+  publisher: NAMA (National Automatic Merchandising Association)
+  url: >-
+    https://namanow.org/wp-content/uploads/Multi-Drop-Bus-and-Internal-Communication-Protocol.pdf
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 8
+  title: Seaga home page (products, manuals, support)
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Vending machine manuals (AMS, Automatic Products, American Changer and more)
+  publisher: A&M Equipment Sales (distributor)
+  url: https://www.amequipmentsales.com/vending-manuals/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 10
+  title: 2010 ADA Standards for Accessible Design (PDF)
+  publisher: U.S. Department of Justice
+  url: https://www.ada.gov/assets/pdfs/2010-design-standards.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

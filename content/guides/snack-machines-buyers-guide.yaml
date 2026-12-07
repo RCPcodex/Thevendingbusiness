@@ -1,0 +1,293 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Snack machine buyer''s guide: features, sizes and manufacturers'
+slug: snack-machines-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  What to look for in an ambient spiral snack machine, from delivery sensors and capacity to security
+  and cashless, with current lines from Crane, AMS, Seaga, SandenVendo and others.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 984
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  A glass-front spiral snack machine is the classic first machine: no refrigeration, fewer things to break,
+  and a wide product range. This guide covers what separates a good snack machine from a frustrating one,
+  and lists the manufacturers and lines you're likely to see. We compare on features; manufacturer links
+  may later become disclosed affiliate links.
+blocks:
+- type: section
+  heading: Where a snack machine fits
+  paragraphs:
+  - >-
+    Snack-only works best where drinks are already available (a drink machine, a cafeteria or a water
+    station) or where you can place a cold drink machine beside it. If the site only has room for one
+    machine, a combo may be the better choice; see the combo guide.
+  - >-
+    Because there's no compressor, a snack machine is usually lighter, cheaper to run and simpler to service
+    than a refrigerated machine. It still needs proper power: the NEC requires GFCI protection for vending
+    machines [1].
+- type: section
+  heading: Features that matter
+  paragraphs:
+  - >-
+    Guaranteed delivery. A sensor confirms the product actually dropped, and the machine retries or refunds
+    if not. AMS markets its patented Sensit 'Guaranteed Delivery System' on many models [2]. Dealer inspection
+    guides suggest blocking the chute once during testing to confirm the sensor works [3]. Fewer 'it ate
+    my money' complaints keeps hosts happy.
+  - >-
+    Cashless readiness. Look for MDB and a clean mounting spot for a reader, or a factory-fitted one.
+    Most sales are now cashless [4].
+  - >-
+    Capacity and flexibility. More selections and deeper or adjustable spirals mean fewer visits and more
+    room for different product sizes. VMFS lists capacity and selections among the main price drivers
+    for used machines [5].
+  - >-
+    Parts and service. Choose a brand with local parts and techs. AMS says the interchangeability of its
+    parts means fewer spares to stock [2]. A vendor blog warns that parts for niche imports can take weeks
+    [6].
+  - >-
+    Security. For public or semi-public sites, consider reinforced doors and locks, or an outdoor or vandal-resistant
+    model. Seaga's product list includes an AMS Vandal Resistant Merchandiser, and AMS has an Outsider
+    model [7] [8].
+  - >-
+    Footprint. Measure the space and the route in. Several makers offer narrower cabinets for tight spots;
+    AMS's SlimGem appears in its manuals and in Seaga's product list [9] [7].
+- type: table
+  heading: Manufacturers and current snack lines
+  columns:
+  - Maker
+  - Snack lines to look at
+  - Source
+  rows:
+  - - Crane Convenience (National, Automatic Products heritage)
+    - Merchant Ambient MEDIA2 (touchscreen snack)
+    - '[10] [11]'
+  - - AMS
+    - >-
+      Snack machines with Sensit guaranteed delivery; Classic Snack, 4-Wide Classic, SlimGem, Klearview
+    - '[2] [7]'
+  - - Seaga
+    - EnVision ENV4S and ENV5S glass-front snack; SM2300 mid-range
+    - '[7]'
+  - - SandenVendo America
+    - G-Snack vendors SMX and SDX
+    - '[12]'
+  - - Jofemar
+    - Extra-capacity and food machines
+    - '[13]'
+  note: >-
+    Product lines change; confirm current models with the maker or a distributor. Listing is alphabetical
+    within the industry's best-known North American brands, not a ranking.
+- type: section
+  heading: New or used?
+  paragraphs:
+  - >-
+    Snack machines are popular used purchases because there's no refrigeration to fail. You still need
+    to test every spiral and the payment system. VMFS cites used machines at about $1,200–$3,000 versus
+    $3,000–$10,000 new, from NerdWallet figures [5]. Use the used-machine inspection guide and the ROI
+    calculator before deciding.
+- type: section
+  heading: Matching capacity to service frequency
+  paragraphs:
+  - >-
+    Capacity matters because every visit costs time and fuel. Work it out from the other direction: estimate
+    weekly sales from the site, then choose a machine whose capacity in your best-selling items lasts
+    comfortably until the next visit. If your top three items sell out twice as fast as the rest, give
+    them more columns or deeper spirals rather than buying a bigger machine.
+  - >-
+    Machines with adjustable spirals and shelf heights let you change the mix as you learn the site. A
+    vendor blog notes that keeping slow movers too long and under-supplying fast sellers are common stocking
+    errors [6].
+- type: section
+  heading: Heat, light and product care
+  paragraphs:
+  - >-
+    Snack machines aren't refrigerated, so chocolate and some bars suffer in hot rooms or direct sun.
+    If the site gets hot, favor heat-tolerant products in summer or consider a combo or refrigerated unit.
+    Keep the machine out of direct sunlight where you can; it also protects screens and graphics.
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [6].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: section
+  heading: Delivery and first-week setup
+  paragraphs:
+  - >-
+    Before delivery, confirm the route in: doorway widths, stairs, elevators and floor protection. Machines
+    are heavy, so use a rated appliance dolly and enough help, or pay for professional delivery. OSHA's
+    ergonomics guidance is a reminder that lifting and awkward handling are leading causes of workplace
+    injury risk [14].
+  - >-
+    Once it's in place, level the machine, check the outlet's GFCI protection and reachability [1], leave
+    the rear clearance your manual requires [15], and let refrigerated machines settle and cool before
+    loading. Program prices, test every selection with cash and card, and write down the serial numbers
+    of the machine and the card reader.
+  - >-
+    In the first weeks, visit more often than you plan to long-term. Record what sells by slot, adjust
+    the planogram, and set par levels from real sales. The restock and par sheet is built for this.
+- type: takeaway
+  text: >-
+    For a first snack machine, prioritize delivery sensing, a card reader, parts support and a footprint
+    that fits the site, in that order.
+- type: checklist
+  items:
+  - >-
+    Ask for the spec sheet: dimensions, weight, electrical rating, selections and capacity.
+  - Confirm MDB and card-reader compatibility (or a factory reader option).
+  - Ask about warranty length and what it covers (parts, labor, refrigeration).
+  - Find the nearest parts source and service tech before you buy.
+  - >-
+    Check the door clearance and route into the location (doorways, stairs, elevators).
+  - Price delivery, a card reader and first inventory along with the machine.
+related_tools:
+- machine-profit-calculator
+- startup-cost-worksheet
+- used-machine-inspection-checklist
+related_guides:
+- choosing-a-machine-type
+- combo-machines-buyers-guide
+- used-machine-inspection
+- card-reader-installation
+downloads:
+- file: used-machine-inspection-checklist.pdf
+  label: Used machine inspection checklist
+  note: PDF checklist
+- file: machine-profit-roi-calculator.xlsx
+  label: Machine profit & ROI calculator
+  note: Excel workbook
+affiliate_links:
+- name: Crane Convenience
+  official_url: https://www.craneconvenience.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:crane-convenience
+- name: AMS
+  official_url: https://amsvendors.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:ams
+- name: Seaga
+  official_url: https://seaga.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:seaga
+- name: SandenVendo America
+  official_url: https://www.vendoco.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:sandenvendo
+sources:
+- n: 1
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: Our Machines
+  publisher: Automated Merchandising Systems (AMS)
+  url: https://amsvendors.com/our-machines/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 5
+  title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'
+  publisher: VMFS (dealer blog)
+  url: https://vmfsusa.com/blogs/business/guide-to-buy-a-used-vending-machine
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 6
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 7
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: Vending machine manuals (AMS, Automatic Products, American Changer and more)
+  publisher: A&M Equipment Sales (distributor)
+  url: https://www.amequipmentsales.com/vending-manuals/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 9
+  title: AMS vending machine manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/ams
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 10
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: Crane Merchandising Systems is now Crane Convenience
+  publisher: Crane Convenience
+  url: >-
+    https://www.craneconvenience.com/crane-merchandising-systems-is-now-crane-convenience
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 12
+  title: Vending equipment (V21 stack, GF9-H glass front, G-Snack)
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/vending-equipment
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 13
+  title: Jofemar USA home page
+  publisher: Jofemar USA
+  url: https://www.jofemarusa.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 14
+  title: Ergonomics — Overview
+  publisher: Occupational Safety and Health Administration
+  url: https://www.osha.gov/ergonomics
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 15
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'

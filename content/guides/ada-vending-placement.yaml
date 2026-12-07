@@ -1,0 +1,151 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'ADA and vending machine placement: reach ranges, controls and clear floor space'
+slug: ada-vending-placement
+category: Rules & compliance
+label: Researched guide
+layer: library
+summary: >-
+  What the 2010 ADA Standards say about vending machines: where at least one of each type must be usable,
+  the 15–48 inch reach range, the 5-pound control force limit and clear floor space.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 785
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+disclaimer: >-
+  General information, not legal advice. Check the 2010 ADA Standards and any state or local accessibility
+  codes.
+intro: >-
+  Vending machines placed in public accommodations and many workplaces fall under the 2010 ADA Standards
+  for Accessible Design. Most current machines are designed with accessibility in mind, but placement
+  matters too: a compliant machine jammed into a corner may not be usable. This guide summarizes the standards
+  that apply to vending machines. It isn't legal advice, and building owners and local codes may have
+  more to say.
+blocks:
+- type: section
+  heading: The rule that applies to vending machines
+  paragraphs:
+  - >-
+    Section 228 of the 2010 Standards covers depositories, vending machines, change machines, mail boxes
+    and fuel dispensers. Section 228.1 says that where they're provided, at least one of each type of
+    vending machine and change machine shall comply with Section 309 (operable parts) [1].
+  - >-
+    'Each type' matters. If a break room has a snack machine and a drink machine, each type needs a compliant
+    unit. The standards are on ADA.gov [2], and the U.S. Access Board publishes a plain-language guide
+    to operable parts [3].
+- type: section
+  heading: What counts as an operable part
+  paragraphs:
+  - >-
+    Operable parts are the pieces people use: selection buttons or touchscreens, coin slots, bill acceptors,
+    card readers and the product retrieval door. The Access Board explains that only the operable portions
+    must be within reach; non-operable portions can sit outside the range [3]. Parts used only by service
+    or maintenance staff are exempt [3], so your service keypad inside the door doesn't count.
+- type: section
+  heading: Reach ranges
+  paragraphs:
+  - >-
+    For an unobstructed forward reach, operable parts must be between 15 inches minimum and 48 inches
+    maximum above the floor. If the reach is over an obstruction deeper than 20 inches, the 48-inch maximum
+    drops to 44 inches [3].
+  - >-
+    Side reach has its own figures; see the Access Board guide [3]. When a machine is placed directly
+    on the floor without obstruction, the usual check is that the highest selection control and payment
+    slot are no higher than 48 inches and the retrieval area no lower than 15 inches. Measure, don't assume,
+    especially after adding a card reader. If you surface-mount a reader, mount it within the reach range.
+    Cantaloupe's guide, for example, suggests mounting near the height of the bill acceptor [4].
+- type: section
+  heading: Operating force and grip
+  paragraphs:
+  - >-
+    Section 309.4: operable parts must be usable with one hand, without tight grasping, pinching or twisting
+    of the wrist, and the force to activate them must be 5 pounds maximum [1]. The Access Board notes
+    that push-activated controls needing no more than 5 pounds are acceptable [3]. A stiff retrieval flap
+    or delivery door can fail this, so check it on used machines.
+- type: section
+  heading: Clear floor space and approach
+  paragraphs:
+  - >-
+    There must be a clear floor space in front of or beside the operable parts so a wheelchair user can
+    position themselves. The Access Board guide shows a forward approach space of 30 by 48 inches, and
+    that it must adjoin an accessible route [3]. In practice: don't block the front of the machine with
+    trash cans, chairs or stacked product cases, and keep the path to it clear.
+- type: section
+  heading: Who's responsible
+  paragraphs:
+  - >-
+    Who is responsible under the ADA can depend on the facts, and this guide can't settle that for you.
+    The practical step is to agree in writing that you supply machines with compliant operable parts and
+    that the host keeps the space around them clear. A vending software vendor's state directory also
+    flags ADA as a federal rule that applies nationwide [5]. Note that it refers to an older numbering
+    of the standards; use the 2010 Standards text as the authority [1].
+- type: section
+  heading: Checking a machine before placement
+  paragraphs:
+  - >-
+    Bring a tape measure. With the machine in its final spot, measure from the floor to the highest button
+    or touchscreen target you'd need to use, to the coin slot, bill acceptor and card reader, and to the
+    bottom of the product retrieval area. Compare with the 15 to 48 inch range [3].
+  - >-
+    Then check the approach: is there a clear space at least 30 by 48 inches in front, not blocked by
+    bins or furniture, and connected to an accessible route [3]? Photograph the setup for your records.
+- type: takeaway
+  text: >-
+    Where you provide a type of vending machine, at least one of that type must have its controls, payment
+    and retrieval within 15–48 inches, usable with one hand and 5 pounds of force or less, with clear
+    floor space in front.
+- type: checklist
+  items:
+  - >-
+    Measure the highest selection control, payment slot and card reader: 48 in. maximum.
+  - 'Measure the lowest operable part (retrieval area): 15 in. minimum.'
+  - Test the retrieval door with one hand; no tight grip or twist.
+  - Keep a clear 30 x 48 in. space in front, connected to an accessible route.
+  - Mount retrofitted card readers within reach range.
+  - Put space-keeping responsibilities in the placement agreement.
+related_tools:
+- new-location-checklist
+- card-reader-install-checklist
+related_guides:
+- card-reader-installation
+- power-gfci-and-outlets
+- fda-calorie-labeling-vending
+sources:
+- n: 1
+  title: 2010 ADA Standards for Accessible Design (PDF)
+  publisher: U.S. Department of Justice
+  url: https://www.ada.gov/assets/pdfs/2010-design-standards.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 2
+  title: 2010 ADA Standards for Accessible Design
+  publisher: U.S. Department of Justice (ADA.gov)
+  url: https://www.ada.gov/law-and-regs/design-standards/2010-stds/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 3
+  title: 'Guide to the ADA Standards: Operable Parts (PDF)'
+  publisher: U.S. Access Board
+  url: https://www.access-board.gov/files/ada/guides/operable-parts.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 4
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: 'Vending Machine Laws & Permits: All 50 States (2026)'
+  publisher: VendSoft (software vendor)
+  url: https://www.vendsoft.com/resources/vending-laws-permits-50-state-directory/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

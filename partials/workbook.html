@@ -1,0 +1,20 @@
+<section class="work" id="workbook">
+  <div class="wrap wrow">
+    {{ icons.book|safe }}
+    <div class="wtext">
+      <h2>Get the free starter workbook</h2>
+      <p>A printable 20-page* workbook: costs, location checklist and your first-month plan. One email when new guides go up.</p>
+    </div>
+    <div class="signup-panel">
+      <form class="signup js-placeholder-form" action="#" method="post">
+        <div class="signup-row">
+          <label class="visually-hidden" for="{{ form_id }}">Your email</label>
+          <input id="{{ form_id }}" type="email" name="email" placeholder="Your email" autocomplete="email">
+          <button class="btn" type="submit">Send me the workbook</button>
+        </div>
+        <p class="form-note">Placeholder form — it does not collect email yet. An email provider has not been chosen.</p>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>

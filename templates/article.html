@@ -1,0 +1,104 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="wrap art">
+  <div class="crumbs">{% for c in crumbs %}<a href="{{ c.href }}">{{ c.label }}</a> › {% endfor %}<span>{{ article.tag }}</span></div>
+  <span class="kind {{ article.kind_class }}">{{ article.kind_label }}</span>
+  <div class="thead">
+    <h1 class="atitle">{{ article.title }}</h1>
+    {{ icons.machine|safe }}
+  </div>
+  <p class="meta">{{ article.meta_line }}</p>
+  {% if article.is_draft %}
+  <div class="draftnote"><b>Draft. Not published.</b> {{ article.draft_reason }}</div>
+  {% endif %}
+
+  {% if article.is_route %}
+  {% if article.youtube_id %}
+  <div class="embed">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ article.youtube_id }}" title="{{ article.title }}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+  {% else %}
+  <div class="embed embed-soon">
+    {% if article.thumbv.has_img %}<img src="{{ rel }}assets/img/{{ article.thumbv.img }}" alt="">{% else %}<div class="phthumb big {{ article.thumbv.variant }}" aria-hidden="true"><span class="l1">{{ article.thumbv.line1 }}</span><span class="l2">{{ article.thumbv.line2 }}</span><img class="phmark" src="{{ rel }}assets/img/mark-machine.svg" alt=""></div>{% endif %}
+    <div class="play">{{ icons.play|safe }}</div>
+    <div class="ytbar">Video coming soon. It will play here once it's on YouTube.</div>
+  </div>
+  {% endif %}
+  {% endif %}
+
+  <div class="acols">
+    <div class="prose">
+      {{ article.body_html|safe }}
+      {{ article.sources_html|safe }}
+      {% if article.has_affiliates %}
+      <p class="affnote">Some store names on this page may become affiliate links later. If they do, I may earn a small commission at no cost to you. <a href="{{ rel }}affiliate-disclosure/">Affiliate disclosure</a>.</p>
+      {% endif %}
+    </div>
+    <aside class="side">
+      {% if article.has_downloads %}
+      <div class="rtools dls">
+        <h3>Downloads</h3>
+        {% for d in article.downloads %}
+        <a class="rt" href="{{ d.href }}" download>
+          {{ icons.log|safe }}
+          <div><b>{{ d.label }}</b><span>{{ d.note }}</span></div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if has_related_tools %}
+      <div class="rtools">
+        <h3>Related tools</h3>
+        {% for tool in related_tools %}
+        <a class="rt" href="{{ tool.href }}">
+          {{ tool.icon_svg|safe }}
+          <div><b>{{ tool.title }}</b><span>{{ tool.summary }}</span></div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if has_related_guides %}
+      <div class="rtools">
+        <h3>Related guides</h3>
+        {% for g in related_guides %}
+        <a class="rt" href="{{ g.href }}">
+          <div class="tdot" aria-hidden="true"></div>
+          <div><b>{{ g.title }}</b><span>{{ g.category }}</span></div>
+        </a>
+        {% endfor %}
+      </div>
+      {% endif %}
+      {% if article.is_route %}
+      <div class="author">
+        <img src="{{ rel }}assets/img/about_operator.jpg" alt="Generic illustrated operator">
+        <div>
+          <b>From the route</b>
+          <span>Written from the episode by a vending operator with 17 years in the business.</span>
+        </div>
+      </div>
+      {% else %}
+      <div class="author">
+        <img src="{{ rel }}assets/img/mark-machine.png" alt="">
+        <div>
+          <b>{{ article.kind_label }}</b>
+          <span>{% if article.byline %}{{ article.byline }}{% else %}Built from published sources, listed at the end of the page. Check current rules where you operate.{% endif %}</span>
+        </div>
+      </div>
+      {% endif %}
+      {% include "sidework.html" %}
+    </aside>
+  </div>
+
+  <section class="latest rel">
+    <div class="shead">
+      <h2>{{ watch_heading }}</h2>
+      <a class="more" href="{{ rel }}videos/">All videos →</a>
+    </div>
+    <div class="grid g3">
+      {% for article in watch_next %}
+      {% include "article-card.html" %}
+      {% endfor %}
+    </div>
+  </section>
+</main>
+{% include "footer.html" %}

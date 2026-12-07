@@ -1,0 +1,89 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <div class="crumbs"><a href="{{ rel }}tools/">Tools</a> › {{ tool.title }}</div>
+  <h1 class="page-title">{{ tool.title }}</h1>
+  <p class="lede-page">{{ tool.summary }}</p>
+  {% if tool.coming_soon %}
+  <div class="notice">
+    <strong>Placeholder — not built yet</strong>
+    This page holds a spot for a planned tool. There is no spreadsheet or calculator to download yet.
+  </div>
+  {% endif %}
+  <div class="tool-layout">
+    <div class="page-panel">
+      <h2>Who it’s for</h2>
+      <p>{{ tool.who }}</p>
+      <h2>How to use it</h2>
+      <ol>
+        {% for step in tool.how %}
+        <li>{{ step }}</li>
+        {% endfor %}
+      </ol>
+      <p>{{ tool.body }}</p>
+      {% if tool.has_calculator %}
+      <form class="calc" id="profit-calc" action="#" method="get">
+        <p class="placeholder-flag">Sample calculator*</p>
+        <h3>Weekly profit worksheet</h3>
+        <p>Runs in your browser and does not store or send your numbers. Results are a rough sketch, not advice.</p>
+        <label for="price">Selling price per item ($)</label>
+        <input id="price" name="price" type="number" min="0" step="0.01" value="1.50">
+        <label for="cost">Your cost per item ($)</label>
+        <input id="cost" name="cost" type="number" min="0" step="0.01" value="0.60">
+        <label for="sales">Estimated sales per week</label>
+        <input id="sales" name="sales" type="number" min="0" step="1" value="80">
+        <div class="calc-result" id="calc-result">
+          <span>Estimated weekly profit before commission, fuel and your time*</span>
+          <b id="calc-out">$72.00</b>
+        </div>
+      </form>
+      <script>
+      (function () {
+        var price = document.getElementById("price");
+        var cost = document.getElementById("cost");
+        var sales = document.getElementById("sales");
+        var out = document.getElementById("calc-out");
+        function run() {
+          var p = parseFloat(price.value) || 0;
+          var c = parseFloat(cost.value) || 0;
+          var s = parseFloat(sales.value) || 0;
+          var weekly = (p - c) * s;
+          out.textContent = (weekly < 0 ? "-$" : "$") + Math.abs(weekly).toFixed(2);
+        }
+        ["input", "change"].forEach(function (ev) {
+          price.addEventListener(ev, run);
+          cost.addEventListener(ev, run);
+          sales.addEventListener(ev, run);
+        });
+        run();
+      })();
+      </script>
+      {% endif %}
+      <h2>Downloads*</h2>
+      <p>Excel and Google Sheets versions are not ready yet. The buttons below are placeholders.</p>
+      <div class="downloads">
+        <span class="btn">Excel file coming*</span>
+        <span class="btn ghost">Google Sheet coming*</span>
+      </div>
+    </div>
+    <aside class="side">
+      <div class="rtools">
+        <h3>Related guides</h3>
+        {% if related_articles %}
+          {% for article in related_articles %}
+          <a class="rt" href="{{ article.href }}">
+            <div>
+              <b>{{ article.title }}</b>
+              <span>{{ article.tag }}</span>
+            </div>
+          </a>
+          {% endfor %}
+        {% else %}
+        <p class="small">Related guides will be linked here.*</p>
+        {% endif %}
+      </div>
+    </aside>
+  </div>
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

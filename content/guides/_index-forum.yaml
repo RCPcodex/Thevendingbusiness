@@ -1,0 +1,89 @@
+# Operator-questions guides built from forum gap research (Dec 6, 2026).
+# Owned by the forum-gap worker. Separate from _index.yaml on purpose.
+# Guide files live beside this index as <slug>.md; internal links assume /guides/<slug>/.
+category: Operator questions
+guides:
+- title: Can You Get a Free Vending Machine From Coke or Pepsi?
+  slug: free-vending-machine-from-coke-or-pepsi
+  category: Operator questions
+  section: starting
+  summary: 'Bottlers do place drink machines with independent operators, but it''s a loan with strings: product minimums, brand rules and a machine you never own.'
+  label: Researched guide
+  gap_type: Forum-only
+- title: Why Is My Soda Machine Freezing Cans? (And How to Fix It)
+  slug: soda-machine-freezing-cans
+  category: Operator questions
+  section: equipment
+  summary: Frozen drinks almost always mean the compressor isn't shutting off. Check the setting, the sensor and the relay, in that order.
+  label: Researched guide
+  gap_type: Thin
+- title: Why Is My Vending Machine Giving Away Free Product?
+  slug: vending-machine-giving-free-product
+  category: Operator questions
+  section: equipment
+  summary: Free vends and double vends usually trace to a drop sensor, a motor that isn't stopping at home, or a controller that's lost its settings.
+  label: Researched guide
+  gap_type: Thin
+- title: Lost Your Vending Machine Key? How to Get In and Replace the Lock
+  slug: lost-vending-machine-key
+  category: Operator questions
+  section: operating
+  summary: Order a key by the code on the lock, have a specialty locksmith open it, or drill the cylinder. Then replace the lock anyway.
+  label: Researched guide
+  gap_type: Partial
+- title: Why Do Chips Get Stuck in Vending Machine Coils? 7 Fixes Operators Use
+  slug: chips-stuck-in-vending-machine-coils
+  category: Operator questions
+  section: operating
+  summary: Stuck bags come from the wrong coil, the wrong loading angle or no pusher at the end of the spiral. Here's the fix list operators swear by.
+  label: Researched guide
+  gap_type: Thin
+- title: How to Set Up a Soda Machine Column for 20 oz Bottles or Cans
+  slug: soda-machine-bottles-or-cans-setup
+  category: Operator questions
+  section: equipment
+  summary: Stack-style drink machines switch between cans and bottles with shims, vend-mechanism settings and rear spacers. The chart inside your door has the settings.
+  label: Researched guide
+  gap_type: Forum-only
+- title: How to Keep Chocolate From Melting in a Vending Machine
+  slug: chocolate-melting-in-vending-machine
+  category: Operator questions
+  section: operating
+  summary: A standard snack machine isn't cooled. In a hot spot, change the location, the product mix or the machine, not the thermostat.
+  label: Researched guide
+  gap_type: Partial
+- title: Should Your Vending Machine Go Cashless-Only?
+  slug: should-my-vending-machine-be-cashless-only
+  category: Operator questions
+  section: operating
+  summary: Going cashless ends jams, change runs and counting, but it costs you every cash buyer. Measure your own cash share before you pull the bill validator.
+  label: Researched guide
+  gap_type: Partial
+- title: How Long Should You Give a New Vending Location Before Pulling the Machine?
+  slug: how-long-to-give-a-new-vending-location
+  category: Operator questions
+  section: managing
+  summary: Operators commonly give a new site about 90 days, but they change the mix and prices during that time instead of just waiting.
+  label: Researched guide
+  gap_type: Partial
+- title: 'Ants, Roaches or Mice in a Vending Machine: What to Do'
+  slug: ants-roaches-mice-in-vending-machine
+  category: Operator questions
+  section: operating
+  summary: Ants are a cleaning and placement problem. Roaches and rodents are a health problem for the property and a professional to solve first.
+  label: Researched guide
+  gap_type: Thin
+- title: Can You Put a Vending Machine Outside? What Operators Learned
+  slug: outdoor-vending-machines
+  category: Operator questions
+  section: equipment
+  summary: Drink machines can work outdoors under real cover. Glass-front snack machines and smart coolers usually don't. Here's how to decide.
+  label: Researched guide
+  gap_type: Salesy
+- title: Another Vending Company Put a Machine in My Location. What Now?
+  slug: another-vendor-put-a-machine-in-my-location
+  category: Operator questions
+  section: managing
+  summary: Don't touch their machine. Take your agreement to the decision-maker, let the property handle the other vendor, and fix whatever opened the door.
+  label: Researched guide
+  gap_type: Forum-only

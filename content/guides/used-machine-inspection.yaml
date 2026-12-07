@@ -1,0 +1,177 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Used vending machine inspection: what to test before you pay'
+slug: used-machine-inspection
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  A practical walk-through for inspecting a used snack, drink or combo machine: cabinet, power, payments,
+  every column, refrigeration and card-reader readiness, with dealer-reported repair costs.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 886
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Have the seller plug the machine into a proper grounded outlet. Don't reach inside a powered machine
+  near fans, motors or the refrigeration deck. If anything sparks, smells burnt or shocks, stop the test.
+intro: >-
+  Buying used can save money, but many of a machine's expensive faults are invisible in a photo. Dealer
+  guides agree on one rule: don't buy untested [1]. This guide turns the published checklists into a sequence
+  you can run in about half an hour plus cool-down time. Pair it with the printable used-machine inspection
+  checklist.
+blocks:
+- type: section
+  heading: What used machines cost, and why the spread is so wide
+  paragraphs:
+  - >-
+    VMFS, a dealer, cites NerdWallet for used machines at about $1,200 to $3,000 and new machines at $3,000
+    to $10,000. It cites a national dealer for dealer-refurbished snack, drink and combo machines in roughly
+    the $2,750 to $5,250 range [2]. These are other people's figures, and prices change, but the shape
+    matters: as-is private sales are cheaper because you take on the testing and repair risk; dealer stock
+    costs more because someone has done that work [2].
+  - >-
+    VMFS also argues that age alone predicts value poorly. A well-maintained older machine with a modern
+    controller and a working card reader can be worth more than a newer machine with an obsolete board
+    no reader will talk to [2].
+- type: section
+  heading: '1. Before you plug it in: cabinet and door'
+  paragraphs:
+  - >-
+    Sight down each edge for twist; a cabinet racked by a forklift may never seal properly again. Look
+    for rust at the base, drain pan and door frame, which suggests the machine sat somewhere wet. Check
+    the lock and hinges, and do the dollar-bill test on the gasket: close the door on a bill and pull,
+    feeling for firm resistance all the way around [1].
+  - >-
+    Note the label: make, model, serial and electrical rating. You'll need them to find manuals and parts
+    (see the manual library) and to confirm parts are still available, a price driver VMFS highlights
+    [2].
+- type: section
+  heading: 2. Power-up and controller
+  paragraphs:
+  - >-
+    The display should boot to a normal ready state without error codes. Ask the seller to clear the error
+    log in service mode, then watch whether errors return during your test. Press every keypad button,
+    since worn membrane keypads misread selections [1].
+- type: section
+  heading: '3. Payments: bills, coins and card readiness'
+  paragraphs:
+  - >-
+    Feed the validator several bills, including a worn one; it should accept, stack and return on demand.
+    Drop coins and make a selection that needs change [1]. If the validator flashes twice, see the bill
+    validator guide; low coin tubes are a common cause [3].
+  - >-
+    Check for MDB. Dealers describe a white six-pin harness near the control board. One dealer cites another
+    source saying machines from roughly 2015 on are almost always MDB-equipped [1]. A non-MDB machine
+    needs a conversion before a standard card reader will work; budget for it in your offer [1]. VMFS
+    calls cashless compatibility the question that 'kills most bad deals' [2].
+- type: section
+  heading: 4. Vend every column
+  paragraphs:
+  - >-
+    Not a sample: every spiral or column. Watch the full cycle: motor turns, product drops, sale registers.
+    A motor that hums without turning is seizing; a spiral that turns but hangs product may be bent or
+    mismatched. If there's a drop sensor, block the chute once and confirm the machine responds [1]. A
+    dead column costs you a row of sales indefinitely.
+- type: section
+  heading: '5. Refrigeration: give it time'
+  paragraphs:
+  - >-
+    This is the check most buyers skip. A compressor that starts isn't proof it cools. Feel for warm air
+    off the condenser, then wait 30 to 60 minutes and measure cabinet temperature; Monclus says a healthy
+    soda machine pulls down into the mid-30s °F, and food must hold at 41°F or below [1] [4]. Listen for
+    clicking, hard restarts, short-cycling and rattles [1]. Inspect the condenser for heavy lint and the
+    evaporator for ice; see the refrigeration guide for what each means [5].
+- type: table
+  heading: Repair costs one dealer publishes
+  columns:
+  - Component
+  - Dealer-cited cost
+  rows:
+  - - Compressor replacement
+    - $400–$800
+  - - Control board (refurbished)
+    - $200–$300
+  - - Bill validator or coin mech
+    - $150–$300
+  - - MDB conversion plus card reader
+    - $150–$250 plus install
+  note: >-
+    From Monclus Vending Services, which attributes them to VendingCore and Capital Vending pricing [1].
+    Dealer estimates, not quotes; check current prices locally.
+- type: section
+  heading: Deciding and negotiating
+  paragraphs:
+  - >-
+    Add up what you'd need to fix, plus delivery and a card reader, and compare that landed cost with
+    a refurbished or new machine. VMFS frames this as a landed-cost decision [2]. Monclus repeats a rule
+    of thumb that if a repair exceeds half the machine's market value, it wasn't worth buying [1].
+  - >-
+    Also consider moving it: machines are heavy and awkward, so price professional delivery if you lack
+    the right dolly, liftgate and help.
+  - >-
+    Finally, don't buy a machine before you have a location for it. VMFS advises securing the location
+    first, then choosing a machine to fit its traffic, space, power and payment needs [2].
+- type: takeaway
+  text: >-
+    Never buy untested. Run every column, let the cooling run for at least half an hour, and confirm card-reader
+    readiness before you negotiate.
+- type: checklist
+  items:
+  - Cabinet straight, no rust, door seals (dollar-bill test).
+  - Boots without errors; every key works.
+  - Validator accepts, stacks and returns; changer pays change.
+  - MDB harness present (or conversion priced in).
+  - Every column vends and registers.
+  - Cools to temperature within 30–60 minutes; no short-cycling.
+  - Model, serial and parts availability checked.
+  - Landed cost compared with refurbished and new.
+related_tools:
+- used-machine-inspection-checklist
+- startup-cost-worksheet
+- machine-profit-calculator
+related_guides:
+- manufacturer-manual-library
+- refrigeration-basics-and-troubleshooting
+- mdb-protocol-explained
+- choosing-a-machine-type
+sources:
+- n: 1
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 2
+  title: 'Used Vending Machine Buying Guide: Prices, Inspection and New vs Used'
+  publisher: VMFS (dealer blog)
+  url: https://vmfsusa.com/blogs/business/guide-to-buy-a-used-vending-machine
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 3
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: FDA Food Code 2022
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/fda-food-code/food-code-2022
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 5
+  title: Glassfront Beverage Vender DN 55##/54##/35##/2145 Manual (PDF)
+  publisher: Dixie-Narco, hosted by Vend-Resource
+  url: >-
+    https://www.vend-resource.com/sites/default/files/dixie-narco-models-55%23%23-generic-manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'

@@ -1,0 +1,226 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Installing a card reader: MDB wiring, power, mounting and the mistakes to avoid'
+slug: card-reader-installation
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  A step-by-step overview of retrofitting a cashless reader on an MDB machine, drawn from Cantaloupe and
+  Nayax install guides, plus the common errors that stop readers from working.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 6 min
+word_count: 1312
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Power the machine down before you drill, mount or connect anything. Cantaloupe's Engage guide opens
+  its drilling section with exactly that warning [2]. If the machine has damaged wiring, a tripping outlet
+  or any sign of shock, stop and call a qualified technician or licensed electrician.
+intro: >-
+  Cashless now carries most vending sales. Cantaloupe's 2026 trends report says 78% of food and beverage
+  vending sales in its data were cashless in 2025, up from 73% the year before [1]. Adding a reader to
+  an older machine is usually a one-hour job with hand tools, but it touches the machine's power and payment
+  wiring, so do it in the right order. This guide summarizes what the manufacturers' install guides say.
+  Always follow the guide that ships with your reader, because details differ by model.
+blocks:
+- type: section
+  heading: 'Before you install: account, compatibility and signal'
+  paragraphs:
+  - >-
+    A reader won't take cards until the payment account behind it is set up. Both Cantaloupe guides state
+    you must have a signed ePort Connect services contract and a bank account assigned to the device before
+    it can accept credit card transactions [3] [2]. Sort out the account and activation paperwork before
+    install day.
+  - >-
+    Check compatibility. Cantaloupe notes that some machines, particularly older ones, need a firmware
+    update or an accessory, and points to a compatibility chart [2]. Confirm the machine is MDB first;
+    see the MDB guide for how to tell.
+  - >-
+    Check cellular signal where the machine actually stands. The G11 guide describes an RSSI signal test:
+    connect the telemeter and antenna, press the RSSI button, and read signal quality from the LEDs. It
+    recommends moving the antennas if signal is poor and waiting about 15 seconds for it to settle before
+    rechecking [3]. Basements, warehouses and steel-framed rooms can be weak spots, so test before you
+    commit to a mounting position.
+- type: table
+  heading: Tools the manufacturer guides list
+  columns:
+  - Reader
+  - Tools named in the guide
+  rows:
+  - - Cantaloupe ePort G11
+    - >-
+      11/32" socket, Phillips screwdriver, wire cutters, multi-diameter step bit (1/4"–3/4"), 1/4" socket,
+      power drill, 12" extension, ratchet, 3/16" and 3/8" bits (the drill and bits only for surface mounting)
+  - - Cantaloupe ePort Engage
+    - >-
+      Power drill, 11/32" nut driver, Phillips screwdriver, 8 mm wrench, wire cutters, safety glasses,
+      3/4" deep-wall socket, pliers, step bit (1/2", 3/4", 1"), 5/32" bit, zip ties
+  note: From the G11 install guide [3] and the Engage quick start guide [2].
+- type: section
+  heading: 'Step 1: choose the mounting method'
+  paragraphs:
+  - >-
+    Where the reader goes depends on the door. The G11 guide lists four situations: (A) the machine has
+    a second, blank bill-acceptor opening, (B) there's no second opening and you must surface-mount, (C)
+    the machine has a POS window above the bill acceptor (the guide names the Royal 660 and 804 and the
+    Dixie 522), which needs a separately sold security plate, and (D) a spacer is needed for card-swipe
+    clearance [3].
+  - >-
+    A spare bill-acceptor opening is the cleanest option: remove the blank plate, attach the reader to
+    the mounting plate, pass it through from inside the door and secure it with the original screws [3].
+  - >-
+    For surface mounting, tape the drilling template level, drill the screw holes and cable hole as the
+    guide specifies, and mount with the supplied screws. Both Cantaloupe guides warn that using the wrong
+    screws can damage the reader and void the warranty [3] [2]. The Engage guide suggests mounting near
+    the height of the bill acceptor and checking inside the door for clearance before you drill. It notes
+    that the light bulb is typically the only clearance issue [2].
+- type: section
+  heading: 'Step 2: mount the telemeter (or modem) and antenna'
+  paragraphs:
+  - >-
+    Readers with a separate control box need it mounted where it's protected and reachable. The G11 guide
+    says to mount the telemeter vertically with cables hanging down to prevent water intrusion, away from
+    moving parts. It says to place the antennas on a metal surface at least 6 inches apart, away from
+    the control board and from signal-blocking brackets [3].
+  - >-
+    For machines that may sit outdoors, the Engage guide stresses fitting the supplied gasket behind the
+    device so it seals against leaks [2].
+- type: section
+  heading: 'Step 3: connect MDB in the right place'
+  paragraphs:
+  - >-
+    This is the step that causes most failures. Unplug the MDB harness between the machine's control board
+    and the existing payment devices, then connect the reader's MDB cable between them so the connectors
+    latch firmly [3].
+  - >-
+    Position matters. Cantaloupe says to connect the Engage directly from the main board, first in line,
+    because a reader plugged in behind other equipment can cause reporting or communication errors [2].
+    With a bill recycler, the reader must sit ahead of the recycler on the bus [3].
+  - >-
+    If you're using remote audit data, connect the DEX cable to the machine's DEX port. Cantaloupe warns
+    that if you use a DEX port on the door frame, the cable should hang so it isn't pinched against the
+    cabinet [2]. Tidy the wiring with zip ties so nothing rubs on moving parts.
+- type: section
+  heading: 'Step 4: power up, let it finish, then test'
+  paragraphs:
+  - >-
+    Power the machine back on and wait. Cantaloupe says the Engage may download software updates on first
+    power-up and should not be powered down while updates are processing [2]. Its start-up sequence typically
+    takes about 40 seconds before the screen moves from 'Not ready' to 'Ready' [2]. On the G11, a blinking
+    green LED shows the telemeter has initialized; don't power down while yellow or blue lights are on
+    [3].
+  - >-
+    Then run a real test. Cantaloupe recommends a test transaction with a driver or maintenance card.
+    If the first attempt fails with a network error, it says to let the device return to ready and try
+    again, then power-cycle and try a third time if needed [2]. Nayax's VPOS Touch runs a self-test of
+    its SIM and server connection at power-up, and the manual says the unit is ready once test purchases
+    complete [4].
+  - >-
+    Finally, record the reader's serial number against the machine. Cantaloupe recommends this for accounting
+    [3], and it makes support calls much faster.
+- type: section
+  heading: Common installation mistakes
+  paragraphs:
+  - >-
+    Reader plugged in behind the bill validator or recycler instead of first in line from the controller
+    [2] [3].
+  - Connectors not fully latched. Both guides stress firm, latched connections [3].
+  - Powering down mid-update on first start-up [2].
+  - >-
+    Antennas bunched together, buried behind brackets or next to the control board [3].
+  - Wrong screws used to mount the bezel, damaging the reader [3].
+  - No gasket on an outdoor install [2].
+  - >-
+    Account or bank details not finished, so the reader powers up but can't approve cards [3].
+  - >-
+    Installing in direct sunlight. Nayax recommends avoiding direct sun to prevent burnouts [4].
+- type: section
+  heading: Choosing a reader and understanding fees
+  paragraphs:
+  - >-
+    The two names you'll see most in North American vending are Cantaloupe (formerly USA Technologies,
+    which officially relaunched as Cantaloupe Inc. in 2021 [5]) and Nayax. Both sell readers bundled with
+    management software. Others exist, and payment-device makers such as Crane Payment Innovations (CPI)
+    also sell cashless hardware [6]. Compare on hardware cost, the monthly service fee, the per-transaction
+    processing rate, the contract term and support hours.
+  - >-
+    Use the card-reader fee calculator to turn quoted fees into a cost per sale. Pricing changes often
+    and varies by plan, so get written quotes rather than relying on any number published here.
+- type: takeaway
+  text: >-
+    Most failed installs come down to where the reader sits on the MDB bus, a connector that isn't latched,
+    or an account that isn't activated. Follow your reader's own guide and test with a real card before
+    you leave.
+- type: checklist
+  items:
+  - Activation paperwork and bank account done before install day.
+  - Machine is MDB and on the reader's compatibility list.
+  - Signal tested at the actual spot.
+  - Machine powered down before drilling and wiring.
+  - Reader first in line from the controller; ahead of any bill recycler.
+  - All connectors latched; wiring tied away from moving parts.
+  - Gasket fitted if the machine is outdoors.
+  - First power-up left alone until updates finish.
+  - Test transaction completed; serial number recorded.
+related_tools:
+- card-reader-install-checklist
+- card-reader-fee-calculator
+related_guides:
+- mdb-protocol-explained
+- telemetry-and-vending-software
+- manufacturer-manual-library
+affiliate_links:
+- name: Cantaloupe
+  official_url: https://www.cantaloupe.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:cantaloupe
+- name: Nayax
+  official_url: https://www.nayax.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:nayax
+sources:
+- n: 1
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: ePort Engage Quick Start Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: >-
+    https://www.cantaloupe.com/wp-content/uploads/2024/11/Cantaloupe-Engage-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: VPOS Touch User Manual (PDF, hosted by a UK distributor)
+  publisher: Nayax
+  url: >-
+    https://www.livewellvending.co.uk/wp-content/uploads/2025/06/VPOS-Touch-User-Manual.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 5
+  title: USA Technologies officially launches as Cantaloupe Inc. under Nasdaq ticker CTLP
+  publisher: Vending Market Watch, 2021
+  url: >-
+    https://www.vendingmarketwatch.com/home/news/21218998/usa-technologies-officially-launches-as-cantaloupe-inc-under-nasdaq-ticker-ctlp
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 6
+  title: Crane Payment Innovations (CPI) home page
+  publisher: Crane Payment Innovations
+  url: https://www.cranepi.com/en
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'

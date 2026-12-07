@@ -1,0 +1,12 @@
+who: Anyone pricing a machine or a location, including people who already have numbers from
+  a few weeks of sales.*
+how:
+- Enter the selling price, what you pay for the product, and a realistic number of sales per
+  week.*
+- The page estimates weekly gross and a rough weekly profit before commission, fuel and your
+  time.*
+- Treat the result as a worksheet, not a promise. Figures are placeholders until you put in
+  your own numbers.
+body: Placeholder tool page. A downloadable Excel and Google Sheets version will go here when
+  the workbook is ready. The calculator below runs in your browser and does not store anything.*
+has_calculator: true

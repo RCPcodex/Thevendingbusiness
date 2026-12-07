@@ -1,0 +1,14 @@
+# Ready for Netlify later. Do not deploy until Ryan approves a public launch.
+# Netlify installs requirements.txt, runs the build, and publishes public/.
+[build]
+  command = "python3 build.py && python3 checks/check_links.py"
+  publish = "public"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

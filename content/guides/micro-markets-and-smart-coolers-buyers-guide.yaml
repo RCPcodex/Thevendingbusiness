@@ -1,0 +1,224 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Micro markets and smart coolers: how they work, what they cost to run, and who makes them
+slug: micro-markets-and-smart-coolers-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  The fastest-growing formats in unattended retail: what a micro market and a smart cooler are, the shrink
+  and security realities, payment and software considerations, and the main platform providers.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 790
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Micro markets are open, self-checkout stores in workplaces. Smart coolers are locked, connected coolers
+  that charge shoppers for what they take. Both can sell fresh food and higher-priced items, and both
+  are growing much faster than traditional vending. They also bring new problems: theft, software fees
+  and more frequent service. This guide is a starting point for operators considering them.
+blocks:
+- type: section
+  heading: What they are
+  paragraphs:
+  - >-
+    NAMA's census defines micro markets as unattended retail environments in controlled-access locations
+    [1]. Typically that's shelves and coolers with a self-checkout kiosk in a break room.
+  - >-
+    Smart coolers (Cantaloupe calls the category 'Smart Stores') are locked, connected units. Vending
+    Market Watch says they 'virtually eliminate the risk of shrinkage' and let operators create micro-stores
+    in places not secure enough for an open market [2].
+- type: section
+  heading: Why operators are moving in
+  paragraphs:
+  - >-
+    Average tickets are higher. Cantaloupe's 2025 data shows $4.49 at Smart Stores, $3.02 at micro markets
+    and $2.01 at vending machines, and Smart Store locations growing from 71 to 572 during the year [3].
+    Vending Market Watch counted 55,770 micro market locations in 2024, up 30% [2]. NAMA's census projected
+    micro markets as the fastest-growing segment through 2028 [1].
+- type: section
+  heading: 'Shrink: the cost you must plan for'
+  paragraphs:
+  - >-
+    Most operators put micro market shrink at 3% to 5%, according to Vending Market Watch, and the 2024
+    survey average was 4% [4] [2]. In a 2023 theft spike, one security vendor described seeing losses
+    of 25%, 30% or even 50% at some markets [4].
+  - >-
+    The most common technique described is starting a transaction at the kiosk, cancelling it and walking
+    off with the product [4]. Countermeasures cited by operators and suppliers include cameras, cancelled-transaction
+    screens and reports, regular inventory counts, good layout that avoids checkout congestion, theft
+    signage, and early, cooperative conversations with the client about shortages [4] [2]. One consultant
+    suggests pricing in shrink rather than chasing a small number of dishonest people [4].
+  - >-
+    Rule of thumb from the sources: open markets belong in controlled-access sites; smart coolers can
+    go where an open market wouldn't be safe.
+- type: section
+  heading: Payments, data and security
+  paragraphs:
+  - >-
+    These formats are almost entirely cashless, so you're handling card data at scale. Payment-security
+    standards are set by the PCI Security Standards Council [5]; ask any platform provider how its kiosks
+    and coolers meet PCI requirements and what your responsibilities are.
+  - >-
+    Inventory accuracy is the backbone of shrink control. Suppliers interviewed by Vending Market Watch
+    stressed accurate picking and on-site inventory through mobile apps [4].
+- type: section
+  heading: Choosing a platform
+  paragraphs:
+  - >-
+    At the 2026 NAMA Show, one veteran operator estimated 25 to 30 smart cooler suppliers and advised
+    committing to one ecosystem rather than running many brands. The article's takeaway was to evaluate
+    the long-term operating strategy, not just the hardware [6].
+  - >-
+    Names you'll encounter: 365 Retail Markets (kiosks, smart stores, software and payments) [7] [6];
+    Cantaloupe, including its Three Square Market division [4] [6]; Nayax, with its Nova Market system
+    [4]; PayRange [6]; and newer AI-cooler makers such as Micromart and Kooick, which spoke at NAMA 2026
+    [6]. Equipment makers also play here: SandenVendo offers micro market design and installation services
+    [8], and Seaga's product range includes glass-door merchandisers and inventory-control units [9].
+  - >-
+    Ask each provider for: hardware cost, monthly software and processing fees, contract term, how theft
+    and cancelled transactions are reported, inventory tools, food-safety temperature monitoring, and
+    integration with what you already run.
+- type: section
+  heading: Fresh food and compliance
+  paragraphs:
+  - >-
+    Markets and coolers often carry fresh food. Time/temperature-control foods must be held at 41°F or
+    below under the FDA Food Code [10], and many states require a food permit for perishable items (see
+    the healthy and fresh guide) [11].
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [12].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: takeaway
+  text: >-
+    Micro markets and smart coolers can earn more per visit, but only in the right site, with shrink priced
+    in, accurate inventory and a platform you'll stay with.
+- type: checklist
+  items:
+  - >-
+    Confirm the site is controlled-access (for open markets) or choose a smart cooler.
+  - Model shrink at the low single digits and test sensitivity at higher rates.
+  - Get all-in monthly fees and contract terms in writing.
+  - Ask how the platform handles PCI, cancelled transactions and inventory counts.
+  - Agree with the client up front how shortages will be handled.
+  - Check food permits and temperature monitoring if you sell fresh items.
+related_tools:
+- machine-profit-calculator
+- card-reader-fee-calculator
+- restock-and-service-log
+related_guides:
+- industry-trends
+- healthy-and-fresh-vending-buyers-guide
+- telemetry-and-vending-software
+- choosing-a-machine-type
+affiliate_links:
+- name: 365 Retail Markets
+  official_url: https://365retailmarkets.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:365-retail-markets
+- name: Cantaloupe
+  official_url: https://www.cantaloupe.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:cantaloupe
+- name: Nayax
+  official_url: https://www.nayax.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:nayax
+sources:
+- n: 1
+  title: 2022–2023 Industry Census (PDF, 2023 forecast data)
+  publisher: NAMA Foundation / Technomic
+  url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 3
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 4
+  title: Spike in theft reminds operators to remain diligent about micro market security
+  publisher: Vending Market Watch, Aug 2023
+  url: >-
+    https://www.vendingmarketwatch.com/micro-market/article/53066270/spike-in-theft-reminds-operators-to-remain-diligent-about-micro-market-security
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 5
+  title: PCI Security Standards
+  publisher: PCI Security Standards Council
+  url: https://www.pcisecuritystandards.org/standards/
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 6
+  title: Smart coolers become a strategic business decision
+  publisher: Vending Market Watch, Jun 2026
+  url: >-
+    https://www.vendingmarketwatch.com/equipment/article/55382920/smart-coolers-become-a-strategic-business-decision
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 7
+  title: 365 Retail Markets home page
+  publisher: 365 Retail Markets
+  url: https://365retailmarkets.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 8
+  title: SandenVendo America home page
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 9
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: FDA Food Code 2022
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/fda-food-code/food-code-2022
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 11
+  title: 'Vending Machine Laws & Permits: All 50 States (2026)'
+  publisher: VendSoft (software vendor)
+  url: https://www.vendsoft.com/resources/vending-laws-permits-50-state-directory/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 12
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

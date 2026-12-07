@@ -1,0 +1,41 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <h1 class="page-title">Guides</h1>
+  <p class="lede-page">Two kinds of guide live here. <b>From the route</b> articles are written from the videos: what I've learned in 17 years of running machines. <b>Researched guides</b> are built from published sources, with the sources listed on each page.</p>
+  <p><a class="btn" href="{{ rel }}start-here/">New to vending? Start Here</a></p>
+
+  <h2 class="hub-h">Browse by stage</h2>
+  <div class="sect-list">
+    {% for section in sections %}
+    <a class="sect-card" href="{{ section.href }}">
+      <h3>{{ section.title }}</h3>
+      <p>{{ section.summary }}</p>
+      <span class="go">See this section →</span>
+    </a>
+    {% endfor %}
+    <a class="sect-card faqcard" href="{{ rel }}common-questions/">
+      <h3>Common questions</h3>
+      <p>Short answers to the questions operators ask most, with sources.</p>
+      <span class="go">See the questions →</span>
+    </a>
+  </div>
+
+  <h2 class="hub-h"><span class="kind kind-guide">Researched guides</span> The guide library</h2>
+  {% if has_library %}
+  {% for group in library_groups %}
+  <section class="sblock">
+    <h3 class="lib-h">{{ group.title }}</h3>
+    <ul class="glist">
+      {% for g in group.guides %}
+      <li><a href="{{ g.href }}"><b>{{ g.title }}</b>{% if g.summary %}<span>{{ g.summary }}</span>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+  {% else %}
+  <p class="empty">The researched guide library is being written. Guides will appear here as they're finished.</p>
+  {% endif %}
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

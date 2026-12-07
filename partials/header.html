@@ -1,0 +1,18 @@
+<header class="hdr">
+  <div class="wrap hrow">
+    <a class="logo-link" href="{{ rel }}index.html">
+      <img class="logo" src="{{ rel }}assets/img/wordmark-on-light.svg" width="280" height="48" alt="The Vending Business">
+    </a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" tabindex="-1">
+    <label class="menu-btn" for="nav-toggle" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </label>
+    <nav id="site-nav">
+      {% for item in nav %}
+      <a href="{{ rel }}{{ item.path }}"{% if item.current %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {% endfor %}
+      <a class="btn sm nav-workbook" href="{{ workbook_href }}">Get the free workbook</a>
+    </nav>
+    <a class="btn sm hdr-workbook" href="{{ workbook_href }}">Get the free workbook</a>
+  </div>
+</header>

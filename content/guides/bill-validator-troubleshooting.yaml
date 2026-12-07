@@ -1,0 +1,192 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Bill validator troubleshooting: LED flash codes, the 'two flashes' problem and cleaning
+slug: bill-validator-troubleshooting
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  Why a machine stops taking bills, how to read the diagnostic LED on common MEI and Coinco validators,
+  and when to swap the unit instead of fixing it.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 1012
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Power down the machine (or at least the door, as the manufacturers' guides describe) before removing
+  the validator, its magazine or harnesses. Don't reach into the bill path or the cabinet with power on.
+intro: >-
+  A machine that won't take bills loses sales every hour it sits that way. The good news is that most
+  bill problems are diagnosable in minutes, because validators report their state with a flashing LED.
+  This guide uses the manufacturers' own troubleshooting tables for the MEI VN2500 series, plus Automatic
+  Products' service flowcharts for MEI and Coinco units. Codes differ between brands and models, so confirm
+  against the label on your validator or its manual.
+blocks:
+- type: section
+  heading: Start with the LED
+  paragraphs:
+  - >-
+    On MEI VN2300/2500 series validators, the status LED is on the back of the unit, under the bill magazine.
+    MEI's service guide gives this meaning table: LED on, steady, means enabled and ready; LED off means
+    no power; 1 flash means something is obstructing the bill path; 2 flashes means the unit isn't enabled;
+    3 flashes means the bill path needs cleaning; 4 flashes means an obstruction (check the LED housing
+    and the unit); 5 flashes means the magazine is removed; continuous slow flashing means the unit is
+    defective; continuous fast flashing means the magazine is full [1].
+  - >-
+    Coinco validators use different codes. Automatic Products' service guide lists, for Coinco units:
+    1 flash, bill box full; 3 flashes, check the bill path; 4 flashes, all bill-accept switches are off;
+    5 flashes, bill jam or sensor error [2]. Don't apply one brand's code table to another.
+- type: table
+  heading: MEI VN2300/2500 status LED (from the MEI service guide)
+  columns:
+  - LED
+  - Meaning
+  - What to do
+  rows:
+  - - Steady on
+    - Enabled, ready
+    - Nothing; test with a bill
+  - - 'Off'
+    - No power
+    - Check harness connections and machine fuses
+  - - 1 flash
+    - Bill path obstructed
+    - Remove magazine and LED housing; clear the jam
+  - - 2 flashes
+    - Not enabled by the machine
+    - Check coin tube levels, changer settings, door switch, sold-out state
+  - - 3 flashes
+    - Bill path needs cleaning
+    - Clean per the manual
+  - - 4 flashes
+    - Obstruction
+    - Inspect housing and path; clean
+  - - 5 flashes
+    - Magazine removed
+    - Reseat the magazine; try another
+  - - Slow continuous
+    - Unit defective
+    - Check harnesses and power-cycle; replace if it persists
+  - - Fast continuous
+    - Magazine full
+    - Empty the magazine
+  note: >-
+    Summarized from MEI's Series 2000 operation and service guide [1] and the VN2500 installation guide
+    [3].
+- type: section
+  heading: 'The two-flash problem: usually not the validator'
+  paragraphs:
+  - >-
+    Two flashes on an MEI unit is the classic beginner trap, because the validator is fine. The machine
+    has switched it off. MEI's guide says to verify configuration, check coin tube levels in the changer,
+    and check the changer's option switches. It also notes that many machines disable the bill acceptor
+    if the door switch isn't activated or the machine is sold out [1].
+  - >-
+    The VN2500 installation guide gives the same checklist for 'disabled from coin mech': make sure the
+    coin mech has enough change to cover all the lower coin-tube sensors, check interface settings on
+    the controller and the validator, and on controller machines make sure the door switch is closed,
+    then vend once using coins only [3]. Its install steps also say to load the changer's tubes with at
+    least ten of each coin before applying power [3].
+  - >-
+    Why this happens: if the changer can't make change, accepting a $5 bill would leave the customer short.
+    The controller protects itself by refusing bills. Keeping the coin tubes topped up prevents most of
+    these calls.
+- type: section
+  heading: Cleaning the bill path
+  paragraphs:
+  - >-
+    Dirty sensors cause rejects and 3- or 4-flash codes. MEI's procedure for the Series 2300/2500 is:
+    remove power, unlatch and lift off the magazine, unlatch and remove the LED housing, then wipe the
+    bill path with a soft cloth. You may use mild, non-abrasive, non-petroleum cleaners sprayed on the
+    cloth, never on the unit [1].
+  - >-
+    Clean on a schedule, not just when it fails. Locations with dust, grease or a lot of worn bills will
+    need it more often.
+- type: section
+  heading: Bills accepted but no credit, or the unit won't power
+  paragraphs:
+  - >-
+    If the validator takes a bill but the machine doesn't give credit, MEI's install guide says to check
+    the interface settings. Single-price machines need the correct interface mode [3]. If the unit is
+    dead, it says to check for loose, misconnected or bent-pin harnesses and confirm the source voltage
+    reaching the validator [3].
+  - >-
+    On older non-MDB machines, the validator's interface switches must match the machine type. Automatic
+    Products' flowchart has you check the validator's switch settings (pulse type and enabled denominations)
+    before replacing it [2]. On MDB machines, the validator talks over the MDB bus at address 30H [4],
+    and switch settings for non-MDB interfaces shouldn't be needed. Check your validator's label.
+- type: section
+  heading: Repair or replace?
+  paragraphs:
+  - >-
+    Manufacturer guides draw the line at a unit that still fails after harness checks and a power cycle.
+    MEI's tables say to replace a unit showing continuous slow flashing [1]. Swapping in a known-good
+    validator is the fastest diagnosis: if the problem follows the old unit, it's the validator; if it
+    stays with the machine, look at the harness, the changer or the controller. Keeping one spare validator
+    on hand is what makes this test possible.
+  - >-
+    When buying a used machine, test the validator with several bills, including a worn one, and make
+    sure it stacks and returns on demand. One dealer checklist prices a replacement validator or coin
+    mech at roughly $150 to $300 [5]. That figure is a dealer estimate, so confirm current prices with
+    a parts supplier.
+- type: takeaway
+  text: >-
+    A validator flashing twice is usually telling you the coin tubes are low or the machine has disabled
+    it. Fill the tubes and check the door switch before you buy a new validator.
+- type: checklist
+  items:
+  - Read the LED and match it to your brand's table.
+  - 'For 2 flashes: fill coin tubes, close the door switch, vend once with coins.'
+  - >-
+    For 1, 3 or 4 flashes: power down, remove the magazine and housing, clear and clean.
+  - 'For 5 flashes: reseat or swap the magazine.'
+  - 'For a dead unit: check harness, bent pins and fuses.'
+  - 'Still failing: swap in a known-good unit to isolate the fault.'
+related_tools:
+- validator-coin-mech-troubleshooting-flow
+related_guides:
+- coin-mechs-and-change
+- mdb-protocol-explained
+- manufacturer-manual-library
+sources:
+- n: 1
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 2
+  title: 'Techni-Tips: troubleshooting flowcharts (PDF)'
+  publisher: Automatic Products
+  url: https://www.vendingworld.com/Manuals/AP/120%20Trouble%20shooting.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: VN2500 Series Installation Guide (PDF)
+  publisher: MEI (Mars Electronics International)
+  url: https://vendingworld.com/Manuals/Mars/VN2500%20Bill%20Acceptor.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: >-
+    Multi-Drop Bus / Internal Communication Protocol (MDB/ICP) Version 4.3, July 2019 (PDF)
+  publisher: NAMA (National Automatic Merchandising Association)
+  url: >-
+    https://namanow.org/wp-content/uploads/Multi-Drop-Bus-and-Internal-Communication-Protocol.pdf
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 5
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

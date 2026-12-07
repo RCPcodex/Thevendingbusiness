@@ -1,0 +1,261 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Healthy, fresh and frozen vending: products, food safety, permits and equipment'
+slug: healthy-and-fresh-vending-buyers-guide
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  How to approach better-for-you, fresh food and frozen vending: NAMA FitPick criteria, the 41°F food
+  safety line, state permits, calorie labeling, and equipment from AMS, Fastcorp, SandenVendo and others.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 821
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Demand for healthier options is real, and some hosts, such as hospitals, schools and gyms, ask for them
+  specifically. Fresh and frozen food can also lift sales. But perishable food adds food-safety rules,
+  permits and spoilage risk that a snack route doesn't have. This guide separates the easy step (better-for-you
+  packaged snacks) from the harder one (fresh and frozen).
+blocks:
+- type: section
+  heading: 'Step one: better-for-you packaged snacks'
+  paragraphs:
+  - >-
+    You can make any snack machine healthier without new equipment. Vending Market Watch reports more
+    than 75% of operators offer better-for-you products, with nuts and trail mix, energy bars, jerky and
+    baked salty snacks among the top sellers in vending [1].
+  - >-
+    NAMA's FitPick program gives a ready definition. Its 2026 product list sets snack criteria per package
+    of no more than 250 calories, 10 g fat, 3 g saturated fat, 0 g trans fat, 230 mg sodium and 20 g sugar.
+    Nuts and seeds are exempt from the total-fat limit (but not calories or sodium), and unsweetened dried
+    fruit is exempt from the sugar limit [2]. NAMA also offers FitPick labels for machines [3].
+  - >-
+    Vending Market Watch quotes a distributor noting that consumers often say they want better-for-you
+    items but buy indulgent ones in larger quantities, and that morning is a stronger time for healthier
+    items [1]. Mix, don't replace: track what actually sells.
+- type: section
+  heading: 'Step two: fresh and refrigerated food'
+  paragraphs:
+  - >-
+    Food that needs time or temperature control for safety, such as sandwiches, salads and dairy, must
+    be held cold. The FDA Food Code sets cold holding at 41°F (5°C) or below [4]. Machines for this use
+    typically refrigerate the whole cabinet; AMS's manual library includes low-temperature and food models
+    [5], and Seaga's product list includes an AMS Low Temp Food machine [6]. Ask about a health-safety
+    feature that stops sales if the temperature rises.
+  - >-
+    Permits: rules vary by state and sometimes county. A vendor-compiled 50-state directory illustrates
+    the pattern: Alabama requires a county health permit for perishable or prepared foods, while typical
+    prepackaged, non-perishable machines usually don't need one. Wyoming requires a retail food license
+    for open or perishable food, licenses the operator's base rather than each machine, and requires machines
+    to show the operator's name, address and phone [7]. Confirm with your state and local health department
+    before you buy equipment.
+  - >-
+    Spoilage is the hidden cost. Fresh items have short dates, so start with a small range, rotate first-in-first-out,
+    and log what you pull. The restock and par sheet has an expiry column for this.
+- type: section
+  heading: 'Step three: frozen and ice cream'
+  paragraphs:
+  - >-
+    Frozen vending needs dedicated freezer equipment. AMS has Frozen Sensit models with their own manuals
+    [8]. Fastcorp describes robotic machines for frozen, refrigerated and ambient products, including
+    ice cream and fresh meals, with remote monitoring [9]. SandenVendo also lists novelty ice cream cases
+    among its products [10]. Freezers draw more power and are less forgiving of outages, so confirm the
+    circuit and GFCI with an electrician [11].
+- type: section
+  heading: Calorie labeling
+  paragraphs:
+  - >-
+    If you operate 20 or more machines, federal calorie labeling applies to food items that don't show
+    compliant calorie information at the point of purchase [12] [13]. Fresh items in spiral machines often
+    need a sign or selection label. See the FDA calorie guide.
+- type: table
+  heading: Equipment to look at
+  columns:
+  - Need
+  - Examples
+  - Source
+  rows:
+  - - Better-for-you snacks
+    - Any glass-front snack machine; FitPick labels
+    - '[3] [6] [14]'
+  - - Refrigerated food
+    - AMS Low Temp Food and Low Temp Combo
+    - '[6] [5]'
+  - - Frozen / ice cream
+    - AMS Frozen Sensit; Fastcorp robotic frozen vending; SandenVendo novelty cases
+    - '[8] [9] [10]'
+  - - Fresh in larger sites
+    - Micro markets and smart coolers
+    - '[1]'
+- type: section
+  heading: Pricing fresh items
+  paragraphs:
+  - >-
+    Fresh items carry higher product costs and spoilage, so price them to cover both. Cantaloupe's 2025
+    data shows higher average tickets in micro markets and smart stores than in vending, partly because
+    they sell fresh food and essentials [15]. If you sell fresh items in a machine, track pulled items
+    weekly and raise prices or cut slow items if spoilage stays high.
+- type: section
+  heading: Running costs to plan for
+  paragraphs:
+  - >-
+    Beyond the purchase price, budget for: card reader hardware and monthly service and processing fees
+    (see the card reader fee calculator); commission to the host if agreed; sales tax where it applies;
+    electricity if you pay it; parts and service; spoilage; and your own time and fuel. A vendor blog
+    lists commissions, fuel and time, processing fees, servicing and spoilage as the costs first-time
+    operators most often underestimate [16].
+  - >-
+    Use the machine profit and ROI calculator to see how these change your payback period before you commit.
+- type: takeaway
+  text: >-
+    Start healthier with packaged better-for-you snacks using FitPick criteria. Move into fresh or frozen
+    only after you've confirmed permits, cold-holding equipment and a plan for spoilage.
+- type: checklist
+  items:
+  - Use FitPick criteria to choose better-for-you snacks.
+  - Track sales; keep proven sellers alongside healthier options.
+  - Call your state and local health department before selling perishable food.
+  - Choose equipment that holds 41°F or below, with a safety shutdown.
+  - Log expiry dates and pulled items every visit.
+  - Check calorie labeling once you approach 20 machines.
+related_tools:
+- restock-and-service-log
+- machine-profit-calculator
+related_guides:
+- fda-calorie-labeling-vending
+- micro-markets-and-smart-coolers-buyers-guide
+- refrigeration-basics-and-troubleshooting
+- combo-machines-buyers-guide
+affiliate_links:
+- name: AMS
+  official_url: https://amsvendors.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:ams
+- name: Fastcorp
+  official_url: https://fastcorpvending.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:fastcorp
+- name: SandenVendo America
+  official_url: https://www.vendoco.com/
+  affiliate_url: AFFILIATE_PLACEHOLDER:sandenvendo
+sources:
+- n: 1
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: 2026 FitPick Product List and criteria (PDF)
+  publisher: NAMA
+  url: https://namanow.org/wp-content/uploads/2026-FitPick-Product-List.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 3
+  title: FitPick Labels
+  publisher: NAMA
+  url: https://namanow.org/convenience-services/fitpick-labels/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 4
+  title: FDA Food Code 2022
+  publisher: U.S. Food and Drug Administration
+  url: https://www.fda.gov/food/fda-food-code/food-code-2022
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 5
+  title: AMS vending machine manuals
+  publisher: VE Solutions (distributor)
+  url: https://www.vesolutions.co/support/manuals/ams
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 6
+  title: Glass front vending machines (EnVision) and product list
+  publisher: Seaga Manufacturing
+  url: https://seaga.com/products/glass-front-vendors/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 7
+  title: 'Vending Machine Laws & Permits: All 50 States (2026)'
+  publisher: VendSoft (software vendor)
+  url: https://www.vendsoft.com/resources/vending-laws-permits-50-state-directory/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: Vending machine manuals (AMS, Automatic Products, American Changer and more)
+  publisher: A&M Equipment Sales (distributor)
+  url: https://www.amequipmentsales.com/vending-manuals/
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 9
+  title: Fastcorp home page (frozen, refrigerated and ambient robotic vending)
+  publisher: Fastcorp
+  url: https://fastcorpvending.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: SandenVendo America home page
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 12
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 13
+  title: 21 CFR 101.8 — Vending machines
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: >-
+    https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.8
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 14
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 15
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 16
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'

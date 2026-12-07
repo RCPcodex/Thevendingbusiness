@@ -1,0 +1,95 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main">
+  <section class="hero">
+    <img class="heroimg" src="{{ rel }}assets/img/hero-combined-indoor-v2.jpg" width="4380" height="2160" alt="Illustrated operator standing beside a generic snack vending machine">
+    <div class="wrap heroin">
+      <div class="herotext">
+        <span class="eyebrow">Free vending education</span>
+        <h1>Vending,<br>explained by a<br><em>17&#8209;year</em><br>operator.</h1>
+        <p class="lede">Straight answers on starting, running and growing a vending business. Videos for the big picture, guides for the details.</p>
+        <div class="ctas">
+          <a class="btn" href="{{ rel }}start-here/">Start Here</a>
+          <a class="btn ghost" href="{{ latest_href }}">Watch the latest video</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="paths">
+    <div class="wrap">
+      <h2>Where are you right now?</h2>
+      <div class="prow2">
+        <a class="path" href="{{ rel }}start-here/">
+          {{ icons.seed|safe }}
+          <div>
+            <h3>New to vending</h3>
+            <p>What it costs, what it pays, and the order I'd go in if I were starting today.</p>
+            <span class="go">Start from zero →</span>
+          </div>
+        </a>
+        <a class="path" href="{{ rel }}managing/">
+          {{ icons.wrench|safe }}
+          <div>
+            <h3>Already operating</h3>
+            <p>Building a route that makes sense, better margins, and growing without burning out.</p>
+            <span class="go">Level up →</span>
+          </div>
+        </a>
+      </div>
+      <div class="topics-row">
+        <span class="topics-label">Or browse by topic</span>
+        {% include "topics.html" %}
+      </div>
+    </div>
+  </section>
+
+  <section class="latest">
+    <div class="wrap">
+      <div class="shead">
+        <h2>Latest videos &amp; guides</h2>
+        <a class="more" href="{{ rel }}videos/">See all →</a>
+      </div>
+      <div class="grid">
+        {% for article in latest %}
+        {% include "article-card.html" %}
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="tools">
+    <div class="wrap">
+      <div class="shead">
+        <h2>Free tools</h2>
+        <a class="more" href="{{ rel }}tools/">All tools →</a>
+      </div>
+      <div class="tgrid">
+        {% for tool in featured_tools %}
+        <a class="tool" href="{{ tool.href }}">
+          {{ tool.icon_svg|safe }}
+          <h4>{{ tool.title }}</h4>
+          <p>{{ tool.summary }}</p>
+          <span class="go">Open tool →</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <div class="wrap arow">
+      <img src="{{ rel }}assets/img/about_operator.jpg" width="1024" height="1024" alt="Illustrated operator with a hand truck of unlabeled sodas and snacks, beside a generic snack machine">
+      <div>
+        <span class="eyebrow">Who is behind this</span>
+        <h2>One operator. 17 years. No hype.</h2>
+        <p>I've run vending machines for 17 years: the good locations, the bad ones, the breakdowns and the slow months. This site is everything I wish someone had told me, for free.</p>
+        <p class="small">Placeholder bio. Illustration is a generic figure, not a likeness, and not a real location.</p>
+        <a class="btn" href="{{ rel }}about/">My story</a>
+      </div>
+    </div>
+  </section>
+
+  {% include "workbook.html" %}
+</main>
+{% include "footer.html" %}

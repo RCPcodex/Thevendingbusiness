@@ -1,0 +1,147 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: 'Power, outlets and GFCI: what a vending machine needs from the wall'
+slug: power-gfci-and-outlets
+category: Equipment & tech
+label: Researched guide
+layer: library
+summary: >-
+  Why the electrical code requires GFCI protection for vending machines, where that protection can live,
+  what to check at a new location, and when to bring in a licensed electrician.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 4 min
+word_count: 833
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+safety_note: >-
+  Don't open panels, change outlets, run extension cords or alter wiring yourself unless you're qualified.
+  Any new circuit, outlet or GFCI breaker should be installed by a licensed electrician and may need a
+  permit. If a machine gives even a mild shock, unplug it, take it out of service and have it inspected
+  before anyone uses it again.
+intro: >-
+  A vending machine is a heavy metal cabinet with a compressor and lights, often near water or outdoors
+  and touched by the public. The National Electrical Code (NEC) treats it accordingly. This guide explains
+  the GFCI rule in plain language so you can ask the right questions at a new location. It isn't a substitute
+  for your local electrical inspector or a licensed electrician.
+blocks:
+- type: section
+  heading: Why vending machines need GFCI protection
+  paragraphs:
+  - >-
+    A ground-fault circuit interrupter (GFCI) cuts power when current leaks to ground, as it would through
+    a person. The NEC definition quoted by IAEI says Class A GFCIs trip when current to ground is 6 mA
+    or higher [1].
+  - >-
+    IAEI's article explains that GFCI requirements for vending machines were added to the NEC in the 2005
+    cycle after the U.S. Consumer Product Safety Commission investigated four electrocution deaths since
+    1995 and three non-fatal shocks. It also describes an inspector who found about 70 volts on the cabinet
+    of a machine that had given a firefighter a tingle [1].
+- type: section
+  heading: What the code says (and how it changed)
+  paragraphs:
+  - >-
+    Under the 2011 NEC language quoted by IAEI, cord-and-plug vending machines made or remanufactured
+    on or after January 1, 2005 had to include GFCI protection as part of the plug or within 12 inches
+    of it. Older machines had to be plugged into a GFCI-protected outlet [1]. The 2014 NEC extended the
+    rule to hard-wired machines and required the GFCI device to be readily accessible [1].
+  - >-
+    In the 2020 NEC, as summarized by EC&M and Mike Holt Enterprises, vending machines rated 150 volts
+    to ground or less and 60 amps or less must have Class A GFCI protection under Section 422.5(A). The
+    protection must be readily accessible and can be a GFCI breaker, a GFCI receptacle or device, a GFCI
+    built into the plug, one in the cord within 12 inches of the plug, or one factory-installed in the
+    appliance [2]. A summary of the 2023 NEC lists the same appliance categories and locations [3].
+  - >-
+    Which edition applies depends on what your state or city has adopted. IAEI's advice is to check with
+    the local authority having jurisdiction (AHJ) [1].
+- type: section
+  heading: Why 'readily accessible' matters to you
+  paragraphs:
+  - >-
+    GFCIs should be tested regularly, and IAEI notes that manufacturers usually call for monthly testing.
+    A fully loaded machine is hard to move just to reach a test button behind it [1]. In practice, that
+    means you want the reset button reachable without sliding the machine. Ask where it is before you
+    set the machine in place.
+- type: section
+  heading: Questions to ask at a new location
+  paragraphs:
+  - >-
+    Which outlet will the machine use, and is it GFCI-protected at the outlet or the breaker? Is the GFCI
+    reachable after the machine is in place?
+  - >-
+    Is the circuit shared with other heavy loads such as microwaves, coffee makers or another machine?
+    Nuisance trips and voltage dips are more likely on a crowded circuit. Your machine's manual lists
+    its electrical rating; compare it with the circuit, and ask an electrician if you're unsure.
+  - >-
+    Is the outlet close enough that no extension cord is needed? Check your machine's manual and local
+    code before using any cord; don't assume an extension cord is allowed.
+  - >-
+    Outdoors or near water (pools, wash bays)? These are exactly the settings IAEI describes in its incident
+    history [1]. Use outdoor-rated equipment and have an electrician confirm the installation.
+- type: section
+  heading: Nuisance tripping
+  paragraphs:
+  - >-
+    A GFCI that trips repeatedly is doing its job until proven otherwise: it has detected current leaking
+    to ground [1]. Finding where the leak is takes a qualified person. Don't bypass it or move the machine
+    to an unprotected outlet. Have a qualified technician test the machine and a licensed electrician
+    check the circuit. Record dates and times of trips; it helps them diagnose.
+- type: section
+  heading: Who pays for power and wiring
+  paragraphs:
+  - >-
+    Your placement agreement should say who provides the outlet, who pays for any electrical work and
+    who pays the power bill. Efficient, ENERGY STAR certified machines with low-power modes help when
+    the host pays [4]. See the refrigeration guide for energy tips.
+- type: takeaway
+  text: >-
+    Vending machines need accessible, Class A GFCI protection under the NEC. Confirm it at every new location,
+    never bypass a tripping GFCI, and leave wiring work to a licensed electrician.
+- type: checklist
+  items:
+  - Confirm the outlet or breaker is GFCI-protected.
+  - Make sure the GFCI test/reset is reachable with the machine in place.
+  - >-
+    Avoid shared, overloaded circuits; compare the machine's rating with the circuit.
+  - No extension cords unless the manufacturer and local code allow it.
+  - Put outlet, wiring cost and power-bill responsibility in the agreement.
+  - >-
+    Any shock or repeated tripping: take the machine out of service and call a professional.
+related_tools:
+- new-location-checklist
+- used-machine-inspection-checklist
+related_guides:
+- refrigeration-basics-and-troubleshooting
+- ada-vending-placement
+- mistakes-new-operators-make
+sources:
+- n: 1
+  title: Vending Machines (GFCI requirements in NEC Article 422)
+  publisher: IAEI Magazine, Joseph Wages Jr., Jan/Feb 2014
+  url: https://iaeimagazine.org/2014/januaryfebruary-2014/vending-machines/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 2
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 3
+  title: '2023 Code Year: NEC 422.5'
+  publisher: NSS Ltd.
+  url: https://www.nssltd.com/posts/2023-code-year-nec-422-5
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 4
+  title: Refrigerated Beverage Vending Machines Key Product Criteria
+  publisher: ENERGY STAR (U.S. EPA)
+  url: https://www.energystar.gov/products/vending_machines/key_product_criteria
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

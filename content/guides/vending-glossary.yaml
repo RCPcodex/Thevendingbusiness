@@ -1,0 +1,302 @@
+# Researched guide (library layer). Generated from guide-library-work/gen; edit there and re-run build_library.py.
+title: >-
+  Vending glossary: the terms you'll hear from operators, manufacturers and suppliers
+slug: vending-glossary
+category: Getting started basics
+label: Researched guide
+layer: library
+summary: >-
+  Plain-English definitions of MDB, DEX, VMC, telemetry, planogram, par level, micro market, smart cooler,
+  shrink, commission, GFCI and more, with links to deeper guides.
+updated: Dec 2026
+last_reviewed: '2026-12-06'
+read_time: 3 min
+word_count: 703
+byline_note: >-
+  Researched guide compiled from the sources listed below. It is general education, not a description
+  of any one operation.
+intro: >-
+  Vending has its own vocabulary, and manuals, forums and sales reps rarely stop to explain it. Use this
+  glossary as a reference. Where a term comes from a standard or regulation, the source is linked.
+blocks:
+- type: table
+  heading: Equipment and payments
+  columns:
+  - Term
+  - Meaning
+  rows:
+  - - VMC
+    - >-
+      Vending machine controller: the main control board. In MDB it's the 'master' that polls payment
+      devices [1].
+  - - MDB / ICP
+    - >-
+      Multi-Drop Bus / Internal Communication Protocol: NAMA's published standard for how the controller
+      talks to coin changers, bill validators and cashless readers. Current version 4.3 (July 2019) [1].
+      See 'MDB explained'.
+  - - Bill validator (bill acceptor)
+    - Device that checks and stacks paper money. MDB address 30H [1].
+  - - Coin mech (coin changer)
+    - Accepts coins and stores them in tubes to make change. MDB address 08H [1] [2].
+  - - Coin tubes / low-tube sensors
+    - >-
+      Tubes that hold change; sensors report when they're low, which can trigger 'exact change' and disable
+      bills [2] [3].
+  - - Bill recycler
+    - >-
+      A validator that can pay bills back out as change. MDB added a recycler command set in version 4.0
+      [1].
+  - - Cashless reader
+    - >-
+      Card, tap and mobile-pay device; MDB cashless device #1 is address 10H and #2 is 60H [1].
+  - - DEX
+    - >-
+      Direct Exchange: the port and protocol for reading a machine's audit data in the EVA-DTS format
+      [4].
+  - - EVA-DTS
+    - >-
+      The data transfer standard for vending audit data, maintained by the European Vending & Coffee Service
+      Association [4].
+  - - Telemetry
+    - >-
+      Remote reporting of sales, stock and machine status, usually over cellular via the card reader [5].
+  - - VMS
+    - >-
+      Vending management software: turns telemetry into pick lists, routes and reports [6].
+  - - RSSI
+    - >-
+      Received signal strength indicator; card readers use it to test cellular signal before mounting
+      [5].
+  - - Spiral / coil
+    - The helix that pushes snack items forward when it turns.
+  - - Drop sensor
+    - >-
+      Sensor that confirms a product actually fell; if not, the machine can retry or refund [7].
+  - - Glass-front
+    - >-
+      Machine where shoppers see products through a window; matters for FDA front-of-pack calorie rules
+      [8].
+  - - Stack vender
+    - >-
+      Cold drink machine storing cans or bottles in vertical stacks (for example SandenVendo's V21 stack
+      line) [9].
+  - - Combo
+    - One cabinet selling both snacks and refrigerated drinks [10].
+  - - Condenser / evaporator
+    - >-
+      The refrigeration coils that dump heat into the room and absorb it from the cabinet [11].
+  - - GFCI
+    - >-
+      Ground-fault circuit interrupter; the NEC requires Class A GFCI protection for vending machines
+      [12].
+- type: table
+  heading: Operations and business
+  columns:
+  - Term
+  - Meaning
+  rows:
+  - - Location / host / account
+    - The business where a machine is placed.
+  - - Placement agreement
+    - >-
+      Written terms between operator and host: term, removal notice, power, commission, insurance.
+  - - Commission
+    - >-
+      Share of sales (or a flat fee) paid to the host. A vendor blog cites 10–25% of revenue as typical;
+      treat as one source's estimate [13].
+  - - Planogram
+    - The slot-by-slot map of which product goes where.
+  - - Par level
+    - >-
+      The target quantity for each slot; you load the difference between par and what's left.
+  - - Pick list / prekitting
+    - >-
+      List of what to load per machine; prekitting means packing it at the warehouse first [6].
+  - - Route
+    - The set of machines you service on a schedule.
+  - - Micro market
+    - >-
+      Unattended self-checkout store in a controlled-access location, such as a workplace break room [14].
+  - - Smart cooler / smart store
+    - >-
+      A connected, locked self-service cooler sold as a lower-shrink alternative to an open micro market
+      [6]; many newer models use AI to track what is taken [15]. Cantaloupe reports these as 'Smart Stores'
+      [16].
+  - - OCS
+    - 'Office coffee service: coffee, tea and water provided to a workplace [14].'
+  - - Pantry service
+    - Snacks and drinks provided free to employees, paid for by the employer [14].
+  - - Shrink
+    - Inventory lost to theft, damage or error; a key micro market metric [17].
+  - - Better-for-you / FitPick
+    - >-
+      Healthier products; NAMA's FitPick program sets nutrition criteria for snacks [18].
+  - - COI
+    - >-
+      Certificate of insurance: a one-page document from your insurer proving coverage. Ask your agent
+      for one when a host requests it.
+  - - Business opportunity (biz-opp)
+    - >-
+      A package where a seller promises locations or accounts for a fee; covered by the FTC Business Opportunity
+      Rule [19].
+- type: section
+  heading: How to use this page
+  paragraphs:
+  - >-
+    Each term links to the guide that goes deeper. If you hear a term that isn't here, tell us and we'll
+    add it.
+- type: takeaway
+  text: >-
+    Learn MDB, DEX, par level and planogram first; they come up in almost every conversation about machines
+    and restocking.
+related_tools:
+- restock-and-service-log
+related_guides:
+- mdb-protocol-explained
+- telemetry-and-vending-software
+- choosing-a-machine-type
+sources:
+- n: 1
+  title: >-
+    Multi-Drop Bus / Internal Communication Protocol (MDB/ICP) Version 4.3, July 2019 (PDF)
+  publisher: NAMA (National Automatic Merchandising Association)
+  url: >-
+    https://namanow.org/wp-content/uploads/Multi-Drop-Bus-and-Internal-Communication-Protocol.pdf
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 2
+  title: 9300-L / 9302-L / 9302-LF Changer Operation Guide (PDF)
+  publisher: Coinco
+  url: https://www.vendingworld.com/Manuals/Coinco/9300/9300-L%20Operation%20Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 3
+  title: Series 2000 (VN2300/VN2500) Operation and Service Guide (PDF)
+  publisher: MEI (archived copy of the AECO Sales-hosted PDF, Internet Archive)
+  url: >-
+    https://web.archive.org/web/20241124154059/http://www.aecosales.com/Library_MEI/series_2000_operational_service_guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 4
+  title: Technical & Standards (EVA-DTS data transfer standard)
+  publisher: European Vending & Coffee Service Association
+  url: https://www.vending-europe.eu/activities/technical-standards/
+  type: standard
+  type_label: Industry standard
+  accessed: '2026-12-06'
+- n: 5
+  title: ePort G11 Installation Guide (PDF)
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/wp-content/uploads/2024/11/G11-Installation-Guide.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 6
+  title: >-
+    Technology and convenience fuel growth: 2024 State of the Vending and Micro Market Industry
+  publisher: Vending Market Watch (Automatic Merchandiser), Jul 2025
+  url: >-
+    https://www.vendingmarketwatch.com/home/article/55295667/technology-and-convenience-fuel-growth-2024-state-of-the-vending-and-micro-market-industry
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 7
+  title: 'Used Vending Machine Inspection Checklist: Test Before You Buy'
+  publisher: Monclus Vending Services (dealer blog)
+  url: https://www.monclusvs.com/blog/used-vending-machine-inspection-checklist
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 8
+  title: Vending Machine Labeling Requirements
+  publisher: U.S. Food and Drug Administration
+  url: >-
+    https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/vending-machine-labeling-requirements
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'
+- n: 9
+  title: Vending equipment (V21 stack, GF9-H glass front, G-Snack)
+  publisher: SandenVendo America, Inc.
+  url: https://www.vendoco.com/vending-equipment
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 10
+  title: Vending machine solutions (BevMax, Merchant)
+  publisher: Crane Convenience
+  url: https://www.craneconvenience.com/solutions/vending-machine-solutions
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 11
+  title: EZ Vender (model 480) Service & Parts Manual (PDF)
+  publisher: Royal Vendors, Inc.
+  url: https://www.royalvendors.com/wp-content/uploads/2014/04/ez.pdf
+  type: manufacturer
+  type_label: Manufacturer documentation
+  accessed: '2026-12-06'
+- n: 12
+  title: >-
+    Stumped by the Code? NEC Requirements for GFCI Protection of Appliances (2020 NEC)
+  publisher: EC&M / Mike Holt Enterprises, Jan 2022
+  url: >-
+    https://www.ecmweb.com/national-electrical-code/qa/article/21213038/stumped-by-the-code-nec-requirements-for-gfci-protection-of-appliances
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 13
+  title: 'The Most Common Vending Machine Mistakes: An Operator FAQ'
+  publisher: Neuroshop (equipment vendor blog)
+  url: >-
+    https://neuroshop.tech/blog/common-mistakes-when-starting-a-vending-machine-business
+  type: vendor
+  type_label: Dealer, distributor or vendor content
+  accessed: '2026-12-06'
+- n: 14
+  title: 2022–2023 Industry Census (PDF, 2023 forecast data)
+  publisher: NAMA Foundation / Technomic
+  url: https://namanow.org/wp-content/uploads/NAMA-Census-FINAL.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 15
+  title: Smart coolers become a strategic business decision
+  publisher: Vending Market Watch, Jun 2026
+  url: >-
+    https://www.vendingmarketwatch.com/equipment/article/55382920/smart-coolers-become-a-strategic-business-decision
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 16
+  title: Micropayment Trends Report 2026
+  publisher: Cantaloupe, Inc.
+  url: https://www.cantaloupe.com/resource-center/micropayment-trends-report-2026/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 17
+  title: Spike in theft reminds operators to remain diligent about micro market security
+  publisher: Vending Market Watch, Aug 2023
+  url: >-
+    https://www.vendingmarketwatch.com/micro-market/article/53066270/spike-in-theft-reminds-operators-to-remain-diligent-about-micro-market-security
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 18
+  title: 2026 FitPick Product List and criteria (PDF)
+  publisher: NAMA
+  url: https://namanow.org/wp-content/uploads/2026-FitPick-Product-List.pdf
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-06'
+- n: 19
+  title: 16 CFR Part 437 — Business Opportunity Rule
+  publisher: eCFR (U.S. Government Publishing Office)
+  url: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-437
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-06'

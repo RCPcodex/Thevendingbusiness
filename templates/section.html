@@ -1,0 +1,52 @@
+{% include "head.html" %}
+{% include "header.html" %}
+<main id="main" class="page wrap">
+  <div class="crumbs"><a href="{{ rel }}guides/">Guides</a> › {{ section.crumb }}</div>
+  <h1 class="page-title">{{ section.title }}</h1>
+  <p class="lede-page">{{ section.summary }}</p>
+  {% if section.guidance_only %}
+  <div class="notice">
+    <strong>Guidance only</strong>
+    This section is about what to check before you pay for an existing vending business. This site does not list routes for sale, and it does not broker deals or match buyers and sellers.
+  </div>
+  {% endif %}
+  {% include "topics.html" %}
+
+  <section class="sblock">
+    <h2 class="sblock-h"><span class="kind kind-route">From the route</span> Videos and articles</h2>
+    {% if has_articles %}
+    <div class="grid">
+      {% for article in articles %}
+      {% include "article-card.html" %}
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="empty">No published articles in this section yet. The first one is being written.</p>
+    {% endif %}
+  </section>
+
+  {% if has_sec_guides %}
+  <section class="sblock">
+    <h2 class="sblock-h"><span class="kind kind-guide">Researched guides</span> With sources</h2>
+    <ul class="glist">
+      {% for g in sec_guides %}
+      <li><a href="{{ g.href }}"><b>{{ g.title }}</b>{% if g.summary %}<span>{{ g.summary }}</span>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+
+  {% if has_sec_faqs %}
+  <section class="sblock">
+    <h2 class="sblock-h"><span class="kind kind-faq">Operator questions</span> Common questions on this topic</h2>
+    <ul class="glist">
+      {% for g in sec_faqs %}
+      <li><a href="{{ g.href }}"><b>{{ g.title }}</b>{% if g.summary %}<span>{{ g.summary }}</span>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+    <p><a class="more" href="{{ rel }}common-questions/">All common questions →</a></p>
+  </section>
+  {% endif %}
+</main>
+{% include "workbook.html" %}
+{% include "footer.html" %}

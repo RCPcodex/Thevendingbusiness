@@ -14,8 +14,9 @@ youtube_id: ""
 summary: "Why customers complain about price and keep buying, how to set and round prices, and why you shouldn't win accounts by being the cheapest."
 takeaway: "Charge what your area will pay. Round up. Expect the complaints, then look at what actually sold. Watch the coil, not the comments."
 different:
-  - "When I took over that account, I added a ten-cent fee for card payments. Card fees and surcharge rules have changed since then, and they vary by state and by card network. Check current rules before you charge different prices for cash and card."
-  - "The product costs and prices here (chips around two dollars on under fifty cents, an energy drink around four dollars on about a dollar seventy) are my examples from when the video was recorded, not a price list."
+  - "I add ten cents to credit card purchases to offset part of my card fees. Card fee and surcharge rules change, and they vary by state and by card network. Check current rules before you charge different prices for cash and card."
+  - "My prices include sales tax. Some states require a sign saying so, and the rules differ by state and town, so ask an accountant."
+  - "The product costs and prices here (snacks at two dollars on forty to seventy cents, an energy drink around four dollars on about a dollar sixty) are my examples from when the video was recorded, not a price list."
   - "What you can charge depends heavily on local incomes. Operators in small towns and in high-income areas can both be right about very different prices."
 checklist:
   - "Check prices for your top ten items at the nearest convenience store."
@@ -37,7 +38,7 @@ If you can charge more because of where you are, do it. It's the easiest way to 
 
 Early on, I took over an account from a vendor who hadn't been servicing it well. Once I was in there, I understood part of why: it took a long time to get in and out of that building. I think the old vendor either wasn't willing to put in that time often enough or had locked into prices too low to make it worth it.
 
-The old vendor sold the little one-ounce bags of chips for fifty cents. I came in at seventy-five cents cash and eighty-five by card, because back then I added a ten-cent card fee.
+The old vendor sold the little one-ounce bags of chips for fifty cents. I came in at seventy-five cents cash and eighty-five by card, because I add ten cents to card purchases to offset what the readers cost me. I still do.
 
 For as long as I had that account, people told me my chips were too expensive every time I filled the machine. And they kept buying them. They were just used to fifty cents.
 
@@ -57,7 +58,7 @@ I've talked prices with other operators online. Some think mine are pretty avera
 
 ## My rule of thumb, with real examples
 
-I mark up three to four times my cost. Some chips come in under fifty cents a bag and I still charge two dollars. An energy drink like Monster has crept up in cost for me, from around a dollar fifty to around a dollar seventy, and I charge around four dollars. Last time I checked, my local convenience store was close to four seventy.
+I mark up about three times my cost on average: most of what I buy for a dollar, I sell for three. The snacks in the chip rows cost me forty to seventy cents and all sell for two dollars. I lump those costs into one range instead of tracking each item. Soda, my best seller, costs me forty to fifty cents and sells for a dollar twenty-five to a dollar fifty. Monster costs me about a dollar sixty and I charge three ninety-five. Last time I checked, my local convenience store was close to four seventy. My prices include sales tax, so the price on the machine is what the customer puts in.
 
 And round up. If you're going to charge three seventy-five, charge three ninety-five. If it's two twenty-five, make it two fifty or two ninety-five. Those extra cents add up.
 
@@ -66,6 +67,14 @@ And round up. If you're going to charge three seventy-five, charge three ninety-
 ## Watch the coil, not the comments
 
 After a price change, watch what sells. If the row still sells the same, the complaints were just noise. If the row dies, you went too high.
+
+## When your costs jump
+
+In recent years some of what I buy went up thirty to fifty percent and never came back down. Later the manufacturers started shrinking the products, and I couldn't make my costs any lower.
+
+When prices moved enough that I'd have to raise items in a machine by twenty-five to fifty cents, I told the location manager what was happening. Then I offered a choice: they'd see higher prices in the machine, or I could reduce or remove their commission instead. Many took the commission option, especially where staff or residents use the machine, because it saves their own people money. A business with retail foot traffic usually wants to keep its commission, because it wants as much as it can get from every customer in the store.
+
+It works for slow machines too. If one isn't meeting minimum numbers and I'm thinking of pulling it, I explain that to the location and ask whether they'd forgo the commission. If that's enough, the machine stays. Sometimes I pair it with a small price increase.
 
 ## Don't win by being the cheapest
 

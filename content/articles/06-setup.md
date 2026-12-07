@@ -22,7 +22,8 @@ checklist:
   - "Register your business name (or form your LLC) and get your business certificate."
   - "Get an EIN from the IRS website, then open a business bank account."
   - "Book an accountant and ask what records they want you to keep."
-  - "Ask about sales tax on what you vend, and about stickers or licenses in every town and county you'll operate in."
+  - "Ask about sales tax on what you vend, whether your prices should include it, whether a sign is required, how often you file, and about stickers or licenses in every town and county you'll operate in."
+  - "Ask your insurance agent how injury claims from vandalism and broken glass are covered, not only damage to the machine."
   - "Get a liability quote that includes vandalism, and put proof of insurance in a meeting binder."
 related_tools: [startup-cost-worksheet]
 ---
@@ -60,6 +61,8 @@ When that comes out, it's a terrible reason to get your whole business audited.
 
 So ask your accountant about sales tax on what you vend, whether any town you're operating in needs a machine sticker or local license, and what changes when you cross into the next town or county. Research online, watch videos, read everything. But know who's liable. It's you.
 
+Here's how I handle sales tax: my prices include it. You don't want to price an item at two dollars and then make someone put in two-fifteen to get it. Some states require a sign on the machine saying the prices include tax. Sales tax often has to be paid quarterly, which is one more job for the accountant. Ask what your state and local rules are.
+
 [[takeaway]]
 
 ## Step three: insurance
@@ -69,6 +72,8 @@ Once the bank account and accountant are set, call your insurance agent.
 You don't want your life ruined because someone punched through your machine's glass and mangled their arm, or a prank went wrong and someone tipped a machine onto someone. It happens very rarely. It only has to happen once.
 
 Starting out, good liability coverage with a little vandalism coverage ran me about a thousand dollars a year. It's the same reason you carry auto insurance: it only has to happen once for it to be worth it.
+
+The vandalism I run into most is shattered glass or plexiglass. So far it's been cheaper to repair that myself than to pay the insurance deductible. That's not what the insurance is for. It's for injuries. A vandal could badly hurt himself. Unless the location calls you, a machine can sit with broken glass until your next service, and someone who had nothing to do with it could slip on the shards. People have also reached through broken glass to grab snacks for free. And there are plenty of stories of vandals getting hurt and still successfully suing the owner.
 
 ## Bring your paperwork to every meeting
 

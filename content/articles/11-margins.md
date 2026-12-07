@@ -56,6 +56,8 @@ If I'd have to sit on five thousand dollars of product for months to save two hu
 
 ## If your costs are high, adjust
 
+Product costs don't stay put. In recent years some of what I buy went up thirty to fifty percent and never came back down, and later manufacturers started shrinking the packages. Use what you pay today when you set prices, and see [the pricing article](article:vending-prices-too-high) for how I handled a big jump.
+
 If there's no warehouse club near you and you're buying at the local supermarket, your costs are higher. That's fine. Raise your vend price. Charge five dollars for an energy drink, or two fifty or three dollars for chips, if you have to. Or use a lower-cost regional chip brand. What you're really selling is the service. More on that in [the pricing article](article:vending-prices-too-high).
 
 And one product I'd always want in the machine: water. A bottle can cost you ten to twenty cents and sell for two to four dollars depending on the location and size. It's usually your highest-margin item.

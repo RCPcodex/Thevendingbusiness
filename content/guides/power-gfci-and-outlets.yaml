@@ -93,6 +93,12 @@ blocks:
     Your placement agreement should say who provides the outlet, who pays for any electrical work and
     who pays the power bill. Efficient, ENERGY STAR certified machines with low-power modes help when
     the host pays [4]. See the refrigeration guide for energy tips.
+- type: callout
+  text: >-
+    **From the route, Ryan Pafumi:** This guide is research, not a description of my own practice. I don't use
+    extension cords, and I only accept spots in front of or near an outlet. I've never checked the amperage
+    at most locations, and I've plugged machines, refrigerated ones included, into the standard outlets at
+    the business. Treat the guidance above as the more careful standard.
 - type: takeaway
   text: >-
     Vending machines need accessible, Class A GFCI protection under the NEC. Confirm it at every new location,

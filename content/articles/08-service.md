@@ -90,7 +90,7 @@ The only time I'd ask for proof is if the same person starts sending claims ever
 
 ## Know what sold before you walk in
 
-Almost every machine I place has a card reader. Those readers come with data plans. A basic plan tells you the machine sold forty-five dollars today. An upgraded plan lets you build a planogram online, then tells you exactly what sold: four Cokes, three Snapples, six packs of peanut M&Ms, two bags of Cheetos.
+Almost every machine I place has a card reader. Those readers come with data plans. I use Greenlite readers so I can see item sales by coil. They cost more, about twenty dollars a month per reader, plus five to six percent and ten cents per swipe, and I add ten cents to credit card purchases to offset some of that. With some providers, a basic plan tells you the machine sold forty-five dollars today. An upgraded plan lets you build a planogram online, then tells you exactly what sold: four Cokes, three Snapples, six packs of peanut M&Ms, two bags of Cheetos.
 
 That saves real time. Before I leave, I know I need three cases of soda and ten each of a few candy bars, so I pack exactly that and do it in one trip. Ten minutes saved doesn't sound like much. Across a full week of stops, it adds up.
 

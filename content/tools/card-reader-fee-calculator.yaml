@@ -7,6 +7,9 @@ how:
 - Compare monthly cost, cost per transaction, effective rate and total cost over the contract.
 body: Researched tool. An Excel workbook that compares up to three cashless providers side by side using
   the fees from your own quotes. Fees change and vary by account, so get written quotes before you sign.
+  For reference, one operator's own figures (Ryan's Greenlite readers) are about $20 a month per reader,
+  5 to 6 percent plus $0.10 per swipe, with $0.10 added to credit card purchases to offset part of it.
+  They are shown as a note in the workbook, not as defaults.
 has_calculator: false
 coming_soon: false
 downloads:

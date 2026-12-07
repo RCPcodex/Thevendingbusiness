@@ -114,6 +114,15 @@ blocks:
   - >-
     Finally, don't buy a machine before you have a location for it. VMFS advises securing the location
     first, then choosing a machine to fit its traffic, space, power and payment needs [2].
+- type: callout
+  text: >-
+    **From the route, Ryan Pafumi:** The dealer sources above say age alone predicts value poorly. My own
+    rule is stricter. I wouldn't buy a machine fifteen or more years old in most cases: they look beat up,
+    carry old buttons and old technology, and can usually only be placed in a warehouse-type spot. I'd rather
+    pay fifteen hundred to two thousand dollars for one about ten years old or newer than five hundred for a
+    fifteen- to twenty-year-old machine. I also change the locks and test the bill validator and coin mech
+    before buying. Card readers tie into the coin mech and bill validator wiring, and I haven't met a machine
+    I couldn't put one on.
 - type: takeaway
   text: >-
     Never buy untested. Run every column, let the cooling run for at least half an hour, and confirm card-reader

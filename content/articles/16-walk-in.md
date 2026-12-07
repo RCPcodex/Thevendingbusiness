@@ -14,7 +14,7 @@ youtube_id: ""
 summary: "What I say on a walk-in, how I read the machine that's already there, how I structure commissions, and what happens after they say yes."
 takeaway: "Walk in. Look at the machine that's already there. Ask whether that's typical. Offer the machine free, and compete on service before you ever compete on commission."
 different:
-  - "My commission tiers (a flat ten dollars a month toward electric under about twenty employees, five percent of sales from twenty to fifty, capped at ten percent above that) are how I've run my own accounts. Electricity costs vary, especially for refrigerated machines, so check your local rates."
+  - "My commission tiers (a flat ten dollars a month toward electric under about twenty employees, five percent of sales from twenty to fifty, capped at ten percent above that) are how I've run my own accounts, and I don't pay commission at many of them. Electricity costs vary, especially for refrigerated machines, so check your local rates."
   - "Elevator rules for buildings depend on when they were built and local codes. Older buildings can be grandfathered; a new building today would likely need one."
   - "About two million dollars in liability coverage is what was recommended to me and what I usually see sites ask for. Your requirements may differ by state and by customer."
 checklist:
@@ -93,11 +93,15 @@ Bigger accounts: I cap at ten percent. If their machines look fine and they're h
 
 The machine is free. That's the frame all the way through.
 
+I don't pay commission at many of my locations, so this is the structure I use. It's not an industry standard. In recent years, when my product costs jumped, I offered some managers a reduced or removed commission instead of raising prices by twenty-five to fifty cents. Many took it, especially where their own staff or residents use the machine. Places with retail foot traffic usually want to keep the commission. And if a machine is slow and I'm thinking of pulling it, I explain that it isn't meeting minimum numbers and ask whether they'll forgo the commission, sometimes along with a small price increase. More in [the pricing article](article:vending-prices-too-high).
+
 ## After they say yes
 
 Walk the property with whoever signed. Measure the doors. With a full-size machine and a standard door frame, sometimes the only way in is taking the door off its hinges. Plan the whole path from the truck to the outlet, and bring tools and moving blankets. These machines don't go up and down stairs; see [moving a machine safely](article:how-to-move-a-vending-machine).
 
 I always add a surge protector, and every machine I place has a card reader.
+
+On power, I don't use extension cords on any machine, and I only accept spots in front of or near an outlet. I haven't checked the amperage at most locations. Even for refrigerated machines, I've plugged into the standard outlets at the business. That's what I do, not a recommendation. The researched [power, GFCI and outlets guide](guide:power-gfci-and-outlets) covers GFCI protection and shared circuits, and an electrician can confirm what a given circuit can handle.
 
 Give the customer a clear delivery window, often within five business days, or up to two weeks if freight is routed the cheap way. Then stop in after about a week, even if it isn't due, as in [the service article](article:never-let-it-run-empty).
 

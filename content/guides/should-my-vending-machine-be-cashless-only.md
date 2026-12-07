@@ -79,6 +79,8 @@ Industry press makes the same point. A July 2026 [Vending Times piece](https://w
 4. **Talk to the host.** Some locations want cash accepted for their staff or visitors.
 5. **Check local rules.** Some states and cities require many businesses to accept cash. Check whether a rule applies to vending where you operate before you remove cash completely.
 
+> **From the route, Ryan Pafumi:** My own card readers are Greenlite, which gives me item sales by coil. They cost about twenty dollars a month per reader, with fees of five to six percent plus ten cents per swipe, and I add ten cents to credit card purchases to offset part of it. Those are my figures, not a market average.
+
 ## In-between options
 
 You don't have to choose all or nothing:

@@ -12,3 +12,13 @@
   [headers.values]
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Old address of the Finding Startup Money hub.
+[[redirects]]
+  from = "/funding/"
+  to = "/startup-money/"
+  status = 301
+[[redirects]]
+  from = "/funding"
+  to = "/startup-money/"
+  status = 301

@@ -7,6 +7,9 @@ how:
 - See how much in sales it takes to cover the payment under a rough one-third rule of thumb.
 - Optionally enter your expected weekly sales to compare estimated profit against the payment.
 body: >-
+  If you are wondering how to finance a vending machine, the lender or the manufacturer will quote you a price, a down payment,
+  an interest rate and a number of months. This vending machine financing calculator turns that quote into a monthly payment and the
+  total interest you would pay, then shows how much in weekly and monthly sales the payment needs under the one-third rule of thumb.
   The numbers below are an example, not a quote. Replace them with the figures from each offer you are comparing.
   Runs in your browser and does not store or send your numbers.
 has_calculator: false

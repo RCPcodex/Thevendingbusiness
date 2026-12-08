@@ -1318,7 +1318,7 @@ def main() -> None:
         sec_faqs = [guide_row(rel, g) for g in guides if g.get("section") == s["slug"] and g["is_faq"]]
         sec_tools = [attach_downloads(rel, tool_view(rel, t)) for t in tools_meta if t["slug"] in as_list(s.get("tools"))]
         sec_tools.sort(key=lambda t: as_list(s.get("tools")).index(t["slug"]))
-        ctx = base_ctx(rel, f"{s['title']} · The Vending Business", s["summary"], s.get("nav_key", "guides"), True, f"{s['slug']}/")
+        ctx = base_ctx(rel, f"{s.get('page_title') or s['title']} · The Vending Business", s.get("meta_description") or s["summary"], s.get("nav_key", "guides"), True, f"{s['slug']}/")
         ctx.update({
             "sec_tools": sec_tools, "has_sec_tools": bool(sec_tools),
             "section": section_view(rel, s["slug"]), "articles": arts, "has_articles": bool(arts),

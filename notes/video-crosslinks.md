@@ -6,12 +6,12 @@ Keep this file out of `content/`. Add to it whenever a new page or video makes a
 
 Format: page (path) , what video to link, why, status. Update the status when a video is recorded and linked.
 
-## Money and financing hub (new, Dec 7 2026)
+## Finding Startup Money hub (new, Dec 7 2026)
 
 | Page | Link to a video about | Why | Status |
 |---|---|---|---|
-| Hub: `/funding/` (Funding Your First Machines) | Machine financing and business financing (how manufacturer financing compares with an SBA lender, bank or credit union) | The hub is the home for money topics; a video would be its natural lead item | No video yet. Idea. |
-| Tool: `/tools/machine-financing-calculator/` | The same machine-financing / business-financing video, shown next to the "From the route" box (about $5,000 machines, $800 to $1,200 down, about 9%, many years ago) | The calculator is the practical follow-up to that video | No video yet. Idea. |
+| Hub: `/startup-money/` (section: Finding Startup Money; page H1 and title: "How to Get Startup Money for a Vending Business"; was called "Funding Your First Machines" and lived at `/funding/`, which now redirects) | Machine financing and business financing (how manufacturer financing compares with an SBA lender, bank or credit union) | The hub is the home for money topics; a video would be its natural lead item | No video yet. Idea. |
+| Tool: `/tools/machine-financing-calculator/` (Vending Machine Financing Calculator) | The same machine-financing / business-financing video, shown next to the "From the route" box (about $5,000 machines, $800 to $1,200 down, about 9%, many years ago) | The calculator is the practical follow-up to that video | No video yet. Idea. |
 | Tool: `/tools/funding-programs-navigator/` and guide `/guides/funding-programs-for-new-vending-operators/` | A video on funding options for new operators and spotting "free grant" scams (grants basically don't exist) | Same audience, same advice | No video yet. Idea. |
 | Guide: `/guides/vending-machines-as-business-equipment-for-taxes/` | A video on why to hire an accountant: books recorded correctly, the right tax breaks, depreciation and equipment questions | The page is "bring this to your accountant" | No video yet. Idea. Episode 4 (06-setup) already covers hiring an accountant in one section, so link that for now. |
 
@@ -40,5 +40,5 @@ Format: page (path) , what video to link, why, status. Update the status when a 
 ## Rules to remember when linking
 
 - Do not name local businesses, locations or customers, and do not state machine counts.
-- No "buy" or "route" branding for the money hub; call it the funding hub.
+- No "buy" or "route" branding for the money hub; call it "Finding Startup Money" (nav label "Startup Money"); its URL is `/startup-money/`, and its page heading is "How to Get Startup Money for a Vending Business".
 - Nothing links to a video until it exists and Ryan has approved it.

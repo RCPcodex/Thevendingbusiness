@@ -2,7 +2,7 @@
 {% include "header.html" %}
 <main id="main" class="page wrap">
   <div class="crumbs"><a href="{{ rel }}guides/">Guides</a> › {{ section.crumb }}</div>
-  <h1 class="page-title">{{ section.title }}</h1>
+  <h1 class="page-title">{% if section.headline %}{{ section.headline }}{% else %}{{ section.title }}{% endif %}</h1>
   <p class="lede-page">{{ section.summary }}</p>
   {% if section.guidance_only %}
   <div class="notice">

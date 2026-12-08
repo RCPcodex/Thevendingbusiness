@@ -22,6 +22,9 @@ nav:
   - label: Equipment & tech
     path: equipment/
     key: equipment
+  - label: Funding
+    path: funding/
+    key: funding
   - label: Tools
     path: tools/
     key: tools
@@ -74,6 +77,21 @@ sections:
     nav_key: equipment
     summary: "Machines, card readers, and the specialty equipment worth a second look, or a pass."
     aliases: [equipment-and-tech, equipment-tech, machines, tech, technology]
+  - slug: funding
+    title: Funding Your First Machines
+    nav_title: Funding
+    crumb: Funding
+    nav_key: funding
+    notice_title: We point to official sources
+    notice_text: "This section is education only. We do not sell loans or financial products, and we do not take applications. We link to official government sources, and you apply yourself. We are not accountants, lawyers or financial advisers."
+    summary: "How to pay for your first machines: the federal loans and free advisers that exist, a financing calculator, and what to ask your accountant. Government grants for starting a vending business basically don't exist."
+    tools:
+      - funding-programs-navigator
+      - machine-financing-calculator
+      - machine-profit-calculator
+      - startup-cost-worksheet
+      - vending-franchise-royalty-calculator
+    aliases: [money, financing, funding-your-first-machines, paying-for-your-start]
   - slug: atms
     title: ATMs
     nav_title: ATMs
@@ -149,6 +167,16 @@ tools:
     icon: calc
     summary: "See how royalties and brand fees taken from sales change what you keep."
     ready: false
+  - slug: funding-programs-navigator
+    title: "Funding programs navigator"
+    icon: book
+    summary: "Tick boxes to see the official federal loans, free advisers and training that fit you, plus every state's SBDC. No grants, no sign-up."
+    ready: false
+  - slug: machine-financing-calculator
+    title: "Machine financing calculator"
+    icon: calc
+    summary: "Payment, total interest, and the weekly sales a payment needs, for a financed machine."
+    ready: false
   - slug: vending-error-code-lookup
     title: "Vending machine error code lookup"
     icon: log
@@ -162,3 +190,4 @@ guide_category_sections:
   "Rules & compliance": starting
   "Pitfalls": starting
   "New in vending": equipment
+  "Money & financing": funding

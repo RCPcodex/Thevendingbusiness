@@ -95,6 +95,12 @@
       })();
       </script>
       {% endif %}
+      {% if tool.extra_html %}
+      {{ tool.extra_html|safe }}
+      {% endif %}
+      {% if tool.extra_script %}
+      <script src="{{ rel }}assets/js/{{ tool.extra_script }}" defer></script>
+      {% endif %}
       {% if tool.has_downloads %}
       <h2>Downloads</h2>
       <p>Files you can keep and use on your own computer. Nothing is sent back to this site.</p>

@@ -1,0 +1,477 @@
+# Federal funding programs navigator data. Official pages only. Last checked December 2026.
+# Grants are deliberately NOT listed: see the grants box on the navigator and the guide.
+checked: "December 2026"
+tags:
+  - {key: veteran, label: "Veteran"}
+  - {key: military-spouse, label: "Military spouse"}
+  - {key: woman-owned, label: "Woman-owned"}
+  - {key: underserved, label: "Minority-owned or underserved community"}
+  - {key: rural, label: "Rural area"}
+  - {key: low-income, label: "Low-income area"}
+  - {key: everyone, label: "Everyone"}
+programs:
+  - id: sba-microloan
+    name: "SBA Microloan program"
+    kind: "Loan"
+    what: "Small loans of up to $50,000 (the average is about $13,000) made through nonprofit lenders that SBA funds. Allowed uses include machinery, equipment, inventory and working capital. It cannot pay off old debt or buy real estate."
+    who: "Any eligible small for-profit business, including start-ups. Good fit for buying a first machine or two."
+    tags: [everyone]
+    url: "https://www.sba.gov/loans/microloans/"
+    url_label: "SBA Microloans"
+    extra_url: "https://www.sba.gov/loans/microloans/list-of-microlenders/"
+    extra_label: "List of microlenders"
+  - id: sba-7a
+    name: "SBA 7(a) loans, including 7(a) Small"
+    kind: "Loan guarantee"
+    what: "SBA does not lend the money. It guarantees part of a loan made by a bank or other approved lender. 7(a) loans can pay for equipment, working capital, and more, up to $5 million. 7(a) Small covers loans of $350,000 or less. You apply with the lender, not with SBA."
+    who: "Eligible for-profit small businesses that can show they can repay. Lenders set the credit and cash-flow rules."
+    tags: [everyone]
+    url: "https://www.sba.gov/loans/7a-loans/"
+    url_label: "SBA 7(a) loans"
+    extra_url: "https://www.sba.gov/sba-lenders/"
+    extra_label: "7(a) Small and Express terms (lender page)"
+  - id: sba-express
+    name: "SBA Express loans"
+    kind: "Loan guarantee"
+    what: "A faster-moving type of 7(a) loan of up to $500,000, where the lender uses more of its own process in exchange for a smaller SBA guarantee (up to 50%). Revolving credit lines are allowed under Express."
+    who: "Eligible small businesses whose lender offers the Express product. Ask lenders if they do."
+    tags: [everyone]
+    url: "https://www.sba.gov/sba-lenders/"
+    url_label: "SBA terms for 7(a), Express and 7(a) Small"
+  - id: sba-lender-match
+    name: "SBA Lender Match"
+    kind: "Finds lenders (not a loan)"
+    what: "A free SBA tool that matches your answers to participating SBA lenders, who may reach out to you. It is not a loan application and a match is not a guarantee of a loan. SBA says more than 800 lenders take part."
+    who: "Anyone who wants an SBA-backed loan and does not know which lenders to ask."
+    tags: [everyone]
+    url: "https://www.sba.gov/loans/lender-match/"
+    url_label: "SBA Lender Match"
+  - id: sba-express-veteran-fee
+    name: "Veteran fee relief on SBA Express loans"
+    kind: "Lower loan fees"
+    what: "SBA's fiscal year 2027 fee notice lists a $0 upfront guaranty fee on SBA Express loans to businesses owned and controlled by veterans (the rule also reaches certain spouses and others). It applies to Express loans approved October 1, 2026 through September 30, 2027, and only to the SBA's fee, not to the lender's own fees or interest. Fee rules change every fiscal year, so ask the lender to confirm."
+    who: "Veteran-owned and controlled businesses, and some military spouses. Lenders must document that you qualify."
+    tags: [veteran, military-spouse]
+    url: "https://www.sba.gov/veterans/"
+    url_label: "SBA veteran and military spouse resources"
+  - id: vboc
+    name: "Veterans Business Outreach Centers (VBOC)"
+    kind: "Free advising and training"
+    what: "SBA-funded centers that give workshops, business-plan help and mentoring, and can point you to lenders and SBA programs."
+    who: "Veterans, service members, National Guard and Reserve members, and military spouses and their families."
+    tags: [veteran, military-spouse]
+    url: "https://www.sba.gov/counseling/local-assistance/resource-partners/#veterans-business-outreach-centers"
+    url_label: "SBA: VBOC locations"
+  - id: boots-to-business
+    name: "Boots to Business"
+    kind: "Training"
+    what: "SBA's entrepreneurship training for people leaving the military, taught as part of the Defense Department's Transition Assistance Program. It starts with a two-day introduction to business ownership."
+    who: "Service members, including National Guard and Reserve, and military spouses."
+    tags: [veteran, military-spouse]
+    url: "https://www.sba.gov/counseling/boots-to-business/"
+    url_label: "SBA Boots to Business"
+  - id: wbc
+    name: "Women's Business Centers"
+    kind: "Free or low-cost advising and training"
+    what: "A national network of centers that offer counseling and training to people starting and growing businesses, with a focus on women."
+    who: "Women entrepreneurs, though SBA's page describes the focus rather than a strict test. Ask the local center."
+    tags: [woman-owned]
+    url: "https://www.sba.gov/counseling/local-assistance/resource-partners/#womens-centers"
+    url_label: "SBA: Women's Business Centers"
+  - id: sbdc
+    name: "Small Business Development Centers (SBDCs)"
+    kind: "Free advising, low-cost training"
+    what: "Local advisers, often at a college or state agency, who help with business plans, startup costs and getting ready to apply for a loan. SBDCs do not lend money. Your state's network is listed below."
+    who: "Anyone starting or running a small business."
+    tags: [everyone]
+    url: "https://www.sba.gov/counseling/local-assistance/resource-partners/#sbdcs"
+    url_label: "SBA: SBDCs"
+    extra_url: "https://americassbdc.org/find-your-sbdc/"
+    extra_label: "America's SBDC locator"
+  - id: score
+    name: "SCORE mentors"
+    kind: "Free mentoring"
+    what: "Volunteer business mentors who give advice at no cost by email, phone or video, plus workshops and online courses."
+    who: "Anyone starting or running a small business."
+    tags: [everyone]
+    url: "https://www.score.org/"
+    url_label: "SCORE"
+  - id: cdfi
+    name: "Community Development Financial Institutions (CDFIs)"
+    kind: "Find a lender"
+    what: "CDFIs are lenders certified by the Treasury's CDFI Fund. Their mission is to serve low-income communities and people who have trouble getting financing. The CDFI Fund does not lend to individuals; it points you to a local CDFI that may. Credit unions, banks and loan funds can all be CDFIs."
+    who: "Anyone, but CDFIs focus on low-income areas and people who lack access to financing, so it is worth a look if banks turned you down."
+    tags: [low-income, underserved]
+    url: "https://www.cdfifund.gov/faq"
+    url_label: "CDFI Fund: how to find a CDFI"
+    extra_url: "https://www.cdfifund.gov/programs-training/certification/cdfi"
+    extra_label: "List of certified CDFIs"
+  - id: usda-rmap
+    name: "USDA Rural Microentrepreneur Assistance Program (RMAP)"
+    kind: "Small loans through local nonprofits"
+    what: "USDA lends to local nonprofit microlenders, which can lend up to $50,000 to small rural businesses, with a fixed rate and up to 75% of project cost. Equipment and working capital are allowed uses. USDA's page says new funding rounds can be delayed when Congress has not passed a full-year budget, so check what is open."
+    who: "Businesses with 10 or fewer full-time employees in a rural area, generally outside a town of 50,000 or more."
+    tags: [rural]
+    url: "https://www.rd.usda.gov/programs-services/business-programs/rural-microentrepreneur-assistance-program"
+    url_label: "USDA Rural Development: RMAP"
+
+# State and territory SBDC networks, from America's SBDC State Directors page (americassbdc.org/about-us/state-directors/).
+# check: ok = page loaded when checked Dec 2026; blocked = site refused automated checks; unverified = no response from our check.
+states:
+- state: Alabama
+  kind: state
+  centers:
+  - name: Alabama SBDC
+    url: https://www.asbdc.org/
+    check: ok
+- state: Alaska
+  kind: state
+  centers:
+  - name: Alaska SBDC
+    url: https://aksbdc.org/
+    check: ok
+- state: American Samoa
+  kind: territory
+  centers:
+  - name: American Samoa SBDC
+    url: https://as-sbdc.com/
+    check: ok
+- state: Arizona
+  kind: state
+  centers:
+  - name: Arizona SBDC
+    url: https://www.arizonasbdc.com/
+    check: ok
+- state: Arkansas
+  kind: state
+  centers:
+  - name: Arkansas SBTDC
+    url: https://asbtdc.org/
+    check: ok
+- state: California
+  kind: state
+  centers:
+  - name: Northern California SBDC
+    url: https://www.norcalsbdc.org/
+    check: ok
+  - name: Central California SBDC
+    url: https://monarchsbdc.com/
+    check: ok
+  - name: Los Angeles Regional SBDC
+    url: https://smallbizla.org/
+    check: ok
+  - name: Orange County / Inland Empire SBDC
+    url: https://ociesmallbusiness.org/
+    check: ok
+  - name: San Diego & Imperial SBDC
+    url: https://www.sdivsbdc.org/
+    check: ok
+- state: Colorado
+  kind: state
+  centers:
+  - name: Colorado SBDC
+    url: https://sbdc.colorado.gov/
+    check: ok
+- state: Connecticut
+  kind: state
+  centers:
+  - name: Connecticut SBDC
+    url: https://ctsbdc.uconn.edu/
+    check: ok
+- state: Delaware
+  kind: state
+  centers:
+  - name: Delaware SBDC
+    url: https://delawaresbdc.org/
+    check: ok
+- state: District of Columbia
+  kind: dc
+  centers:
+  - name: District of Columbia SBDC
+    url: https://dcsbdc.org/
+    check: ok
+- state: Florida
+  kind: state
+  centers:
+  - name: Florida SBDC Network
+    url: https://floridasbdc.org/
+    check: ok
+- state: Georgia
+  kind: state
+  centers:
+  - name: Georgia SBDC
+    url: https://georgiasbdc.org/
+    check: ok
+- state: Guam and other Pacific Islands
+  kind: territory
+  centers:
+  - name: Pacific Islands SBDC (Guam)
+    url: https://www.pacificsbdc.com/
+    check: ok
+- state: Hawaii
+  kind: state
+  centers:
+  - name: Hawai'i SBDC
+    url: https://hisbdc.org/
+    check: ok
+- state: Idaho
+  kind: state
+  centers:
+  - name: Idaho SBDC
+    url: https://idahosbdc.org/
+    check: ok
+- state: Illinois
+  kind: state
+  centers:
+  - name: Illinois SBDC
+    url: https://sbdc.illinois.gov/
+    check: ok
+- state: Indiana
+  kind: state
+  centers:
+  - name: Indiana SBDC
+    url: https://www.in.gov/isbdc/
+    check: ok
+- state: Iowa
+  kind: state
+  centers:
+  - name: Iowa SBDC
+    url: https://iowasbdc.org/
+    check: ok
+- state: Kansas
+  kind: state
+  centers:
+  - name: Kansas SBDC
+    url: https://www.kansassbdc.net/
+    check: ok
+- state: Kentucky
+  kind: state
+  centers:
+  - name: Kentucky SBDC
+    url: https://kentuckysbdc.com/
+    check: ok
+- state: Louisiana
+  kind: state
+  centers:
+  - name: Louisiana SBDC
+    url: https://louisianasbdc.org/
+    check: ok
+- state: Maine
+  kind: state
+  centers:
+  - name: Maine SBDC
+    url: https://www.mainesbdc.org/
+    check: ok
+- state: Maryland
+  kind: state
+  centers:
+  - name: Maryland SBDC
+    url: https://www.marylandsbdc.org/
+    check: ok
+- state: Massachusetts
+  kind: state
+  centers:
+  - name: Massachusetts SBDC
+    url: https://www.msbdc.org/
+    check: ok
+- state: Michigan
+  kind: state
+  centers:
+  - name: Michigan SBDC
+    url: https://michigansbdc.org/
+    check: ok
+- state: Minnesota
+  kind: state
+  centers:
+  - name: Minnesota SBDC
+    url: https://www.mnsbdc.com/
+    check: unverified
+- state: Mississippi
+  kind: state
+  centers:
+  - name: Mississippi SBDC
+    url: https://www.mssbdc.org/
+    check: ok
+- state: Missouri
+  kind: state
+  centers:
+  - name: Missouri SBDC
+    url: https://sbdc.missouri.edu/
+    check: ok
+- state: Montana
+  kind: state
+  centers:
+  - name: Montana SBDC
+    url: https://sbdc.mt.gov/
+    check: ok
+- state: Nebraska
+  kind: state
+  centers:
+  - name: Nebraska Business Development Center
+    url: https://www.unomaha.edu/nebraska-business-development-center/
+    check: ok
+- state: Nevada
+  kind: state
+  centers:
+  - name: Nevada SBDC
+    url: https://nevadasbdc.org/
+    check: ok
+- state: New Hampshire
+  kind: state
+  centers:
+  - name: New Hampshire SBDC
+    url: https://www.nhsbdc.org/
+    check: ok
+- state: New Jersey
+  kind: state
+  centers:
+  - name: New Jersey SBDC
+    url: https://njsbdc.com/
+    check: ok
+- state: New Mexico
+  kind: state
+  centers:
+  - name: New Mexico SBDC
+    url: https://www.nmsbdc.org/
+    check: ok
+- state: New York
+  kind: state
+  centers:
+  - name: New York State SBDC
+    url: https://nysbdc.org/
+    check: ok
+- state: North Carolina
+  kind: state
+  centers:
+  - name: North Carolina SBTDC
+    url: https://sbtdc.org/
+    check: ok
+- state: North Dakota
+  kind: state
+  centers:
+  - name: North Dakota SBDC
+    url: https://ndsbdc.org/
+    check: ok
+- state: Northern Mariana Islands
+  kind: territory
+  centers:
+  - name: CNMI SBDC (Northern Marianas College)
+    url: https://www.marianas.edu/
+    check: ok
+- state: Ohio
+  kind: state
+  centers:
+  - name: Ohio SBDC
+    url: https://www.ohiosbdc.net/
+    check: ok
+- state: Oklahoma
+  kind: state
+  centers:
+  - name: Oklahoma SBDC
+    url: https://www.oksbdc.org/
+    check: ok
+- state: Oregon
+  kind: state
+  centers:
+  - name: Oregon SBDC
+    url: https://oregonsbdc.org/
+    check: ok
+- state: Pennsylvania
+  kind: state
+  centers:
+  - name: Pennsylvania SBDC
+    url: https://www.pasbdc.org/
+    check: ok
+- state: Puerto Rico
+  kind: territory
+  centers:
+  - name: Puerto Rico SBDC
+    url: https://prsbtdc.org/
+    check: ok
+- state: Rhode Island
+  kind: state
+  centers:
+  - name: Rhode Island SBDC
+    url: https://www.risbdc.org/
+    check: ok
+- state: South Carolina
+  kind: state
+  centers:
+  - name: South Carolina SBDC
+    url: https://www.scsbdc.com/
+    check: ok
+- state: South Dakota
+  kind: state
+  centers:
+  - name: South Dakota SBDC
+    url: https://sdbusinesshelp.com/
+    check: ok
+- state: Tennessee
+  kind: state
+  centers:
+  - name: Tennessee SBDC
+    url: https://tsbdc.org/
+    check: ok
+- state: Texas
+  kind: state
+  centers:
+  - name: North Texas SBDC
+    url: https://ntsbdc.org/
+    check: ok
+  - name: Northwest Texas SBDC
+    url: https://www.nwtsbdc.org/
+    check: ok
+  - name: South-West Texas SBDC
+    url: https://txsbdc.org/
+    check: ok
+  - name: Texas Gulf Coast SBDC
+    url: https://www.sbdc.uh.edu/sbdc/
+    check: ok
+- state: U.S. Virgin Islands
+  kind: territory
+  centers:
+  - name: Virgin Islands SBDC
+    url: https://visbdc.org/
+    check: ok
+- state: Utah
+  kind: state
+  centers:
+  - name: Utah SBDC
+    url: https://utahsbdc.org/
+    check: ok
+- state: Vermont
+  kind: state
+  centers:
+  - name: Vermont SBDC
+    url: https://www.vtsbdc.org/
+    check: ok
+- state: Virginia
+  kind: state
+  centers:
+  - name: Virginia SBDC
+    url: https://www.virginiasbdc.org/
+    check: ok
+- state: Washington
+  kind: state
+  centers:
+  - name: Washington SBDC
+    url: https://wsbdc.org/
+    check: blocked
+- state: West Virginia
+  kind: state
+  centers:
+  - name: West Virginia SBDC
+    url: https://wvsbdc.com/
+    check: ok
+- state: Wisconsin
+  kind: state
+  centers:
+  - name: Wisconsin SBDC
+    url: https://wisconsinsbdc.org/
+    check: ok
+- state: Wyoming
+  kind: state
+  centers:
+  - name: Wyoming SBDC
+    url: https://www.wyomingsbdc.org/
+    check: ok

@@ -1,0 +1,22 @@
+who: >-
+  Anyone comparing a machine maker's financing, an SBA lender, or a local bank or credit union before buying
+  a machine.
+how:
+- Enter the machine price, your down payment, the interest rate (APR) and the number of months from the quote.
+- Read the payment, the total interest and the total you will pay, including the down payment.
+- See how much in sales it takes to cover the payment under a rough one-third rule of thumb.
+- Optionally enter your expected weekly sales to compare estimated profit against the payment.
+body: >-
+  The numbers below are an example, not a quote. Replace them with the figures from each offer you are comparing.
+  Runs in your browser and does not store or send your numbers.
+has_calculator: false
+coming_soon: false
+extra_script: financing-calc.js
+downloads:
+- file: machine-financing-calculator.xlsx
+  label: Machine financing calculator
+  note: Excel workbook
+related_guides:
+- funding-programs-for-new-vending-operators
+- vending-machines-as-business-equipment-for-taxes
+- do-the-numbers-work-for-a-vending-franchise

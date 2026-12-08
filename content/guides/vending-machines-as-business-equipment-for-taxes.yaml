@@ -1,0 +1,132 @@
+# Tax education page (Dec 7 2026). General education only.
+title: 'Vending machines as business equipment: what to ask your accountant about taxes'
+slug: vending-machines-as-business-equipment-for-taxes
+category: Money & financing
+section: funding
+label: Researched guide
+layer: library
+summary: >-
+  A plain-words look at how the IRS treats equipment you buy for a business, which official IRS pages to read,
+  and a checklist of what to bring your accountant.
+updated: Dec 2026
+last_reviewed: '2026-12-07'
+read_time: 5 min
+byline_note: >-
+  Researched guide compiled from IRS pages listed below. General education only.
+disclaimer: >-
+  We are not accountants or tax advisers. This is general education, not tax, legal or financial advice. Tax
+  rules, limits and deadlines change, often every year, and they depend on your situation. Confirm everything
+  with a qualified tax professional before you file or make a purchase decision based on a tax benefit.
+intro: >-
+  A vending machine you buy to run a business is generally business equipment, not a personal purchase. The IRS
+  has rules for how the cost of equipment like that is deducted, and those rules can matter a lot in the year
+  you buy. This page is not tax advice. Its job is to show you the official IRS sources and what to bring so a
+  tax professional can tell you what applies to you.
+blocks:
+- type: section
+  heading: The plain-words version
+  paragraphs:
+  - >-
+    The IRS says you generally can't deduct in one year the entire cost of property you buy and place in service
+    for your business if it is a capital expense. Instead you generally depreciate it, which means recovering the
+    cost over a number of years, a part each year. Machinery and equipment are among the kinds of property that can
+    be depreciated, and you can't depreciate property held for personal purposes [1].
+  - >-
+    There are two well-known ways that rule can work faster. The first is a Section 179 election, where you may be
+    able to deduct all or part of the cost of qualifying property in the year you place it in service, up to a dollar
+    limit and limited by your business income [1][2]. The second is the special depreciation allowance, often called
+    bonus depreciation. IRS Topic 704 says that for qualified property acquired and placed in service after
+    January 19, 2025, the special depreciation allowance is 100%, and that it is taken after any Section 179 deduction
+    [1][3].
+  - >-
+    The Section 179 dollar limit changes every year. IRS Publication 946 lists a maximum Section 179 deduction of
+    $2,560,000 for tax years beginning in 2026, reduced when the cost of qualifying property you place in service
+    that year is above $4,090,000 [2]. That is far above what a small vending operation buys, so the limit is rarely
+    what matters for a first machine. Whether you qualify, how the business income limit applies and whether
+    Section 179 or bonus depreciation is better for you are questions for your accountant, and the numbers can be
+    different by the time you read this.
+- type: section
+  heading: Loan interest is a question to ask too
+  paragraphs:
+  - >-
+    If you borrow to buy a machine, the interest you pay on a business loan is usually something to ask your
+    accountant about as a business expense. The IRS lists non-farm business interest as deductible, with the note
+    that it may be limited, and points to Publication 334 for small business [4][5]. Keep your loan papers and
+    the interest statements. The financing calculator on this site shows how much interest a loan costs in total.
+- type: callout
+  text: >-
+    **We are not accountants or tax advisers.** This page is general education only and is not tax, legal or
+    financial advice. Confirm with a qualified tax professional before you decide how to treat any purchase.
+- type: checklist
+  heading: What to bring your accountant
+  items:
+  - 'The purchase price of each machine (and any delivery, setup or card reader you paid for it)'
+  - 'The date each machine was placed in service, meaning ready and available for use, not just the date you ordered it'
+  - 'The invoice or bill of sale for each machine'
+  - 'Your down payment amount and date'
+  - 'Your financing papers: the loan or finance agreement, the rate, the term, and the monthly payment'
+  - 'Interest paid so far this year, from your lender statements or year-end statement'
+  - 'Whether the machine is new or used, and who sold it'
+  - 'Bank and card statements showing the payments'
+  - 'A simple record of sales and expenses for the business, so the machine sits in a set of books'
+- type: section
+  heading: The official sources to read or hand over
+  paragraphs:
+  - >-
+    **IRS Publication 946, How to Depreciate Property** is the main IRS guide. It covers Section 179, the special
+    depreciation allowance and the "What's new" limits for the year [2]. **Form 4562, Depreciation and Amortization**
+    is the form where depreciation and Section 179 are reported, and your accountant or tax software will normally
+    fill it in [6]. **IRS Topic no. 704, Depreciation** is a short overview in plain English [1]. The IRS newsroom
+    release on the permanent 100% additional first year depreciation deduction gives the 2026 guidance [3].
+  - >-
+    Because the IRS changes limits and rules, always read the current year's version of these pages, or ask the
+    accountant which tax year the rule applies to.
+sources:
+- n: 1
+  title: Topic no. 704, Depreciation
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/taxtopics/tc704
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 2
+  title: Publication 946, How to Depreciate Property (What's New for 2026)
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/publications/p946
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 3
+  title: Treasury, IRS issue guidance on the additional first year depreciation deduction (IR-2026-06)
+  publisher: Internal Revenue Service, January 14, 2026
+  url: https://www.irs.gov/newsroom/treasury-irs-issue-guidance-on-the-additional-first-year-depreciation-deduction-amended-as-part-of-the-one-big-beautiful-bill
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 4
+  title: Topic no. 505, Interest expense
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/taxtopics/tc505
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 5
+  title: Publication 334, Tax Guide for Small Business
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/publications/p334
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 6
+  title: About Form 4562, Depreciation and Amortization
+  publisher: Internal Revenue Service
+  url: https://www.irs.gov/forms-pubs/about-form-4562
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+related_tools:
+- machine-financing-calculator
+- startup-cost-worksheet
+- machine-profit-calculator
+related_guides:
+- funding-programs-for-new-vending-operators

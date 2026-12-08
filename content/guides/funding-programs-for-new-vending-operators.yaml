@@ -1,0 +1,238 @@
+# Funding guide (Dec 7 2026). Companion to the funding programs navigator tool.
+title: 'Funding your first vending machines: federal loans, free advising, and why to skip "grants"'
+slug: funding-programs-for-new-vending-operators
+category: Money & financing
+section: funding
+label: Researched guide
+layer: library
+summary: >-
+  The federal help that actually exists for a small start-up is loans, loan guarantees, free advising and
+  training. Here is what each one is, who it is for, and how to spot the "free grant" scams.
+updated: Dec 2026
+last_reviewed: '2026-12-07'
+read_time: 6 min
+byline_note: >-
+  Researched guide compiled from official sources listed below. We do not sell loans or financial
+  products. This guide points to official sources, and you apply yourself.
+disclaimer: >-
+  General education only. We are not lenders, lawyers, accountants or financial advisers, and nothing here is
+  legal, tax or financial advice. Program rules, amounts and fees change, so confirm every detail on the
+  official page or with the lender before you rely on it.
+intro: >-
+  Most people who ask about "money for a vending business" are really asking three things: how to pay for
+  the first machines, where to get free help with the numbers, and whether any of it is free. The honest
+  answers are: loans, advisers, and almost never. Use the [funding programs navigator](tool:funding-programs-navigator)
+  to tick boxes and see the federal options that fit you, then use this guide to understand them.
+blocks:
+- type: callout
+  text: >-
+    **Read this first: government grants for starting a business like vending basically don't exist.**
+    Sites and ads offering free government grant money are very likely scams. Never pay a fee to get a
+    "grant." SBA says on its own grants page that it does not provide grants for starting and expanding a
+    business; the grants it does fund go to nonprofits, resource partners and schools that run counseling and
+    training [8]. The FTC warns that "money for nothing" grant offers are usually scams and that a real
+    agency won't charge a processing fee for a grant you were awarded [9].
+- type: section
+  heading: What help actually exists
+  paragraphs:
+  - >-
+    **Loans.** The SBA Microloan program makes loans of up to $50,000 (the average is about $13,000) through
+    nonprofit lenders that SBA funds, and equipment and working capital are allowed uses [1]. That is the
+    scale most first-time vending operators are looking at.
+  - >-
+    **Loan guarantees.** SBA's 7(a) program does not lend the money itself. It guarantees part of a loan
+    made by a bank or other approved lender, so the lender takes less risk. You apply with the lender, not
+    with SBA [2]. 7(a) Small covers loans of $350,000 or less, and SBA Express covers up to $500,000 with a
+    smaller SBA guarantee and a faster, lender-run process [3]. SBA's Lender Match tool can introduce you to
+    participating lenders, but it is not an application and a match does not guarantee a loan [4].
+  - >-
+    **Free advising and mentoring.** Small Business Development Centers (SBDCs) give free one-on-one
+    advice, often at a college or state office, and SCORE has volunteer mentors who work with you at no
+    cost [5]. These do not lend money, but they can help you build a realistic budget and be ready when a
+    lender asks for numbers. Every state's SBDC network is linked in the navigator.
+  - >-
+    **Training.** Boots to Business is SBA's entrepreneurship training for service members and military
+    spouses [6].
+- type: section
+  heading: Veterans, military spouses, women and rural owners
+  paragraphs:
+  - >-
+    **Veterans and military spouses.** Veterans Business Outreach Centers offer workshops, business-plan
+    help and mentoring to veterans, service members, Guard and Reserve members and military spouses [5][7].
+    SBA's fiscal year 2027 fee notice lists a $0 upfront guaranty fee on SBA Express loans to businesses
+    owned and controlled by veterans, which applies to loans approved October 1, 2026 through September 30,
+    2027 [10]. Fee relief changes by fiscal year and applies only to the SBA's fee, not to the lender's own
+    charges or interest, so ask the lender to confirm.
+  - >-
+    **Women.** Women's Business Centers are a national network that provides counseling and training, with
+    a focus on women starting and growing businesses [5].
+  - >-
+    **Rural.** USDA's Rural Microentrepreneur Assistance Program funds local nonprofit lenders that can make
+    small loans, up to $50,000, to businesses with 10 or fewer full-time employees in eligible rural areas.
+    USDA's page notes that funding rounds can be delayed when Congress has not passed a full-year budget, so
+    check what is open and talk to your USDA Rural Development state office [11].
+  - >-
+    **Low-income areas and people turned down by banks.** Community Development Financial Institutions
+    (CDFIs) are lenders certified by the Treasury's CDFI Fund to serve low-income communities and people
+    who lack access to financing. The CDFI Fund does not lend directly, but it tells you how to find one
+    near you [12].
+- type: section
+  heading: A careful note on minority-owned business programs
+  paragraphs:
+  - >-
+    Programs built around race or ethnicity have changed in recent years. In July 2023, a federal court in
+    Tennessee held that SBA's presumption of social disadvantage for certain groups in the 8(a) contracting
+    program violated equal protection [14]. In 2025, executive orders directed that the Minority Business
+    Development Agency (MBDA) be cut to the minimum required by law and its business center agreements were
+    terminated; a court later ordered some of that undone, and the case was on appeal when GAO reported in
+    March 2026 [15]. We do not list MBDA business centers, and the 8(a) program is about federal contracting,
+    not start-up loans, so it is not in the navigator either.
+  - >-
+    What this means for you: some of the loan, guarantee, advising and CDFI options above are open to everyone
+    and some focus on place and need rather than race. Ask each program what it requires today. This is
+    general information, not legal advice.
+- type: section
+  heading: How to sequence it
+  paragraphs:
+  - >-
+    A sensible order for a first-timer is to talk to a free adviser first (SBDC or SCORE), build your budget with
+    the [startup cost worksheet](tool:startup-cost-worksheet), then compare real offers side by side. Compare
+    the machine maker's financing with an SBA lender or a local bank or credit union before you sign anything.
+    The [machine financing calculator](tool:machine-financing-calculator) shows the payment, the total interest,
+    and the weekly sales a payment needs.
+  - >-
+    Lenders usually want to see your plan, your credit and your own cash in the deal. A down payment helps. Having
+    the numbers ready is the main thing an SBDC or SCORE mentor can help with.
+- type: checklist
+  heading: Before you apply anywhere
+  items:
+  - Talk to a free adviser (SBDC or SCORE) first. It costs nothing and it helps you ask better questions.
+  - Get at least two written offers, for example the machine maker's financing and an SBA lender or local bank or credit union, and compare payment, total interest and fees.
+  - Never pay anyone a fee to "qualify" you for a grant or to guarantee approval.
+  - Apply only on the official program page or directly with a lender you looked up yourself. Do not click links from unexpected messages.
+  - Keep your purchase price, date and loan papers together for your accountant (see the [tax guide](guide:vending-machines-as-business-equipment-for-taxes)).
+- type: section
+  heading: Spotting a grant scam
+  paragraphs:
+  - >-
+    The FTC's advice is simple. Don't give your bank account number to someone you don't know. Don't pay a
+    fee for a "free" government grant. Look-alike names such as "Federal Grants Administration" are not real
+    agencies. The only official place to look up federal grants is Grants.gov, and a real agency will not
+    contact you out of the blue to offer you one [9][13]. If you were pressured to pay by gift card, wire or
+    cryptocurrency, that is a scam. You can report it at ReportFraud.ftc.gov.
+  - >-
+    See also the guide on [business opportunity scams and red flags](guide:scams-and-business-opportunity-red-flags).
+sources:
+- n: 1
+  title: Microloans
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/loans/microloans/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 2
+  title: 7(a) loans
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/loans/7a-loans/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 3
+  title: 'SBA lenders: 7(a) Small, SBA Express and other 7(a) loan terms'
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/sba-lenders/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 4
+  title: Lender Match
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/loans/lender-match/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 5
+  title: Resource Partners (SBDC, SCORE, VBOC and Women's Business Centers)
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/counseling/local-assistance/resource-partners/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 6
+  title: Boots to Business
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/counseling/boots-to-business/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 7
+  title: Veteran small business resources and certifications
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/veterans/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 8
+  title: Grants (SBA does not provide grants for starting and expanding a business)
+  publisher: U.S. Small Business Administration
+  url: https://www.sba.gov/loans/additional-funding-opportunities/grants/
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 9
+  title: '"Free Government Grants": Don''t Take Them for Grant-ed (consumer alert)'
+  publisher: Federal Trade Commission, via GovInfo
+  url: https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-LPS86514/pdf/GOVPUB-FT-PURL-LPS86514.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 10
+  title: SBA issues notices announcing FY 2027 7(a) and 504 loan program fees (summarizing Information Notice 5000-881797)
+  publisher: National Association of Government Guaranteed Lenders (NAGGL)
+  url: https://www.naggl.org/sba-issues-notices-announcing-fy-2027-7a-and-504-loan-program-fees/
+  type: industry
+  type_label: Industry research or trade press
+  accessed: '2026-12-07'
+- n: 11
+  title: Rural Microentrepreneur Assistance Program
+  publisher: U.S. Department of Agriculture, Rural Development
+  url: https://www.rd.usda.gov/programs-services/business-programs/rural-microentrepreneur-assistance-program
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 12
+  title: Information for the general public, frequently asked questions (how to find a CDFI)
+  publisher: Community Development Financial Institutions Fund, U.S. Treasury
+  url: https://www.cdfifund.gov/faq
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 13
+  title: Grant fraud prevention
+  publisher: Grants.gov
+  url: https://grants.gov/learn-grants/grant-fraud/grant-fraud-prevention
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 14
+  title: Ultima Services Corp. v. U.S. Department of Agriculture, No. 2:20-cv-00041 (E.D. Tenn., July 2023)
+  publisher: U.S. District Court, Eastern District of Tennessee, via GovInfo
+  url: https://www.govinfo.gov/content/pkg/USCOURTS-tned-2_20-cv-00041/pdf/USCOURTS-tned-2_20-cv-00041-1.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+- n: 15
+  title: 'Minority Business Development Agency: Information on Performance Assessment and Compliance Monitoring (GAO-26-107718)'
+  publisher: U.S. Government Accountability Office, March 27, 2026
+  url: https://www.gao.gov/assets/gao-26-107718.pdf
+  type: official
+  type_label: Government or regulation
+  accessed: '2026-12-07'
+related_tools:
+- funding-programs-navigator
+- machine-financing-calculator
+- startup-cost-worksheet
+related_guides:
+- vending-machines-as-business-equipment-for-taxes
+- scams-and-business-opportunity-red-flags
+- do-the-numbers-work-for-a-vending-franchise

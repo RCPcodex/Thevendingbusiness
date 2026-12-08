@@ -1,0 +1,58 @@
+<form class="calc fc" id="fc-form" action="#" method="get" autocomplete="off">
+  <p class="placeholder-flag">Example numbers: replace with your own quote</p>
+  <h3>What a financed machine really costs</h3>
+  <p>Runs in your browser and does not store or send your numbers. The default numbers ($5,000 machine, $1,000 down, 9% APR, 36 months) are only an example.</p>
+  <div class="fc-grid">
+    <div><label for="fc-price">Machine price ($)</label>
+    <input id="fc-price" type="number" min="0" step="0.01" value="5000" inputmode="decimal"></div>
+    <div><label for="fc-down">Down payment ($)</label>
+    <input id="fc-down" type="number" min="0" step="0.01" value="1000" inputmode="decimal"></div>
+    <div><label for="fc-apr">Interest rate (APR, %)</label>
+    <input id="fc-apr" type="number" min="0" step="0.01" value="9" inputmode="decimal"></div>
+    <div><label for="fc-months">Term (months)</label>
+    <input id="fc-months" type="number" min="1" step="1" value="36" inputmode="numeric"></div>
+    <div class="fc-wide"><label for="fc-sales">Expected weekly sales for this machine ($, optional)</label>
+    <input id="fc-sales" type="number" min="0" step="0.01" value="" inputmode="decimal" placeholder="Leave blank to skip"></div>
+  </div>
+  <p><button type="button" class="btn sm" id="fc-reset">Reset to the example</button></p>
+  <p class="fc-error" id="fc-error" role="alert" hidden></p>
+  <div class="fc-results" id="fc-results" aria-live="polite">
+    <div class="calc-result"><span>Amount financed (price minus down payment)</span><b id="fc-financed">$0.00</b></div>
+    <div class="calc-result"><span>Monthly payment</span><b id="fc-payment">$0.00</b></div>
+    <div class="calc-result"><span>Total interest over the term</span><b id="fc-interest">$0.00</b></div>
+    <div class="calc-result"><span>Total paid, including the down payment</span><b id="fc-total">$0.00</b></div>
+  </div>
+  <h3>Sales needed to cover the payment</h3>
+  <p class="fc-note"><strong>Rough rule of thumb, not a guarantee.</strong> Many operators find that about one-third of sales ends up as profit after product, commission, card fees and other costs. Your machine, products and locations can be very different, so treat this as a sketch only.</p>
+  <div class="fc-results">
+    <div class="calc-result"><span>Monthly sales needed (payment &times; 3)</span><b id="fc-need-month">$0.00</b></div>
+    <div class="calc-result"><span>Weekly sales needed (monthly &times; 12 &divide; 52)</span><b id="fc-need-week">$0.00</b></div>
+  </div>
+  <div id="fc-compare" hidden>
+    <h3>If this machine sells what you entered</h3>
+    <div class="fc-results">
+      <div class="calc-result"><span>Estimated monthly profit (one-third of monthly sales)</span><b id="fc-profit">$0.00</b></div>
+      <div class="calc-result"><span>Monthly payment</span><b id="fc-payment2">$0.00</b></div>
+      <div class="calc-result"><span>Left after the payment</span><b id="fc-left">$0.00</b></div>
+    </div>
+    <p class="fc-note" id="fc-verdict"></p>
+  </div>
+</form>
+
+<div class="fc-route">
+  <h3>From the route</h3>
+  <p>Many years ago, I bought most of my new machines for around $5,000 through the manufacturer&rsquo;s financing. I put roughly $800 to $1,200 down. The interest was about 9%, which was close to business loan rates at the time and, honestly, surprisingly fair. Rates were lower then than they are now, so do not assume you will get the same deal today.</p>
+  <p>My advice for a new operator: before you sign, compare the manufacturer&rsquo;s financing with an SBA lender and with your local bank or credit union. Get the payment, the rate and the total interest in writing from each, and run each one through the calculator above.</p>
+  <p class="fc-who">Ryan Pafumi, 17 years in vending and ATMs</p>
+</div>
+
+<h2>Where to compare offers</h2>
+<ul>
+  <li>The machine maker&rsquo;s or distributor&rsquo;s financing offer.</li>
+  <li>An SBA lender. Start with the <a href="{REL}tools/funding-programs-navigator/">funding programs navigator</a>, which links the official SBA pages, SBA Lender Match and your state&rsquo;s free SBDC advisers.</li>
+  <li>Your local bank or credit union.</li>
+</ul>
+<p>We do not sell loans or financial products, and we do not take applications. This page only helps you do the math, and you apply yourself.</p>
+
+<h2>Tax questions to ask your accountant</h2>
+<p>Machines you buy to run a business are generally business equipment, and loan interest on business equipment is usually a business expense to ask the accountant about. Read our plain-words page on <a href="{REL}guides/vending-machines-as-business-equipment-for-taxes/">vending machines as business equipment for taxes</a>, with the official IRS sources and a list of what to bring your accountant. General education only, not tax advice.</p>

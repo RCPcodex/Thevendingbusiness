@@ -1,0 +1,20 @@
+who: >-
+  Anyone planning to pay for their first machines who wants to see the official federal loans, loan guarantees,
+  free advising and training that exist, plus the free business advisers (SBDC) in their own state.
+how:
+- Check any boxes that describe you. Options open to everyone always stay on the list.
+- Read what each program is and who it is for. Use its official link to read the rules and apply yourself.
+- Scroll to your state or territory to find your free SBDC advisers.
+- Talk to a free adviser before you sign anything, and compare more than one offer.
+body: >-
+  This page does not sell loans or financial products and does not collect anything about you. It only points to
+  official sources. It lists no grants on purpose, because government grants for starting a business like vending
+  basically do not exist.
+has_calculator: false
+coming_soon: false
+has_navigator: true
+extra_script: funding-navigator.js
+related_guides:
+- funding-programs-for-new-vending-operators
+- vending-machines-as-business-equipment-for-taxes
+- scams-and-business-opportunity-red-flags

@@ -525,6 +525,82 @@ MANIFEST = """{
 """
 
 
+def funding_navigator_html(rel: str) -> str:
+    """Static, crawlable HTML for the funding programs navigator (filtering is progressive
+    enhancement in assets/js/funding-navigator.js). Data: content/data/funding-programs.yaml."""
+    data = load_yaml(CONTENT / "data" / "funding-programs.yaml")
+    tags = data["tags"]
+    label = {t["key"]: t["label"] for t in tags}
+    checked = esc(str(data.get("checked") or ""))
+    boxes = "".join(
+        f'<label class="fn-check"><input type="checkbox" name="fn-tag" value="{esc(t["key"])}"> <span>{esc(t["label"])}</span></label>'
+        for t in tags if t["key"] != "everyone"
+    )
+    cards = []
+    for p in data["programs"]:
+        chips = "".join(f'<span class="fn-chip">{esc(label[k])}</span>' for k in p["tags"])
+        links = f'<a class="btn sm" href="{esc(p["url"])}" rel="noopener">{esc(p.get("url_label") or "Official page")} (official site)</a>'
+        if p.get("extra_url"):
+            links += f' <a class="fn-more" href="{esc(p["extra_url"])}" rel="noopener">{esc(p.get("extra_label") or "More")}</a>'
+        cards.append(
+            f'<li class="fn-card" data-tags="{esc(" ".join(p["tags"]))}" id="{esc(p["id"])}">'
+            f'<h3>{esc(p["name"])}</h3>'
+            f'<p class="fn-kind">{esc(p["kind"])}</p>'
+            f'<p><strong>What it is:</strong> {esc(p["what"])}</p>'
+            f'<p><strong>Who it is for:</strong> {esc(p["who"])}</p>'
+            f'<p class="fn-chips" aria-label="Tags">{chips}</p>'
+            f'<p class="fn-links">{links}</p>'
+            f'<p class="fn-checked">Last checked: {checked}</p>'
+            f"</li>"
+        )
+    opts = "".join(f'<option value="{i}">{esc(s["state"])}</option>' for i, s in enumerate(data["states"]))
+    rows = []
+    for i, s in enumerate(data["states"]):
+        items = []
+        for c in s["centers"]:
+            note = ""
+            if c.get("check") == "blocked":
+                note = " <span class=\"fn-flag\">(the site blocked our automatic check; the link is the address America's SBDC lists)</span>"
+            elif c.get("check") == "unverified":
+                note = " <span class=\"fn-flag\">(did not respond when we checked; if it fails, use the America's SBDC locator)</span>"
+            items.append(f'<li><a href="{esc(c["url"])}" rel="noopener">{esc(c["name"])}</a>{note}</li>')
+        rows.append(f'<div class="fn-state" data-i="{i}"><h4>{esc(s["state"])}</h4><ul>{"".join(items)}</ul></div>')
+    return (
+        '<div class="fn-grantbox" role="note">'
+        "<h2>Read this first: there is basically no free government grant money for starting a vending business</h2>"
+        "<ul>"
+        "<li>Government grants for starting a business like vending basically do not exist. The federal programs that help people start businesses are loans, loan guarantees, free advising and training.</li>"
+        "<li>Websites, ads, calls and messages that offer &ldquo;free government grant money&rdquo; for a business are very likely scams.</li>"
+        "<li>Never pay a fee to get a &ldquo;grant.&rdquo; A real government agency does not charge a processing fee for a grant you were awarded, and it does not contact you out of the blue to offer one.</li>"
+        "</ul>"
+        '<p>The FTC says the same: <a href="https://www.govinfo.gov/content/pkg/GOVPUB-FT-PURL-LPS86514/pdf/GOVPUB-FT-PURL-LPS86514.pdf" rel="noopener">&ldquo;Free Government Grants&rdquo;: Don&rsquo;t Take Them for Grant-ed (FTC consumer alert)</a>. '
+        'SBA states it &ldquo;does not provide grants for starting and expanding a business&rdquo; (<a href="https://www.sba.gov/loans/additional-funding-opportunities/grants/" rel="noopener">SBA grants page</a>). '
+        'Report scams at <a href="https://reportfraud.ftc.gov/" rel="noopener">ReportFraud.ftc.gov</a>. Grants are not listed anywhere on this page on purpose.</p>'
+        "</div>"
+        '<div class="fn" id="fn-app">'
+        "<h2>Federal options, filtered for you</h2>"
+        '<p>We do not sell loans or financial products, and we do not take applications. This list only points to official sources. You apply yourself, directly with the program or lender. Nothing you tick here is stored or sent anywhere.</p>'
+        '<fieldset class="fn-filters"><legend>Check any that describe you or where you live. Options open to everyone always show.</legend>'
+        f'<div class="fn-checks">{boxes}</div>'
+        '<button type="button" class="btn sm fn-reset" id="fn-reset" hidden>Clear checks</button></fieldset>'
+        '<p class="fn-status" id="fn-status" aria-live="polite"></p>'
+        '<div class="fn-legal" id="fn-legal" hidden><strong>A note on minority-owned business programs.</strong> '
+        "Court rulings since 2023 and federal policy changes in 2025 have changed or ended some federal programs that were built around race or ethnicity, including parts of the SBA 8(a) program and the Minority Business Development Agency (MBDA). "
+        "For that reason we list only programs that are open to everyone or that focus on place and need, and we do not list MBDA business centers. "
+        "Rules differ by program and keep changing, so ask each program what it requires today. This is general information, not legal advice.</div>"
+        f'<ul class="fn-list" id="fn-list">{"".join(cards)}</ul>'
+        '<h2 id="state-sbdc">Your state&rsquo;s free business advisers (SBDC)</h2>'
+        "<p>Every state, the District of Columbia and the U.S. territories have a Small Business Development Center network. SBDC advisers give free one-on-one advice and can help you prepare to apply for a loan. They do not lend money. Pick your state, or scroll the full list.</p>"
+        '<p><label for="fn-state-pick"><strong>Choose your state or territory</strong></label><br>'
+        f'<select id="fn-state-pick"><option value="">Show all</option>{opts}</select></p>'
+        f'<div class="fn-states" id="fn-states">{"".join(rows)}</div>'
+        f'<p class="fn-checked">Links taken from America&rsquo;s SBDC state directory (<a href="https://americassbdc.org/about-us/state-directors/" rel="noopener">americassbdc.org</a>) and checked {checked}. '
+        'If a link has moved, use the <a href="https://americassbdc.org/find-your-sbdc/" rel="noopener">America&rsquo;s SBDC locator</a>. California and Texas have more than one regional network.</p>'
+        "</div>"
+    )
+
+
+
 def error_lookup_view(tool: dict) -> dict:
     """Inline JSON plus a static, crawlable table for tools that carry a lookup dataset
     (the tool file sets data_file: <name>.json, stored under assets/data/)."""
@@ -889,6 +965,12 @@ def main() -> None:
         t["source_file"] = f"content/tools/{tool['slug']}.yaml"
         if t.get("data_file"):
             t.update(error_lookup_view(t))
+        frag = CONTENT / "tools" / f"{tool['slug']}.fragment.html"
+        extra = frag.read_text(encoding="utf-8").replace("{REL}", rel) if frag.exists() else ""
+        if t.get("has_navigator"):
+            extra = funding_navigator_html(rel) + extra
+        t["extra_html"] = extra
+        t["extra_script"] = str(t.get("extra_script") or "")
         return t
 
     def section_view(rel: str, slug: str) -> dict:
@@ -1234,8 +1316,11 @@ def main() -> None:
         arts = [card(rel, a) for a in route if a["section"] == s["slug"]]
         sec_guides = [guide_row(rel, g) for g in guides if g.get("section") == s["slug"] and not g["is_faq"]]
         sec_faqs = [guide_row(rel, g) for g in guides if g.get("section") == s["slug"] and g["is_faq"]]
+        sec_tools = [attach_downloads(rel, tool_view(rel, t)) for t in tools_meta if t["slug"] in as_list(s.get("tools"))]
+        sec_tools.sort(key=lambda t: as_list(s.get("tools")).index(t["slug"]))
         ctx = base_ctx(rel, f"{s['title']} · The Vending Business", s["summary"], s.get("nav_key", "guides"), True, f"{s['slug']}/")
         ctx.update({
+            "sec_tools": sec_tools, "has_sec_tools": bool(sec_tools),
             "section": section_view(rel, s["slug"]), "articles": arts, "has_articles": bool(arts),
             "sec_guides": sec_guides, "has_sec_guides": bool(sec_guides),
             "sec_faqs": sec_faqs, "has_sec_faqs": bool(sec_faqs),

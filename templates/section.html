@@ -10,7 +10,24 @@
     This section is about what to check before you pay for an existing vending business. This site does not list routes for sale, and it does not broker deals or match buyers and sellers.
   </div>
   {% endif %}
+  {% if section.notice_text %}
+  <div class="notice">
+    <strong>{{ section.notice_title }}</strong>
+    {{ section.notice_text }}
+  </div>
+  {% endif %}
   {% include "topics.html" %}
+
+  {% if has_sec_tools %}
+  <section class="sblock">
+    <h2 class="sblock-h"><span class="kind kind-tool">Tools</span> Calculators and finders</h2>
+    <ul class="glist">
+      {% for t in sec_tools %}
+      <li><a href="{{ t.href }}"><b>{{ t.title }}</b>{% if t.summary %}<span>{{ t.summary }}</span>{% endif %}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
 
   <section class="sblock">
     <h2 class="sblock-h"><span class="kind kind-route">From the route</span> Videos and articles</h2>
